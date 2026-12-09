@@ -69,8 +69,10 @@
       "type": "multiple_choice",
       "question": "Mendel đã chọn đậu Hà lan làm đối tượng nghiên cứu dựa vào đặc điểm chủ yếu nào dưới đây?",
       "options": [
-        "Tự thụ phấn chặt chẽ.B. Số lượng hạt nhiều.",
-        "Dễ gieo trồng.D. Số lượng nhiễm sắc thể ít"
+        "Tự thụ phấn chặt chẽ.",
+        "B. Số lượng hạt nhiều.",
+        "Dễ gieo trồng.",
+        "D. Số lượng nhiễm sắc thể ít"
       ],
       "answer": 0
     },
@@ -115,8 +117,10 @@
       "type": "multiple_choice",
       "question": "Ở các loài sinh vật nhân thực, hiện tượng các allele thuộc các locus gene khác nhau cùng quy định một tính trạng được gọi là:",
       "options": [
-        "Tương tác gene.B. Hoán vị gene",
-        "Tác động đa hiệu của gene.D. Liên kết gene."
+        "Tương tác gene.",
+        "B. Hoán vị gene",
+        "Tác động đa hiệu của gene.",
+        "D. Liên kết gene."
       ],
       "answer": 0
     },
@@ -185,8 +189,10 @@
       "type": "multiple_choice",
       "question": "Hiện tượng di truyền những tính trạng do gene nằm trên NST X quy định và không có allele tương ứng trên NST Y có đặc điểm di truyền nào sau đây?",
       "options": [
-        "Di truyền theo dòng mẹ.B. Di truyền thẳng.",
-        "Di chuyền chéo.D. Tính trạng phân bố đồng đều ở 2 giới."
+        "Di truyền theo dòng mẹ.",
+        "B. Di truyền thẳng.",
+        "Di chuyền chéo.",
+        "D. Tính trạng phân bố đồng đều ở 2 giới."
       ],
       "answer": 1
     },
