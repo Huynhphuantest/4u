@@ -1,0 +1,363 @@
+{
+  "id": "geo-002",
+  "subject": "Sinh Học",
+  "title": "Kiểm tra cuối kì II",
+  "outdated": false,
+  "blocks": [],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Đối tượng nghiên cứu di truyền chủ yếu của Menđen là:",
+      "options": [
+        "Đậu đũa",
+        "Ruồi giấm",
+        "Đậu Hà Lan",
+        "cây hoa phấn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "Mendel đã bố trí thí nghiệm trên cây đậu Hà lan với các bước sau:\n1. Đề xuất giả thuyết mới.\n2. Tiến hành lai giữa các cặp bố mẹ khác nhau về một vài tính trạng rồi phân tích kết quả lai ở thế hệ F1, F2, F3.\n3. Tạo ra các dòng thuần bằng cách cho các cây tự thụ phấn từ 5 - 7 thế hệ.\n4. Sử dụng toán xác suất thống kê để phân tích kết quả lai sau đó đưa ra giả thuyết giải thích kết quả.\n5. Kiểm chứng giả thuyết.\n6. Đề xuất quy luật di truyền.\nTrật tự nào dưới đây là đúng với phương pháp nghiên cứu của Mendel?",
+      "options": [
+        "3 -> 2 -> 4 -> 1 -> 5 -> 6.",
+        "1 -> 2 -> 4 -> 3 -> 5 -> 6.",
+        "1 -> 3 -> 2 -> 4 -> 6 -> 5.",
+        "3 -> 2 -> 1 -> 4 -> 6 -> 5."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "Trong thí nghiệm lai một tính trạng của Mendel, để đưa ra quy luật phân li, ông phải thực hiện phép lai trên đậu Hà lan qua mấy thế hệ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Các cặp allele di truyền phân li độc lập với nhau trong quá trình giảm phân hình thành giao tử nếu chúng",
+      "options": [
+        "nằm trên các cặp NST tương đồng khác nhau.",
+        "tương tác qua lại với nhau để cùng quy định 1 tính trạng,",
+        "cùng nằm trên một cặp NST giới tính.",
+        "cùng nằm trên một cặp NST thường."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Mendel đã chọn đậu Hà lan làm đối tượng nghiên cứu dựa vào đặc điểm chủ yếu nào dưới đây?",
+      "options": [
+        "Tự thụ phấn chặt chẽ.B. Số lượng hạt nhiều.",
+        "Dễ gieo trồng.D. Số lượng nhiễm sắc thể ít"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Phương pháp nghiên cứu của Mendel gồm các nội dung sau:\n1. Phân tích và giải thích kết quả lai qua ba thế hệ F1, F2, F3.\n2. Kiểm chứng giả thuyết.\n3. Lai các dòng thuần chủng khác nhau về các cặp tính trạng tương phản.\n4. Đề xuất giả thuyết mới.\n5. Đề xuất quy luật di truyền.\n6. Tạo các dòng thuần chủng bằng cách tự thụ phấn qua nhiều thế hệ.\nTrình tự các bước thí nghiệm trong nghiên cứu là:",
+      "options": [
+        "6 -> 3 -> 1 -> 4 -> 2 -> 5.",
+        "6 -> 1 -> 2 -> 3 -> 4 -> 5.",
+        "6 -> 3 -> 2 -> 4 -> 1 -> 5.",
+        "6 -> 1 -> 2 -> 4 -> 3 -> 5."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Trong thí nghiệm của Mendel về 1 tính trạng trên đậu Hà lan, ông đã tiến hành bố trí thí nghiệm với bao nhiêu cặp tính trạng?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Cơ sở tế bào học của quy luật phân ly theo quan điểm di truyền học hiện đại",
+      "options": [
+        "Sự phân ly và tái tổ hợp của cặp nhân tố di truyền trong giảm phân và thụ tinh",
+        "Sự tổ hợp của cặp NST tương đồng trong thụ tinh",
+        "Sự phân ly đồng đều của NST trong mỗi cặp tương đồng khi giảm phân",
+        "Sự phân ly của cặp NST tương đồng trong nguyên phân."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "Ở các loài sinh vật nhân thực, hiện tượng các allele thuộc các locus gene khác nhau cùng quy định một tính trạng được gọi là:",
+      "options": [
+        "Tương tác gene.B. Hoán vị gene",
+        "Tác động đa hiệu của gene.D. Liên kết gene."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Ở các loài sinh vật nhân thực, tương tác gene không allele là hiện tượng:",
+      "options": [
+        "Các allele thuộc cùng một locus gene cùng quy định một tính trạng",
+        "Các allele thuộc các locus gene khác nhau cùng quy định một tính trạng",
+        "Các allele thuộc các locus gene khác nhau cùng quy định các tính trạng khác nhau",
+        "Các allele thuộc các locus gene trên NST giới tính."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "Tương tác gen được hình thành do tác động trực tiếp của:",
+      "options": [
+        "Sản phẩm của các gen với nhau.",
+        "Các gen tác động với nhau và tạo ra một sản phẩm duy nhất.",
+        "Các tính trạng do gen quy định tác động qua lại với nhau trong một kiểu gen.",
+        "Sản phẩm của gen này tác động một gen khác làm gen đó không hoạt động."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "Cho lai hai cây bí quả tròn với nhau, đời con thu được 272 cây bí quả tròn, 183 cây bí quả bầu dục và 31 cây bí quả dài. Sự di truyền tính trạng hình dạng quả bí tuân theo quy luật:",
+      "options": [
+        "Phân li độc lập",
+        "Liên kết gen hoàn toàn",
+        "Tương tác bổ sung",
+        "Tương tác cộng gộp."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Thực chất của tương tác gen là:",
+      "options": [
+        "Sản phẩm của các gen tác động qua lại với nhau trong sự hình thành tính trạng",
+        "Các gen tác động qua lại với môi trường trong sự hình thành một kiểu hình.",
+        "Các tính trạng do gen quy định tác động qua lại với nhau trong một kiểu gen.",
+        "Sản phẩm của gen này tác động lên sự biểu hiện của một gen khác trong một kiểu gen."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Ở một loài thực vật xét 2 cặp gen (A, a và B, b); trong kiểu gen có mặt cả 2 gen trội A và B quy định kiểu hình hoa đỏ, các kiểu gen còn lại quy định kiểu hình hoa trắng. Số kiểu gen quy định kiểu hình hoa đỏ tối đa trong loài là?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Hiện tượng di truyền những tính trạng do gene nằm trên NST X quy định và không có allele tương ứng trên NST Y có đặc điểm di truyền nào sau đây?",
+      "options": [
+        "Di truyền theo dòng mẹ.B. Di truyền thẳng.",
+        "Di chuyền chéo.D. Tính trạng phân bố đồng đều ở 2 giới."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "Bệnh nào sau đây ở người là bệnh di truyền liên kết với giới tính?",
+      "options": [
+        "Mù màu.",
+        "Ung thư máu.",
+        "Bạch tạng.",
+        "Đao."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "Hiện tượng di truyền những tính trạng do gene nằm trên NST Y quy định và không có allele tương ứng trên NST X có đặc điểm di truyền nào sau đây?",
+      "options": [
+        "Di truyền theo dòng mẹ.",
+        "Di truyền thẳng.",
+        "Di chuyền chéo.",
+        "Tính trạng phân bố đồng đều ở 2 giới."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Bệnh nào sau đây ở người là bệnh di truyền liên kết với giới tính?",
+      "options": [
+        "Máu khó đông .",
+        "Ung thư máu.",
+        "Bạch tạng.",
+        "Đao."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Phát biểu nào là không đúng khi nói về liên kết gene?",
+      "options": [
+        "Liên kết gene làm hạn chế xuất hiện các biến dị tổ hợp",
+        "Liên kết gene là do các gene cùng nằm trên 1 NST nên không thể phân li độc lập với nhau được",
+        "Số nhóm liên kết tương ứng với số NST lưỡng bội của loài",
+        "Liên kết gene đảm bảo sự di truyền bền vững của từng nhóm tính trạng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Khái niệm nào dưới đây về hoán vị gene là đúng?",
+      "options": [
+        "Hiện tượng các gene tương ứng trên cặp NST tương đồng đổi chỗ cho nhau.",
+        "Tạo ra nhiều biến dị tổ hợp cung cấp cho tiến hóa và chọn giống.",
+        "Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại",
+        "Tổ hợp những gene có lợi với nhau trong một nhóm gene liên kết."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Phát biểu nào sau đây là đúng khi nói về liên kết gene?",
+      "options": [
+        "Số nhóm gene liên kết ở mỗi loài tương ứng với số NST trong bộ NST lưỡng bội (2n) của loài đó",
+        "Liên kết gene hoàn toàn tạo điều kiện cho các gene quý có dịp tổ hợp lại với nhau",
+        "Các gene trên cùng 1 NST phân li cùng nhau và làm thành nhóm gene liên kết",
+        "Liên kết gene hoàn toàn làm tăng xuất hiện các biến dị tổ hợp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Phát biểu nào dưới đây về quy luật hoán vị gene là không đúng?",
+      "options": [
+        "Làm xuất hiện các tổ hợp gene mới từ sự đổi chỗ giữa các allele nằm trên các NST khác nhau của cặp tương đồng.",
+        "Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại",
+        "Do xu hướng chủ yếu của các gene là liên kết nên trong giảm phân tần số hoán vị gene không vượt quá 50%.",
+        "Cơ sở tế bào học của quy luật hoán vị gene là hiện tượng trao đổi chéo giữa các cromatit của cặp NST tương đồng xảy ra trong quá trình giảm phân I."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Khái niệm nào dưới đây về đột biến NST là đúng?",
+      "options": [
+        "Là những biến đổi trong cấu trúc hoặc số lượng NST trong tế bào.",
+        "Là những biến đổi đồng loạt trước cùng một điều kiện sống.",
+        "Những biến đổi có khả năng di truyền cho thế hệ sau.",
+        "Những biến đổi do rối loạn quá trình phân bào."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "Phát biểu nào sau đây về đột biến cấu trúc NST là không đúng?",
+      "options": [
+        "Đột biến cấu trúc NST chỉ xảy ra ở NST thường mà không xảy ra ở NST giới tính.",
+        "Đột biến mất đoạn làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến.",
+        "Đột biến lặp đoạn NST có thể sẽ làm phát sinh các gene mới",
+        "Đột biến đảo đoạn không làm thay đổi số lượng và thành phần gene của một NST."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "Hình vẽ bên mô tả đột biến cấu trúc NST dạng",
+      "options": [
+        "lặp đoạn",
+        "chuyển đoạn",
+        "mất đoạn",
+        "đảo đoạn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "Loại đột biến nào sau đây là đột biến số lượng NST?",
+      "options": [
+        "đột biến mất đoạn.",
+        "Đột biến lặp đoạn.",
+        "Đột biến đa bội.",
+        "Đột biến đảo đoạn."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question": "Đột biến lệch bội là sự biến đổi số lượng NST liên quan tới",
+      "options": [
+        "một số cặp NST.",
+        "một số hoặc toàn bộ các cặp NST.",
+        "một, một số hoặc toàn bộ các cặp NST.",
+        "một hoặc một số cặp NST."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "Khẳng định nào sau đây về đột biến nhiễm sắc thể là không đúng?",
+      "options": [
+        "Biến đổi về số lượng NST trong tế bào.",
+        "Biến đổi về cấu trúc NST trong tế bào.",
+        "Là những biến đổi về cấu trúc hoặc số lượng NST trong tế bào.",
+        "Là những biến đổi đồng loạt trước cùng một điều kiện sống."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Khi nói về đột biến cấu trúc nhiễm sắc thể, phát biểu nào sau đây đúng?",
+      "options": [
+        "Đột biến cấu trúc nhiễm sắc thể chỉ xảy ra ở NST thường mà không xảy ra ở NST giới tính.",
+        "Đột biến đảo đoạn làm cho gene từ nhóm liên kết này chuyển sang nhóm liên kết khác.",
+        "Đột biến mất đoạn không làm thay đổi số lượng gene trên nhiễm sắc thể.",
+        "Đột biến mất đoạn làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question": "Hình vẽ bên mô tả đột biến cấu trúc NST dạng",
+      "options": [
+        "lặp đoạn",
+        "chuyển đoạn",
+        "Mất đoạn.",
+        "Đảo đoạn."
+      ],
+      "answer": 3
+    }
+  ]
+}

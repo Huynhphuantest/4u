@@ -1,262 +1,158 @@
-Câu 1. Xịt một ít nước hoa ở góc phòng kín, sau ít phút người ở góc đối diện cũng ngửi thấy mùi. Hiện tượng
-này chứng tỏ các phân tử khí:
-A. chỉ chuyển động theo một hướng xác định.
-B. chuyển động hỗn loạn không ngừng.
-C. chỉ chuyển động khi có đối lưu không khí.
-D. đứng yên tại các vị trí xác định.
-Câu 2.
-Nung nóng đều một mẫu parafin rắn dùng làm nến, người ta
-ghi được đồ thị nhiệt độ theo thời gian như hình bên. Trong
-giai đoạn BC, phát biểu nào sau đây đúng?
-A. Mẫu đang nóng chảy và năng lượng nhận vào làm tăng thế năng tương tác giữa các phân tử.
-B. Mẫu hoàn toàn ở thể rắn và động năng phân tử tăng.
-C. Mẫu đang nóng chảy và năng lượng nhận vào làm tăng động năng trung bình của phân tử.
-D. Mẫu hoàn toàn ở thể lỏng và thế năng phân tử giảm.
-Câu 3. Một loại vắc-xin cần được bảo quản trong khoảng từ −90 °C đến −60 °C. Nhiệt kế điện tử của tủ đông
-sâu hiển thị 190 K. Nhận định nào sau đây đúng?
-A. Quá cao vì 190 K = 190 °C. B. Đạt yêu cầu vì 190 K ≈ −83 °C.
-C. Quá cao vì 190 K ≈ 463 °C. D. Quá thấp vì 190 K ≈ −463 °C.
-Câu 4. Một xưởng sản xuất ắc quy dùng lò điện công suất 2,0 kW để nung chảy chì; chỉ 50% điện năng được
-dùng để làm chì nóng chảy. Biết nhiệt nóng chảy riêng của chì là 0,25.105
-J/kg. Với 5 kg chì đã ở nhiệt độ nóng
-chảy, thời gian để chì nóng chảy hoàn toàn là:
-A. 125 s. B. 62,5 s. C. 500 s. D. 250 s.
-Câu 5. Trong giai đoạn giãn nở của một động cơ đốt trong, khí trong xi lanh nhận 800 J nhiệt từ nhiên liệu cháy,
-thực hiện công 300 J lên pit-tông và truyền 200 J nhiệt ra thành xi lanh. Độ biến thiên nội năng của khí trong giai
-đoạn này là:
-A. 700 J. B. 300 J. C. 500 J. D. 900 J.
-Câu 6. Khi nghiên cứu khí trong bình gas, người ta dùng mô hình khí lí tưởng. Phát biểu nào sau đây đúng với
-mô hình này?
-A. Giữa các phân tử khí luôn có lực hút rất mạnh.
-B. Thể tích của các phân tử khí chiếm phần lớn thể tích bình.
-C. Phân tử khí là chất điểm, chỉ tương tác khi va chạm và va chạm là hoàn toàn đàn hồi.
-D. Va chạm với thành bình làm phân tử khí mất động năng.
-Câu 7. 
-Đun nước bằng ấm điện, người ta ghi được đồ thị nhiệt độ của
-nước theo thời gian như hình bên. Trong giai đoạn BC, phát
-biểu nào sau đây đúng?
-A. Nước đang sôi và năng lượng nhận vào dùng để chuyển nước từ thể lỏng sang thể hơi.
-B. Nước đang sôi và năng lượng nhận vào làm tăng động năng trung bình của phân tử nước.
-C. Nước ngừng nhận nhiệt từ ấm.
-D. Nước ở thể lỏng và nội năng không đổi.
-Câu 8. Trong thí nghiệm biểu diễn “bật lửa nén khí”, ép nhanh pit-tông vào ống thuỷ tinh kín chứa không khí và
-một mẩu bông khô thì bông bốc cháy. Giải thích đúng theo định luật I của nhiệt động lực học là:
-A. Khí sinh công nên nội năng của khí tăng.
-B. Khí nhận công, truyền nhiệt không đáng kể nên nội năng và nhiệt độ của khí tăng.
-C. Khí nhận công và toả nhiệt mạnh ra ngoài nên nhiệt độ của khí tăng.
-D. Khí nhận nhiệt từ pit-tông, công bằng không nên nội năng của khí tăng.
-Câu 9. Trong thí nghiệm biểu diễn, một ống tiêm thuỷ tinh kín đầu chứa không khí được hơ trên đèn cồn và pittông bị đẩy ra ngoài. Khí nhận nhiệt lượng 120 J từ đèn cồn, nội năng của khí tăng 45 J. Trong quá trình này, khí
-đã:
-A. thực hiện công 165 J. B. thực hiện công 75 J.
-C. nhận công 75 J. D. nhận công 165 J.
-Câu 10. Một nhóm học sinh đo nhiệt nóng chảy riêng của nước đá bằng nhiệt lượng kế có dây điện trở nung. Kết
-quả đo là 2,9.105
-J/kg, nhỏ hơn giá trị chuẩn 3,34.105
-J/kg. Nguyên nhân chủ yếu dẫn đến sai lệch này là:
-A. Khối lượng nước đá đo được nhỏ hơn thực tế.
-B. Thời gian nóng chảy đo được lớn hơn thực tế.
-C. Nước đá thu nhiệt từ môi trường xung quanh.
-D. Nước đá toả nhiệt ra môi trường xung quanh.
-Câu 11. Một nhóm học sinh đo nhiệt dung riêng của dầu ăn để chọn chất tải nhiệt cho hệ thống làm mát. Họ đổ
-0,25 kg dầu vào nhiệt lượng kế, đun bằng dây điện trở có công suất ổn định 25 W và ghi nhiệt độ theo thời gian
-(bảng dưới). Bỏ qua hao phí nhiệt, nhiệt dung riêng của dầu ăn đo được xấp xỉ:
-A. 1 000 J/kg.K. B. 2 000 J/kg.K. C. 500 J/kg.K. D. 4 000 J/kg.K.
-Câu 12. Trên Sao Hoả, nhiệt độ bề mặt có thể giảm từ 20 °C vào ban ngày xuống −60 °C vào ban đêm. Độ giảm
-nhiệt độ này tính theo thang Kelvin là:
-A. 353 K. B. 40 K. C. 193 K. D. 80 K.
-Câu 13. Một trạm khí tượng hiệu chuẩn nhiệt kế theo thang Celsius bằng hai mốc là nhiệt độ đóng băng và nhiệt
-độ sôi của nước tinh khiết ở áp suất tiêu chuẩn. Mỗi độ chia (1 °C) bằng:
-A. 1/373 khoảng cách giữa hai mốc này.
-B. 1/100 khoảng cách giữa hai mốc này.
-C. 1/273 khoảng cách giữa hai mốc này.
-D. 1/273,16 khoảng cách giữa hai mốc này.
-Câu 14. Máy tạo ẩm trong phòng bệnh có bộ phận đun nước công suất 1,0 kW, chỉ 80% điện năng được dùng để
-hoá hơi nước. Nước trong máy đang ở 100 °C; nhiệt hoá hơi riêng của nước ở nhiệt độ này là 2,26.106
-J/kg. Thời
-gian để 100 g nước hoá hơi hoàn toàn gần nhất với giá trị nào sau đây?
-A. 226 s. B. 181 s. C. 353 s. D. 283 s.
-Câu 15. Chườm túi đá lên chỗ bị sưng, năng lượng nhiệt truyền từ chỗ sưng sang túi đá. Điều này xảy ra vì:
-A. khối lượng chỗ sưng lớn hơn khối lượng túi đá.
-B. túi đá có nhiệt dung riêng nhỏ hơn.
-C. nội năng chỗ sưng lớn hơn nội năng túi đá.
-D. nhiệt độ chỗ sưng cao hơn nhiệt độ túi đá.
-Câu 16. Điều dưỡng đặt nhiệt kế thuỷ ngân vào miệng bệnh nhân và chờ cột thuỷ ngân ngừng dâng mới đọc kết
-quả. Khi cột thuỷ ngân ngừng dâng, nhiệt kế và cơ thể:
-A. ở trạng thái cân bằng nhiệt, không còn truyền năng lượng nhiệt cho nhau.
-B. có nhiệt độ khác nhau, nhiệt kế có nhiệt độ cao hơn.
-C. đang truyền năng lượng nhiệt từ nhiệt kế sang cơ thể.
-D. vẫn đang truyền năng lượng nhiệt từ cơ thể sang nhiệt kế vì nội năng của cơ thể lớn hơn.
-Câu 17. Khí CO2 được nạp vào bình để cấp cho nhà kính trồng rau nhằm tăng quang hợp. Theo mô hình động
-học phân tử chất khí, áp suất khí tác dụng lên thành bình là do các phân tử khí:
-A. đứng yên và ép lên thành bình. B. va chạm với thành bình.
-C. hút thành bình. D. bám dính vào thành bình.
-Câu 18. Một học sinh bịt kín đầu bơm tiêm chứa không khí rồi ấn nhẹ pit-tông cho thể tích khí giảm, giữ nhiệt
-độ không đổi và thấy lực cản tăng dần. Giải thích đúng theo mô hình động học phân tử là:
-A. Tốc độ trung bình của phân tử khí tăng.
-B. Mật độ phân tử khí tăng nên số va chạm lên thành bơm tiêm trong mỗi giây tăng.
-C. Kích thước mỗi phân tử khí giảm.
-D. Số phân tử khí trong bơm tiêm tăng.
-Câu 19. Người ta đốt nóng khí trong khinh khí cầu. Theo mô hình động học phân tử chất khí, khi nhiệt độ khí
-tăng thì chuyển động hỗn loạn của các phân tử khí:
-A. nhanh hơn. B. không thay đổi. C. dừng lại. D. chậm hơn.
-Câu 20. Một chương trình mô phỏng khí oxygen trong bình kín ghi tốc độ của 6 phân tử tại một thời điểm (bảng
-dưới). Theo mô hình động học phân tử, tốc độ chuyển động của phân tử khí được xét là tốc độ trung bình. Giá trị
-tốc độ trung bình của 6 phân tử này là:
-A. 400 m/s. B. 425 m/s. C. 450 m/s. D. 350 m/s.
-Câu 21. Thân nhiệt của một bệnh nhân tăng từ 37 °C lên 40 °C. Nhận xét nào sau đây đúng?
-A. Nhiệt độ tăng 3 K; động năng trung bình của các phân tử giảm.
-B. Nhiệt độ tăng 3 K; động năng trung bình của các phân tử không đổi.
-C. Nhiệt độ tăng 3 K; động năng trung bình của các phân tử tăng.
-D. Nhiệt độ tăng 276 K; động năng trung bình của các phân tử tăng.
-Câu 22. Một túi snack kín mang từ chân núi lên đỉnh núi thì phồng căng hơn. Giải thích đúng theo mô hình động
-học phân tử chất khí là:
-A. Kích thước các phân tử khí trong túi tăng lên.
-B. Số phân tử khí trong túi tăng lên.
-C. Số va chạm của phân tử khí bên ngoài lên túi giảm nên khí trong túi giãn ra, thể tích tăng.
-D. Lực hút giữa các phân tử khí trong túi tăng lên.
-Câu 23. Một nhà máy tái chế nhôm cần tính năng lượng cho lò nung chảy phế liệu. Nhiệt nóng chảy riêng của
-nhôm cho biết:
-A. Nhiệt lượng cần để 1 kg nhôm nóng chảy hoàn toàn ở nhiệt độ nóng chảy.
-B. Nhiệt lượng cần để 1 m3
-nhôm nóng chảy hoàn toàn.
-C. Nhiệt lượng cần để 1 kg nhôm tăng thêm 1 °C.
-D. Nhiệt lượng cần để 1 kg nhôm hoá hơi hoàn toàn ở nhiệt độ sôi.
-Câu 24. Bóng thám không chứa khí heli được thả lên cao để đo các thông số khí tượng. Nội năng của lượng khí
-heli trong bóng phụ thuộc vào:
-A. chiều chuyển động của gió. B. nhiệt độ và thể tích của khí.
-C. độ cao của quả bóng so với mặt đất. D. tốc độ chuyển động của quả bóng.
-Câu 25. Trên vỏ bình xịt côn trùng có cảnh báo: “Không để gần lửa hoặc nơi nhiệt độ cao vì có thể nổ”. Theo
-mô hình động học phân tử chất khí, khi nhiệt độ tăng, áp suất khí trong bình tăng vì:
-A. các phân tử khí chuyển động nhanh hơn nên va chạm với thành bình mạnh hơn và nhiều hơn.
-B. số phân tử khí trong bình tăng lên.
-C. kích thước mỗi phân tử khí tăng lên.
-D. lực hút giữa các phân tử khí tăng lên.
-Câu 26. 
-Một nhóm học sinh đo nhiệt nóng chảy riêng của nước đá
-bằng nhiệt lượng kế có dây điện trở công suất ổn định 16 W.
-Khối lượng nước đá là 30 g. Đồ thị nhiệt độ theo thời gian như
-hình bên, trong đó M là giao điểm của hai đoạn thẳng. Bỏ qua
-hao phí, nhiệt nóng chảy riêng của nước đá tính được xấp xỉ:
-A. 3,2.105
-J/kg. B. 6,4.105
-J/kg. C. 9,6.103
-J/kg. D. 1,6.105
-J/kg.
-Câu 27. Một lượng lớn không khí được nén vào bình thép nhỏ cho thợ lặn mang theo. Điều này thực hiện được
-vì các phân tử khí:
-A. ở cách xa nhau và lực liên kết giữa chúng rất yếu.
-B. liên kết với nhau rất bền vững.
-C. xếp sát nhau thành mạng trật tự.
-D. có kích thước lớn hơn khoảng cách giữa chúng.
-Câu 28. Thỏi thép được nung trong lò rèn, nhiệt độ tăng dần. Nội năng của thỏi thép là:
-A. động năng chuyển động của cả thỏi thép.
-B. thế năng trọng trường của thỏi thép.
-C. tổng động năng và thế năng tương tác của các phân tử cấu tạo nên thỏi thép.
-D. nhiệt lượng mà thỏi thép nhận được từ lò.
-Câu 29. Dây thiếc hàn mạch điện nóng chảy ở nhiệt độ xác định, trong khi nhựa đường mềm dần khi bị nung
-nóng. Điều này cho thấy thiếc là chất rắn:
-A. kết tinh. B. ở thể plasma. C. vô định hình. D. ở thể lỏng.
-Câu 30. Để kiểm tra chất lượng hợp kim làm nồi, một nhóm học sinh đo nhiệt dung riêng của khối hợp kim bằng
-nhiệt lượng kế có dây điện trở nung và nhiệt kế. Để xác định nhiệt dung riêng, cần đo các đại lượng nào?
-A. Công suất điện, thể tích khối hợp kim và nhiệt độ môi trường.
-B. Khối lượng khối hợp kim, công suất điện, thời gian đun và độ tăng nhiệt độ.
-C. Khối lượng khối hợp kim, nhiệt độ nóng chảy và thời gian đun.
-D. Khối lượng khối hợp kim, điện trở dây nung và nhiệt độ sôi của nước.
-Câu 31. Bảng dưới ghi nhiệt độ sôi (ở áp suất tiêu chuẩn) của một số khí hoá lỏng dùng trong công nghiệp và
-nghiên cứu khoa học. Những chất nào có nhiệt độ sôi thấp hơn −200 °C?
-A. Cả bốn chất. B. Nitơ và oxy. C. Chỉ heli. D. Heli và hydro.
-Câu 32. Trong đầu máy hơi nước, bộ phận nào đóng vai trò tác nhân, nhận nhiệt từ nguồn nóng và giãn nở sinh
-công?
-A. Bình ngưng hơi. B. Thanh truyền. C. Lò đốt than. D. Hơi nước.
-Câu 33. Trong thiết bị chưng cất tinh dầu sả bằng hơi nước, người ta cần tính năng lượng cấp cho nước hoá hơi.
-Nhiệt hoá hơi riêng của nước ở 100 °C là 2,26.106
-J/kg, có nghĩa là:
-A. 1 kg nước tăng thêm 1 °C cần 2,26.106
-J.
-B. 1 kg nước đá nóng chảy hoàn toàn cần 2,26.106
-J.
-C. 1 kg nước hoá hơi hoàn toàn ở 100 °C cần 2,26.106
-J.
-D. 1 m3
-nước hoá hơi hoàn toàn ở 100 °C cần 2,26.106
-J.
-Câu 34. Trong phòng thí nghiệm vật lí, các nhà khoa học dùng laser làm lạnh một đám khí tới nhiệt độ sát 0 K.
-Phát biểu nào sau đây đúng về nhiệt độ không tuyệt đối?
-A. Là nhiệt độ mà nước tinh khiết đóng băng ở áp suất tiêu chuẩn.
-B. Là nhiệt độ mà các phân tử ngừng tương tác và thế năng của chúng bằng không.
-C. Là nhiệt độ mà nước tinh khiết tồn tại đồng thời ở thể rắn, lỏng và hơi.
-D. Là nhiệt độ mà động năng chuyển động nhiệt của các phân tử bằng không và thế năng của chúng là tối
-thiểu.
-Câu 35. Trên tàu đánh cá, người ta ướp cá bằng đá lạnh. Khi khối đá đang tan ở 0 °C (nhiệt độ không đổi), nội
-năng của khối đá:
-A. tăng vì động năng trung bình của các phân tử tăng
-B. tăng vì khối đá nhận nhiệt làm tăng thế năng của các phân tử.
-C. không đổi vì nhiệt độ không đổi.
-D. giảm vì khối đá toả nhiệt cho cá.
-Câu 36. Một cốc cà phê nóng để nguội dần trên bàn. Coi như không có công thực hiện và cốc chỉ truyền nhiệt
-cho môi trường. Theo định luật I của nhiệt động lực học, nội năng của cà phê:
-A. không đổi vì A = 0. B. tăng vì ΔU = Q > 0.
-C. tăng vì ΔU = −Q > 0. D. giảm vì ΔU = Q < 0.
-Câu 1. Các sông băng ở vùng núi cao đang tan nhanh do nhiệt độ toàn cầu tăng. Xét một khối băng khối lượng
-5,0.104 kg ở 0 °C, hấp thụ năng lượng Mặt Trời với công suất hiệu dụng không đổi 5,0.105 W. Biết nhiệt nóng
-chảy riêng của nước đá là 3,34.105
-J/kg.
-a) Thời gian để khối băng tan hoàn toàn là khoảng 3,3.103
-s.
-b) Khi nhận nhiệt, các phân tử trong băng dao động mạnh hơn đến mức trật tự tinh thể bị phá vỡ và băng
-chuyển sang thể lỏng.
-c) Nhiệt lượng cần để khối băng tan hoàn toàn là 1,67.1010 J.
-d) Ở thể rắn, các phân tử nước đá chuyển động hỗn loạn và có thể trượt lên nhau.
-Câu 2. Pin nhiệt bằng cát là công nghệ lưu trữ điện gió và điện Mặt Trời dưới dạng nhiệt. Để đo nhiệt dung riêng
-của cát, một nhóm học sinh đun 0,50 kg cát trong nhiệt lượng kế bằng dây điện trở có công suất ổn định 20 W và
-ghi nhiệt độ theo thời gian (bảng dưới).
-a) Để đo nhiệt dung riêng của cát, cần đo khối lượng của cát.
-b) Nếu có hao phí nhiệt ra môi trường, nhiệt dung riêng tính được sẽ lớn hơn giá trị thực.
-c) Nhiệt dung riêng của cát đo được xấp xỉ 800 J/kg.K.
-d) Có thể bỏ qua việc cách nhiệt cho nhiệt lượng kế vì hao phí nhiệt không ảnh hưởng đến kết quả đo.
-Câu 3. Vật liệu chuyển pha trong tủ thiết bị viễn thông: Để hạn chế quá nhiệt cho tủ thiết bị thông tin liên lạc
-ngoài trời, người ta đặt một tấm vật liệu chuyển pha sát bộ phận tỏa nhiệt. Vật liệu nóng chảy ở 32 °C, có nhiệt
-nóng chảy riêng 1,5 × 10⁵ J/kg. Bảng ghi nhiệt độ của mẫu có khối lượng 0,40 kg theo nhiệt lượng đã nhận; mẫu
-ban đầu ở đúng nhiệt độ nóng chảy.
-a) Khi vật liệu đông đặc, nó hấp thụ nhiệt lượng từ các thiết bị xung quanh.
-b) Cần cung cấp 6,0 × 10⁴ J để làm nóng chảy hoàn toàn 0,40 kg vật liệu này.
-c) Nhiệt nóng chảy riêng là nhiệt lượng cần cung cấp để làm nóng chảy hoàn toàn 1 kg chất ở nhiệt độ nóng
-chảy.
-d) Ở mức nhiệt lượng 75 kJ, vật liệu vẫn đang trong quá trình nóng chảy.
-Câu 4. Thí nghiệm xác định nhiệt hóa hơi riêng của nước: Một nhóm học sinh đun nước đang sôi bằng dây
-đốt điện công suất không đổi P = 450 W để xác định nhiệt hóa hơi riêng. Bỏ qua nhiệt lượng thất thoát ra môi
-trường. Khối lượng nước được ghi ở hai thời điểm như bảng sau:
-a) Nhiệt hóa hơi riêng tính được của nước là 2,25 × 10⁶ J/kg.
-b) Chỉ cần cân khối lượng nước ban đầu; không cần đo thời gian hoặc công suất dây đốt để xác định nhiệt
-hóa hơi riêng.
-c) Năng lượng điện cung cấp trong khoảng thời gian đo là 6,75 × 10³ J.
-d) Khối lượng nước hóa hơi từ t = 120 s đến t = 270 s là 0,030 kg.
-Câu 5. Thang nhiệt độ trong buồng lưu trữ mẫu y học: Một buồng lưu trữ mẫu xét nghiệm được duy trì ở -80
-°C; phòng thao tác bên ngoài có nhiệt độ 22 °C. Kỹ thuật viên cần kiểm tra cách đổi nhiệt độ và chiều truyền
-năng lượng nhiệt.
-a) Mỗi khoảng 1 °C bằng 1/10 khoảng cách giữa nhiệt độ đông đặc và nhiệt độ sôi của nước tinh khiết ở áp
-suất tiêu chuẩn.
-b) Khi hai vật ở 22 °C và -80 °C tiếp xúc nhau, năng lượng nhiệt truyền từ vật 22 °C sang vật -80 °C.
-c) Nhiệt độ -80 °C tương ứng với khoảng 353 K.
-d) Nhiệt độ không tuyệt đối xấp xỉ -273 °C.
-Câu 6. Nội năng của đĩa phanh xe điện: Trong một phép thử xe điện, đĩa phanh nóng lên sau nhiều lần giảm
-tốc. Xét đĩa phanh là hệ khảo sát và sử dụng quy ước của định luật I nhiệt động lực học: ΔU = A + Q, trong đó A
-là công hệ nhận được và Q là nhiệt lượng hệ nhận được.
-a) Nhiệt dung riêng của một chất là nhiệt lượng cần truyền cho 1 kg chất để nhiệt độ tăng thêm 1 K.
-b) Nội năng của đĩa phanh liên quan đến tổng động năng và thế năng tương tác của các phân tử cấu tạo nên
-nó.
-c) Nội năng của đĩa phanh không thể tăng khi có công cơ học tác dụng lên đĩa.
-d) Nếu đĩa phanh nhận Q = 250 J và nhận công A = 100 J, thì độ biến thiên nội năng là 150 J.
-7. Máy bơm nhiệt được dùng để sưởi ấm nhà trong mùa đông, góp phần giảm phát thải khí nhà kính. Môi chất
-(khí) trong máy lần lượt trải qua: (1) bị máy nén nén lại, nhận công 0,8 kJ và toả nhiệt lượng 0,3 kJ ra thành máy;
-(2) giãn nhanh qua van giãn nở, trao đổi nhiệt không đáng kể và thực hiện công 0,4 kJ.
-a) Ở giai đoạn (2), nhiệt độ của môi chất tăng vì khí thực hiện công.
-b) Ở giai đoạn (1), độ biến thiên nội năng của môi chất là +0,5 kJ.
-c) Theo quy ước dấu của định luật I, khi vật thực hiện công lên vật khác thì A > 0.
-d) Nội năng của vật phụ thuộc vào nhiệt độ và thể tích của vật.
-Câu 8. Máu cuống rốn và tế bào gốc được lưu trữ trong nitơ lỏng để dùng trong y học tái tạo. Một mẫu được đưa
-từ phòng xử lí vào bình nitơ lỏng; nhiệt độ của mẫu và của nitơ lỏng được cho ở bảng dưới.
-a) Mỗi độ chia 1 K bằng 1/273,16 khoảng cách giữa nhiệt độ không tuyệt đối và nhiệt độ điểm ba của nước.
-b) Mỗi độ chia 1 °C bằng 1/273,16 khoảng cách giữa nhiệt độ đóng băng và nhiệt độ sôi của nước tinh khiết.
-c) Khi mẫu đã đạt cùng nhiệt độ với nitơ lỏng, năng lượng nhiệt vẫn truyền từ mẫu sang nitơ lỏng.
-d) Nhiệt độ −196 °C của nitơ lỏng ứng với 77 K.
+Câu 1. Đối tượng nghiên cứu di truyền chủ yếu của Menđen là:
+A. Đậu đũa
+B. Ruồi giấm
+C. Đậu Hà Lan
+D. cây hoa phấn
+Câu 2. Mendel đã bố trí thí nghiệm trên cây đậu Hà lan với các bước sau:
+1. Đề xuất giả thuyết mới.
+2. Tiến hành lai giữa các cặp bố mẹ khác nhau về một vài tính trạng rồi phân tích kết quả lai ở thế hệ F1, F2, F3.
+3. Tạo ra các dòng thuần bằng cách cho các cây tự thụ phấn từ 5 - 7 thế hệ.
+4. Sử dụng toán xác suất thống kê để phân tích kết quả lai sau đó đưa ra giả thuyết giải thích kết quả.
+5. Kiểm chứng giả thuyết.
+6. Đề xuất quy luật di truyền.
+Trật tự nào dưới đây là đúng với phương pháp nghiên cứu của Mendel?
+A. 3 -> 2 -> 4 -> 1 -> 5 -> 6.
+​B. 1 -> 2 -> 4 -> 3 -> 5 -> 6.
+C.  1 -> 3 -> 2 -> 4 -> 6 -> 5.
+​D. 3 -> 2 -> 1 -> 4 -> 6 -> 5.
+Câu 3. Trong thí nghiệm lai một tính trạng của Mendel, để đưa ra quy luật phân li, ông phải thực hiện phép lai trên đậu Hà lan qua mấy thế hệ?
+A. 1
+​B. 2
+​C. 3
+​D. 4
+Câu 4: Các cặp allele di truyền phân li độc lập với nhau trong quá trình giảm phân hình thành giao tử nếu chúng
+A. nằm trên các cặp NST tương đồng khác nhau.
+B. tương tác qua lại với nhau để cùng quy định 1 tính trạng,
+C. cùng nằm trên một cặp NST giới tính.
+D. cùng nằm trên một cặp NST thường.
+Câu 5. Mendel đã chọn đậu Hà lan làm đối tượng nghiên cứu dựa vào đặc điểm chủ yếu nào dưới đây?
+A. Tự thụ phấn chặt chẽ.​B. Số lượng hạt nhiều.
+C. Dễ gieo trồng.​D. Số lượng nhiễm sắc thể ít
+Câu 6. Phương pháp nghiên cứu của Mendel gồm các nội dung sau:
+1. Phân tích và giải thích kết quả lai qua ba thế hệ F1, F2, F3.
+2. Kiểm chứng giả thuyết.
+3. Lai các dòng thuần chủng khác nhau về các cặp tính trạng tương phản.
+4. Đề xuất giả thuyết mới.
+5. Đề xuất quy luật di truyền.
+6. Tạo các dòng thuần chủng bằng cách tự thụ phấn qua nhiều thế hệ.
+Trình tự các bước thí nghiệm trong nghiên cứu là:
+A. 6 -> 3 -> 1 -> 4 -> 2 -> 5.
+B. 6 -> 1 -> 2 -> 3 -> 4 -> 5.
+C. 6 -> 3 -> 2 -> 4 -> 1 -> 5.
+D. 6 -> 1 -> 2 -> 4 -> 3 -> 5.
+Câu 7. Trong thí nghiệm của Mendel về 1 tính trạng trên đậu Hà lan, ông đã tiến hành bố trí thí nghiệm với bao nhiêu cặp tính trạng?
+A. 1
+B. 2
+C. 3
+D. 7
+Câu 8: Cơ sở tế bào học của quy luật phân ly theo quan điểm di truyền học hiện đại
+A. Sự phân ly và tái tổ hợp của cặp nhân tố di truyền trong giảm phân và thụ tinh
+B. Sự tổ hợp của cặp NST tương đồng trong thụ tinh
+C. Sự phân ly đồng đều của NST trong mỗi cặp tương đồng khi giảm phân
+D. Sự phân ly của cặp NST tương đồng trong nguyên phân.
+Câu 9. Ở các loài sinh vật nhân thực, hiện tượng các allele thuộc các locus gene khác nhau cùng quy định một tính trạng được gọi là:
+A. Tương tác gene.​B. Hoán vị gene
+C. Tác động đa hiệu của gene.​D. Liên kết gene.
+Câu 10. Ở các loài sinh vật nhân thực, tương tác gene không allele là hiện tượng:
+A. Các allele thuộc cùng một locus gene cùng quy định một tính trạng
+B. Các allele thuộc các locus gene khác nhau cùng quy định một tính trạng
+C. Các allele thuộc các locus gene khác nhau cùng quy định các tính trạng khác nhau
+D. Các allele thuộc các locus gene trên NST giới tính.
+Câu 11. Tương tác gen được hình thành do tác động trực tiếp của:
+A. Sản phẩm của các gen với nhau.
+B. Các gen tác động với nhau và tạo ra một sản phẩm duy nhất.
+C. Các tính trạng do gen quy định tác động qua lại với nhau trong một kiểu gen.
+D. Sản phẩm của gen này tác động một gen khác làm gen đó không hoạt động.
+Câu 12. Cho lai hai cây bí quả tròn với nhau, đời con thu được 272 cây bí quả tròn, 183 cây bí quả bầu dục và 31 cây bí quả dài. Sự di truyền tính trạng hình dạng quả bí tuân theo quy luật:
+A. Phân li độc lập
+B. Liên kết gen hoàn toàn
+C. Tương tác bổ sung
+D. Tương tác cộng gộp.
+Câu 13. Thực chất của tương tác gen là:
+A. Sản phẩm của các gen tác động qua lại với nhau trong sự hình thành tính trạng
+B. Các gen tác động qua lại với môi trường trong sự hình thành một kiểu hình.
+C. Các tính trạng do gen quy định tác động qua lại với nhau trong một kiểu gen.
+D. Sản phẩm của gen này tác động lên sự biểu hiện của một gen khác trong một kiểu gen.
+Câu 14. Ở một loài thực vật xét 2 cặp gen (A, a và B, b); trong kiểu gen có mặt cả 2 gen trội A và B quy định kiểu hình hoa đỏ, các kiểu gen còn lại quy định kiểu hình hoa trắng. Số kiểu gen quy định kiểu hình hoa đỏ tối đa trong loài là?
+A. 3
+B. 2
+C. 1
+D. 4
+Câu 15: Hiện tượng di truyền những tính trạng do gene nằm trên NST X quy định và không có allele tương ứng trên NST Y có đặc điểm di truyền nào sau đây?
+A. Di truyền theo dòng mẹ.​B. Di truyền thẳng.
+C. Di chuyền chéo.​D. Tính trạng phân bố đồng đều ở 2 giới.
+Câu 16: Bệnh nào sau đây ở người là bệnh di truyền liên kết với giới tính?
+A. Mù màu.​
+B. Ung thư máu.
+C. Bạch tạng.​
+D. Đao.
+Câu 17: Hiện tượng di truyền những tính trạng do gene nằm trên NST Y quy định và không có allele tương ứng trên NST X có đặc điểm di truyền nào sau đây?
+A. Di truyền theo dòng mẹ.
+​B. Di truyền thẳng.
+C. Di chuyền chéo.
+​D. Tính trạng phân bố đồng đều ở 2 giới.
+Câu 18: Bệnh nào sau đây ở người là bệnh di truyền liên kết với giới tính?
+A. Máu khó đông .
+​B. Ung thư máu.
+​C. Bạch tạng.
+​D. Đao.
+Câu 19: Phát biểu nào là không đúng khi nói về liên kết gene?
+A. Liên kết gene làm hạn chế xuất hiện các biến dị tổ hợp
+B. Liên kết gene là do các gene cùng nằm trên 1 NST nên không thể phân li độc lập với nhau được
+C. Số nhóm liên kết tương ứng với số NST lưỡng bội của loài
+D. Liên kết gene đảm bảo sự di truyền bền vững của từng nhóm tính trạng
+Câu 20. Khái niệm nào dưới đây về hoán vị gene là đúng?
+A. Hiện tượng các gene tương ứng trên cặp NST tương đồng đổi chỗ cho nhau.
+B. Tạo ra nhiều biến dị tổ hợp cung cấp cho tiến hóa và chọn giống.
+C. Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại
+D. Tổ hợp những gene có lợi với nhau trong một nhóm gene liên kết.
+Câu 21: Phát biểu nào sau đây là đúng khi nói về liên kết gene?
+A. Số nhóm gene liên kết ở mỗi loài tương ứng với số NST trong bộ NST lưỡng bội (2n) của loài đó
+B. Liên kết gene hoàn toàn tạo điều kiện cho các gene quý có dịp tổ hợp lại với nhau
+C. Các gene trên cùng 1 NST phân li cùng nhau và làm thành nhóm gene liên kết
+D. Liên kết gene hoàn toàn làm tăng xuất hiện các biến dị tổ hợp
+Câu 22: Phát biểu nào dưới đây về quy luật hoán vị gene là không đúng?
+A. Làm xuất hiện các tổ hợp gene mới từ sự đổi chỗ giữa các allele nằm trên các NST khác nhau của cặp tương đồng.
+B. Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại
+C. Do xu hướng chủ yếu của các gene là liên kết nên trong giảm phân tần số hoán vị gene không vượt quá 50%.
+D. Cơ sở tế bào học của quy luật hoán vị gene là hiện tượng trao đổi chéo giữa các cromatit của cặp NST tương đồng xảy ra trong quá trình giảm phân I.
+Câu 23. Khái niệm nào dưới đây về đột biến NST là đúng?
+A. Là những biến đổi trong cấu trúc hoặc số lượng NST trong tế bào.
+B. Là những biến đổi đồng loạt trước cùng một điều kiện sống.
+C. Những biến đổi có khả năng di truyền cho thế hệ sau.
+D. Những biến đổi do rối loạn quá trình phân bào.
+Câu 24: Phát biểu nào sau đây về đột biến cấu trúc NST là không đúng?
+A. Đột biến cấu trúc NST chỉ xảy ra ở NST thường mà không xảy ra ở NST giới tính.
+B. Đột biến mất đoạn làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến.
+C. Đột biến lặp đoạn NST có thể sẽ làm phát sinh các gene mới
+D. Đột biến đảo đoạn không làm thay đổi số lượng và thành phần gene của một NST.
+Câu 25. Hình vẽ bên mô tả đột biến cấu trúc NST dạng
+A. lặp đoạn
+​B. chuyển đoạn
+​C. mất đoạn
+​D. đảo đoạn
+Câu 26: Loại đột biến nào sau đây là đột biến số lượng NST?
+A. đột biến mất đoạn.
+B. Đột biến lặp đoạn.
+C. Đột biến đa bội.
+D. Đột biến đảo đoạn.
+Câu 27: Đột biến lệch bội là sự biến đổi số lượng NST liên quan tới
+A. một số cặp NST.
+​B. một số hoặc toàn bộ các cặp NST.
+C. một, một số hoặc toàn bộ các cặp NST.
+​D. một hoặc một số cặp NST.
+Câu 28: Khẳng định nào sau đây về đột biến nhiễm sắc thể là không đúng?
+A. Biến đổi về số lượng NST trong tế bào.
+B. Biến đổi về cấu trúc NST trong tế bào.
+C. Là những biến đổi về cấu trúc hoặc số lượng NST trong tế bào.
+D. Là những biến đổi đồng loạt trước cùng một điều kiện sống.
+Câu 29: Khi nói về đột biến cấu trúc nhiễm sắc thể, phát biểu nào sau đây đúng?
+A. Đột biến cấu trúc nhiễm sắc thể chỉ xảy ra ở NST thường mà không xảy ra ở NST giới tính.
+B. Đột biến đảo đoạn làm cho gene từ nhóm liên kết này chuyển sang nhóm liên kết khác.
+C. Đột biến mất đoạn không làm thay đổi số lượng gene trên nhiễm sắc thể.
+D. Đột biến mất đoạn làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến.
+Câu 30. Hình vẽ bên mô tả đột biến cấu trúc NST dạng
+A. lặp đoạn
+B. chuyển đoạn
+C. Mất đoạn.
+D. Đảo đoạn.
