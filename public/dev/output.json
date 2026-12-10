@@ -8,356 +8,435 @@
     {
       "id": 1,
       "type": "multiple_choice",
-      "question": "Đối tượng nghiên cứu di truyền chủ yếu của Menđen là:",
+      "question": "Máy nén khí trong công nghiệp nén không khí trong xi-lanh. Khi thể tích khí giảm và nhiệt độ được giữ\nkhông đổi, áp suất khí tăng. Theo mô hình động học phân tử chất khí, nguyên nhân chính là",
       "options": [
-        "Đậu đũa",
-        "Ruồi giấm",
-        "Đậu Hà Lan",
-        "cây hoa phấn"
+        "mật độ phân tử tăng.",
+        "số phân tử khí trong xi-lanh giảm.",
+        "kích thước của phân tử giảm.",
+        "tốc độ trung bình của phân tử tăng."
       ],
-      "answer": 2
+      "answer": 0
     },
     {
       "id": 2,
       "type": "multiple_choice",
-      "question": "Mendel đã bố trí thí nghiệm trên cây đậu Hà lan với các bước sau:\n1. Đề xuất giả thuyết mới.\n2. Tiến hành lai giữa các cặp bố mẹ khác nhau về một vài tính trạng rồi phân tích kết quả lai ở thế hệ F1, F2, F3.\n3. Tạo ra các dòng thuần bằng cách cho các cây tự thụ phấn từ 5 - 7 thế hệ.\n4. Sử dụng toán xác suất thống kê để phân tích kết quả lai sau đó đưa ra giả thuyết giải thích kết quả.\n5. Kiểm chứng giả thuyết.\n6. Đề xuất quy luật di truyền.\nTrật tự nào dưới đây là đúng với phương pháp nghiên cứu của Mendel?",
+      "question": "Để tính số mol khí helium nạp vào một bóng thám không, kĩ thuật viên dùng phương trình Clapeyron pV\n= nRT. Hằng số khí lí tưởng R trong phương trình này có giá trị và đơn vị là",
       "options": [
-        "3 -> 2 -> 4 -> 1 -> 5 -> 6.",
-        "1 -> 2 -> 4 -> 3 -> 5 -> 6.",
-        "1 -> 3 -> 2 -> 4 -> 6 -> 5.",
-        "3 -> 2 -> 1 -> 4 -> 6 -> 5."
+        "8,31 J/(mol·K).",
+        "1,38·10⁻²³ J/K.",
+        "8,31 J/(kg·K).",
+        "22,4 J/(mol·K)."
       ],
       "answer": 0
     },
     {
       "id": 3,
       "type": "multiple_choice",
-      "question": "Trong thí nghiệm lai một tính trạng của Mendel, để đưa ra quy luật phân li, ông phải thực hiện phép lai trên đậu Hà lan qua mấy thế hệ?",
+      "question": "Một nhóm học sinh dùng bộ thí nghiệm gồm xi-lanh trong suốt nối với áp kế để khảo sát khí bị nén chậm\nkhi nhiệt độ không đổi. Kết quả đo được ghi ở bảng sau:",
       "options": [
-        "1",
-        "2",
-        "3",
-        "4"
-      ],
-      "answer": 2
-    },
-    {
-      "id": 4,
-      "type": "multiple_choice",
-      "question": "Các cặp allele di truyền phân li độc lập với nhau trong quá trình giảm phân hình thành giao tử nếu chúng",
-      "options": [
-        "nằm trên các cặp NST tương đồng khác nhau.",
-        "tương tác qua lại với nhau để cùng quy định 1 tính trạng,",
-        "cùng nằm trên một cặp NST giới tính.",
-        "cùng nằm trên một cặp NST thường."
+        "Tích pV gần như không đổi.",
+        "p tỉ lệ thuận với V.",
+        "Tổng p + V gần như không đổi.",
+        "Thương p/V gần như không đổi"
       ],
       "answer": 0
     },
     {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Khi quy đổi lượng khí CO₂ thải ra trong một nghiên cứu về khí nhà kính, người ta dùng thể tích mol của\nkhí lí tưởng. Ở điều kiện tiêu chuẩn (273 K; 1,013·10⁵ Pa), 1 mol khí lí tưởng bất kì có thể tích xấp xỉ",
+      "options": [
+        "224 L.",
+        "2,24 L.",
+        "1,00 L.",
+        "22,4 L."
+      ],
+      "answer": 3
+    },
+    {
       "id": 5,
       "type": "multiple_choice",
-      "question": "Mendel đã chọn đậu Hà lan làm đối tượng nghiên cứu dựa vào đặc điểm chủ yếu nào dưới đây?",
+      "question": "Để mô tả sự biến đổi của không khí trong khí quyển, các nhà khí tượng học thường dùng mô hình khí lí\ntưởng. Đặc điểm nào sau đây không thuộc mô hình khí lí tưởng?",
       "options": [
-        "Tự thụ phấn chặt chẽ.B. Số lượng hạt nhiều.",
-        "Dễ gieo trồng.D. Số lượng nhiễm sắc thể ít"
+        "Lực hút giữa các phân tử khí rất lớn nên chúng luôn dính vào nhau.",
+        "Va chạm giữa các phân tử khí là va chạm hoàn toàn đàn hồi.",
+        "Các phân tử khí được coi là các chất điểm.",
+        "Các phân tử khí không tương tác với nhau khi chưa va chạm."
       ],
       "answer": 0
     },
     {
       "id": 6,
       "type": "multiple_choice",
-      "question": "Phương pháp nghiên cứu của Mendel gồm các nội dung sau:\n1. Phân tích và giải thích kết quả lai qua ba thế hệ F1, F2, F3.\n2. Kiểm chứng giả thuyết.\n3. Lai các dòng thuần chủng khác nhau về các cặp tính trạng tương phản.\n4. Đề xuất giả thuyết mới.\n5. Đề xuất quy luật di truyền.\n6. Tạo các dòng thuần chủng bằng cách tự thụ phấn qua nhiều thế hệ.\nTrình tự các bước thí nghiệm trong nghiên cứu là:",
+      "question": "Trong lò nung gốm, nhiệt độ khí tăng từ 27 °C lên 327 °C. Động năng tịnh tiến trung bình của các phân\ntử khí",
       "options": [
-        "6 -> 3 -> 1 -> 4 -> 2 -> 5.",
-        "6 -> 1 -> 2 -> 3 -> 4 -> 5.",
-        "6 -> 3 -> 2 -> 4 -> 1 -> 5.",
-        "6 -> 1 -> 2 -> 4 -> 3 -> 5."
+        "tăng 2 lần.",
+        "tăng 4 lần.",
+        "tăng khoảng 12,1 lần.",
+        "không thay đổi."
       ],
       "answer": 0
     },
     {
       "id": 7,
       "type": "multiple_choice",
-      "question": "Trong thí nghiệm của Mendel về 1 tính trạng trên đậu Hà lan, ông đã tiến hành bố trí thí nghiệm với bao nhiêu cặp tính trạng?",
+      "question": "Một nhiệt kế khí đơn giản gồm bình cầu chứa khí được nối với ống thuỷ tinh nằm ngang có một giọt thuỷ\nngân đóng vai trò pit-tông, áp suất khí trong bình luôn bằng áp suất khí quyển. Ở 27 °C, thể tích khí là 120 cm³.\nKhi đặt nhiệt kế vào cơ thể bệnh nhân, thể tích khí là 125 cm³. Nhiệt độ của bệnh nhân là",
       "options": [
-        "1",
-        "2",
-        "3",
-        "7"
+        "37,5 °C.",
+        "39,5 °C.",
+        "38,5 °C.",
+        "40,5 °C."
       ],
-      "answer": 0
+      "answer": 1
     },
     {
       "id": 8,
       "type": "multiple_choice",
-      "question": "Cơ sở tế bào học của quy luật phân ly theo quan điểm di truyền học hiện đại",
+      "question": "Một bình khí nén có thể tích không đổi, được để ngoài nắng nên nhiệt độ khí trong bình tăng. Hệ thức\nliên hệ giữa áp suất p và nhiệt độ tuyệt đối T của lượng khí trong bình giữa hai trạng thái 1 và 2 là",
       "options": [
-        "Sự phân ly và tái tổ hợp của cặp nhân tố di truyền trong giảm phân và thụ tinh",
-        "Sự tổ hợp của cặp NST tương đồng trong thụ tinh",
-        "Sự phân ly đồng đều của NST trong mỗi cặp tương đồng khi giảm phân",
-        "Sự phân ly của cặp NST tương đồng trong nguyên phân."
+        "p₁T₁² = p₂T₂².",
+        "p₁/T₁ = p₂/T₂.",
+        "p₁T₁ = p₂T₂.",
+        "p₁ + T₁ = p₂ + T₂."
       ],
-      "answer": 0
+      "answer": 1
     },
     {
       "id": 9,
       "type": "multiple_choice",
-      "question": "Ở các loài sinh vật nhân thực, hiện tượng các allele thuộc các locus gene khác nhau cùng quy định một tính trạng được gọi là:",
+      "question": "Sau khi xịt nước hoa ở một góc của căn phòng kín, chỉ sau ít phút người ở góc đối diện đã ngửi thấy mùi\nhương. Hiện tượng này là bằng chứng cho nội dung nào của mô hình động học phân tử chất khí?",
       "options": [
-        "Tương tác gene.B. Hoán vị gene",
-        "Tác động đa hiệu của gene.D. Liên kết gene."
+        "Các phân tử khí chuyển động hỗn loạn, không ngừng.",
+        "Các phân tử khí đứng yên khi nhiệt độ thấp.",
+        "Phân tử khí có kích thước rất lớn.",
+        "Lực liên kết giữa các phân tử khí rất mạnh."
       ],
       "answer": 0
     },
     {
       "id": 10,
       "type": "multiple_choice",
-      "question": "Ở các loài sinh vật nhân thực, tương tác gene không allele là hiện tượng:",
+      "question": "Nồi hấp tiệt trùng dụng cụ y tế là một thùng kín có thể tích không đổi. Khi nhiệt độ khí trong nồi tăng\ntừ 300 K lên 400 K (số phân tử khí không đổi), áp suất khí trong nồi",
       "options": [
-        "Các allele thuộc cùng một locus gene cùng quy định một tính trạng",
-        "Các allele thuộc các locus gene khác nhau cùng quy định một tính trạng",
-        "Các allele thuộc các locus gene khác nhau cùng quy định các tính trạng khác nhau",
-        "Các allele thuộc các locus gene trên NST giới tính."
-      ],
-      "answer": 1
-    },
-    {
-      "id": 11,
-      "type": "multiple_choice",
-      "question": "Tương tác gen được hình thành do tác động trực tiếp của:",
-      "options": [
-        "Sản phẩm của các gen với nhau.",
-        "Các gen tác động với nhau và tạo ra một sản phẩm duy nhất.",
-        "Các tính trạng do gen quy định tác động qua lại với nhau trong một kiểu gen.",
-        "Sản phẩm của gen này tác động một gen khác làm gen đó không hoạt động."
-      ],
-      "answer": 0
-    },
-    {
-      "id": 12,
-      "type": "multiple_choice",
-      "question": "Cho lai hai cây bí quả tròn với nhau, đời con thu được 272 cây bí quả tròn, 183 cây bí quả bầu dục và 31 cây bí quả dài. Sự di truyền tính trạng hình dạng quả bí tuân theo quy luật:",
-      "options": [
-        "Phân li độc lập",
-        "Liên kết gen hoàn toàn",
-        "Tương tác bổ sung",
-        "Tương tác cộng gộp."
-      ],
-      "answer": 2
-    },
-    {
-      "id": 13,
-      "type": "multiple_choice",
-      "question": "Thực chất của tương tác gen là:",
-      "options": [
-        "Sản phẩm của các gen tác động qua lại với nhau trong sự hình thành tính trạng",
-        "Các gen tác động qua lại với môi trường trong sự hình thành một kiểu hình.",
-        "Các tính trạng do gen quy định tác động qua lại với nhau trong một kiểu gen.",
-        "Sản phẩm của gen này tác động lên sự biểu hiện của một gen khác trong một kiểu gen."
-      ],
-      "answer": 0
-    },
-    {
-      "id": 14,
-      "type": "multiple_choice",
-      "question": "Ở một loài thực vật xét 2 cặp gen (A, a và B, b); trong kiểu gen có mặt cả 2 gen trội A và B quy định kiểu hình hoa đỏ, các kiểu gen còn lại quy định kiểu hình hoa trắng. Số kiểu gen quy định kiểu hình hoa đỏ tối đa trong loài là?",
-      "options": [
-        "3",
-        "2",
-        "1",
-        "4"
+        "không thay đổi.",
+        "giảm khoảng 1,33 lần.",
+        "tăng khoảng 1,78 lần.",
+        "tăng khoảng 1,33 lần."
       ],
       "answer": 3
     },
     {
-      "id": 15,
+      "id": 11,
       "type": "multiple_choice",
-      "question": "Hiện tượng di truyền những tính trạng do gene nằm trên NST X quy định và không có allele tương ứng trên NST Y có đặc điểm di truyền nào sau đây?",
+      "question": "Một lượng khí CO₂ trong bình chữa cháy chuyển từ trạng thái 1 (p₁, V₁, T₁) sang trạng thái 2 (p₂, V₂, T₂).\nHệ thức nào sau đây mô tả đúng phương trình trạng thái của khí lí tưởng?",
       "options": [
-        "Di truyền theo dòng mẹ.B. Di truyền thẳng.",
-        "Di chuyền chéo.D. Tính trạng phân bố đồng đều ở 2 giới."
+        "p₁T₁/V₁ = p₂T₂/V₂.",
+        "p₁V₁T₁ = p₂V₂T₂.",
+        "p₁/(V₁T₁) = p₂/(V₂T₂).",
+        "p₁V₁/T₁ = p₂V₂/T₂."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "Trong ống đèn neon quảng cáo, khí neon ở áp suất thấp được coi là khí lí tưởng. Theo mô hình khí lí\ntưởng, va chạm của các phân tử khí với nhau và với thành ống là va chạm",
+      "options": [
+        "hoàn toàn mềm (không đàn hồi).",
+        "làm các phân tử dính vào nhau.",
+        "chỉ đàn hồi một phần.",
+        "hoàn toàn đàn hồi."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Trong nghiên cứu khí trong buồng chân không, áp suất p của khí lí tưởng tác dụng lên thành bình được\nliên hệ với mật độ phân tử μ và động năng tịnh tiến trung bình Ēd của phân tử bằng hệ thức",
+      "options": [
+        "p = (1/3)·μ·Ēd.",
+        "p = (3/2)·μ·Ēd.",
+        "p = (2/3)·μ·Ēd.",
+        "p = μ·Ēd"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Khí trong bình kín của một cảm biến áp suất biến đổi từ trạng\nthái 1 sang trạng thái 2 theo đồ thị p–T ở Hình bên (đường\nthẳng kéo dài đi qua gốc toạ độ). Đây là quá trình",
+      "options": [
+        "đẳng áp.",
+        "đẳng tích.",
+        "đẳng nhiệt.",
+        "cả ba thông số p, V, T đều thay đổi."
       ],
       "answer": 1
     },
     {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Khi quan sát các hạt khói trong ống thuỷ tinh kín dưới kính hiển vi, người ta thấy các hạt khói chuyển\nđộng hỗn loạn, không ngừng. Kết quả thí nghiệm này chứng tỏ các phân tử không khí",
+      "options": [
+        "chỉ dao động quanh vị trí cân bằng.",
+        "đứng yên tại những vị trí xác định.",
+        "chuyển động hỗn loạn, không ngừng.",
+        "chỉ chuyển động theo một phương nhất định."
+      ],
+      "answer": 2
+    },
+    {
       "id": 16,
       "type": "multiple_choice",
-      "question": "Bệnh nào sau đây ở người là bệnh di truyền liên kết với giới tính?",
+      "question": "Hai bình A và B được nối với nhau bằng ống có van. Bình A có thể tích 4,0 L chứa khí ở áp suất 3,0·10⁵\nPa; bình B có thể tích 2,0 L đã được hút chân không. Mở van để khí giãn sang bình B, coi nhiệt độ không đổi.\nÁp suất khí sau khi cân bằng là",
       "options": [
-        "Mù màu.",
-        "Ung thư máu.",
-        "Bạch tạng.",
-        "Đao."
+        "1,5·10⁵ Pa.",
+        "1,0·10⁵ Pa.",
+        "2,0·10⁵ Pa.",
+        "1,8·10⁵ Pa."
       ],
-      "answer": 0
+      "answer": 2
     },
     {
       "id": 17,
       "type": "multiple_choice",
-      "question": "Hiện tượng di truyền những tính trạng do gene nằm trên NST Y quy định và không có allele tương ứng trên NST X có đặc điểm di truyền nào sau đây?",
+      "question": "Khi nghiên cứu khí trong ống chân không, người ta nói nhiệt độ tuyệt đối của chất khí là số đo của đại\nlượng nào sau đây của các phân tử khí?",
       "options": [
-        "Di truyền theo dòng mẹ.",
-        "Di truyền thẳng.",
-        "Di chuyền chéo.",
-        "Tính trạng phân bố đồng đều ở 2 giới."
+        "Kích thước trung bình.",
+        "Động năng tịnh tiến trung bình.",
+        "Khối lượng trung bình.",
+        "Mật độ phân tử."
       ],
       "answer": 1
     },
     {
       "id": 18,
       "type": "multiple_choice",
-      "question": "Bệnh nào sau đây ở người là bệnh di truyền liên kết với giới tính?",
+      "question": "Một nhóm học sinh nối bình cầu chứa không khí với ống mao dẫn có giọt nước để giữ áp suất khí không\nđổi, rồi đo thể tích khí theo nhiệt độ như bảng sau:\nNếu tiếp tục làm nóng khí đến 100 °C thì thể tích khí dự đoán là",
       "options": [
-        "Máu khó đông .",
-        "Ung thư máu.",
-        "Bạch tạng.",
-        "Đao."
+        "74,6 cm³.",
+        "80,6 cm³.",
+        "98,0 cm³.",
+        "86,6 cm³."
       ],
       "answer": 0
     },
     {
       "id": 19,
       "type": "multiple_choice",
-      "question": "Phát biểu nào là không đúng khi nói về liên kết gene?",
+      "question": "Trong thí nghiệm khảo sát khí bị nén trong xi-lanh có nối với áp kế, nhiệt độ của khí được giữ không\nđổi. Trong hệ toạ độ (p, V), đồ thị biểu diễn sự phụ thuộc của áp suất p vào thể tích V của lượng khí này có dạng",
       "options": [
-        "Liên kết gene làm hạn chế xuất hiện các biến dị tổ hợp",
-        "Liên kết gene là do các gene cùng nằm trên 1 NST nên không thể phân li độc lập với nhau được",
-        "Số nhóm liên kết tương ứng với số NST lưỡng bội của loài",
-        "Liên kết gene đảm bảo sự di truyền bền vững của từng nhóm tính trạng"
-      ],
-      "answer": 2
-    },
-    {
-      "id": 20,
-      "type": "multiple_choice",
-      "question": "Khái niệm nào dưới đây về hoán vị gene là đúng?",
-      "options": [
-        "Hiện tượng các gene tương ứng trên cặp NST tương đồng đổi chỗ cho nhau.",
-        "Tạo ra nhiều biến dị tổ hợp cung cấp cho tiến hóa và chọn giống.",
-        "Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại",
-        "Tổ hợp những gene có lợi với nhau trong một nhóm gene liên kết."
-      ],
-      "answer": 0
-    },
-    {
-      "id": 21,
-      "type": "multiple_choice",
-      "question": "Phát biểu nào sau đây là đúng khi nói về liên kết gene?",
-      "options": [
-        "Số nhóm gene liên kết ở mỗi loài tương ứng với số NST trong bộ NST lưỡng bội (2n) của loài đó",
-        "Liên kết gene hoàn toàn tạo điều kiện cho các gene quý có dịp tổ hợp lại với nhau",
-        "Các gene trên cùng 1 NST phân li cùng nhau và làm thành nhóm gene liên kết",
-        "Liên kết gene hoàn toàn làm tăng xuất hiện các biến dị tổ hợp"
-      ],
-      "answer": 2
-    },
-    {
-      "id": 22,
-      "type": "multiple_choice",
-      "question": "Phát biểu nào dưới đây về quy luật hoán vị gene là không đúng?",
-      "options": [
-        "Làm xuất hiện các tổ hợp gene mới từ sự đổi chỗ giữa các allele nằm trên các NST khác nhau của cặp tương đồng.",
-        "Trên cùng một NST, các gene nằm càng xa nhau thì tần số hoán vị gene càng bé và ngược lại",
-        "Do xu hướng chủ yếu của các gene là liên kết nên trong giảm phân tần số hoán vị gene không vượt quá 50%.",
-        "Cơ sở tế bào học của quy luật hoán vị gene là hiện tượng trao đổi chéo giữa các cromatit của cặp NST tương đồng xảy ra trong quá trình giảm phân I."
+        "đoạn thẳng đi qua gốc toạ độ.",
+        "một nhánh của đường hypebol.",
+        "đoạn thẳng song song với trục V.",
+        "một nhánh của đường parabol."
       ],
       "answer": 1
     },
     {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Người nông dân dùng bình phun thuốc bảo vệ thực vật, bơm\ntay nén một lượng khí xác định trong bình sao cho nhiệt độ\nkhí không đổi. Hình bên là đường biểu diễn quá trình nén khí\ntừ trạng thái A đến trạng thái",
+      "options": [
+        "Áp suất khí ở trạng thái B là",
+        "2,5·10⁵ Pa.",
+        "2,0·10⁵ Pa.",
+        "1,8·10⁵ Pa.",
+        "1,2·10⁵ Pa."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Ở tầng cao của khí quyển, phân tử hydrogen (H₂) và phân tử nitrogen (N₂) có cùng nhiệt độ, khối lượng\nphân tử H₂ nhỏ hơn khối lượng phân tử N₂. Nhận định nào sau đây đúng?",
+      "options": [
+        "Động năng tịnh tiến trung bình và tốc độ trung bình của hai loại phân tử đều bằng nhau.",
+        "Động năng tịnh tiến trung bình của hai loại phân tử bằng nhau, tốc độ trung bình của H₂ lớn hơn.",
+        "Động năng tịnh tiến trung bình của H₂ lớn hơn, tốc độ trung bình của hai loại phân tử bằng nhau.",
+        "Động năng tịnh tiến trung bình và tốc độ trung bình của N₂ đều lớn hơn."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Trong khoa học vật liệu, hằng số Boltzmann k được dùng để liên hệ nhiệt độ với động năng của phân\ntử. Gọi R là hằng số khí lí tưởng và NA là số Avogadro. Hằng số Boltzmann được xác định bởi biểu thức",
+      "options": [
+        "k = R·NA.",
+        "k = 1/(R·NA).",
+        "k = NA/R.",
+        "k = R/NA."
+      ],
+      "answer": 3
+    },
+    {
       "id": 23,
       "type": "multiple_choice",
-      "question": "Khái niệm nào dưới đây về đột biến NST là đúng?",
+      "question": "Động cơ ion của một số tàu vũ trụ sử dụng khí xenon, được coi là khí lí tưởng trước khi bị ion hoá. Động\nnăng tịnh tiến trung bình Ēd của một phân tử khí ở nhiệt độ tuyệt đối T được tính bằng biểu thức",
       "options": [
-        "Là những biến đổi trong cấu trúc hoặc số lượng NST trong tế bào.",
-        "Là những biến đổi đồng loạt trước cùng một điều kiện sống.",
-        "Những biến đổi có khả năng di truyền cho thế hệ sau.",
-        "Những biến đổi do rối loạn quá trình phân bào."
+        "k·T.",
+        "(3/2)·k·T.",
+        "(2/3)·k·T.",
+        "(3/2)·R·T."
       ],
-      "answer": 0
+      "answer": 1
     },
     {
       "id": 24,
       "type": "multiple_choice",
-      "question": "Phát biểu nào sau đây về đột biến cấu trúc NST là không đúng?",
+      "question": "Một xe tải chạy đường dài dưới trời nắng gắt, nhiệt độ khí trong lốp xe tăng từ 27 °C lên 57 °C. Coi thể\ntích lốp và lượng khí trong lốp không đổi. Áp suất khí trong lốp",
       "options": [
-        "Đột biến cấu trúc NST chỉ xảy ra ở NST thường mà không xảy ra ở NST giới tính.",
-        "Đột biến mất đoạn làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến.",
-        "Đột biến lặp đoạn NST có thể sẽ làm phát sinh các gene mới",
-        "Đột biến đảo đoạn không làm thay đổi số lượng và thành phần gene của một NST."
+        "tăng khoảng 10%.",
+        "tăng khoảng 2,1 lần.",
+        "giảm khoảng 10%.",
+        "không thay đổi."
       ],
       "answer": 0
     },
     {
       "id": 25,
       "type": "multiple_choice",
-      "question": "Hình vẽ bên mô tả đột biến cấu trúc NST dạng",
+      "question": "Bộ mở cửa thông gió tự động của nhà kính gồm một xi-lanh kín có pit-tông nhẹ chuyển động tự do, áp\nsuất khí trong xi-lanh luôn bằng áp suất khí quyển. Ở 7 °C, thể tích khí là 14 cm³. Cửa bắt đầu mở khi thể tích\nkhí tăng đến 15 cm³. Nhiệt độ trong nhà kính khi cửa bắt đầu mở là",
       "options": [
-        "lặp đoạn",
-        "chuyển đoạn",
-        "mất đoạn",
-        "đảo đoạn"
+        "7,5 °C.",
+        "27 °C.",
+        "30 °C.",
+        "300 °C."
       ],
-      "answer": 2
+      "answer": 1
     },
     {
       "id": 26,
       "type": "multiple_choice",
-      "question": "Loại đột biến nào sau đây là đột biến số lượng NST?",
+      "question": "Khi hít vào, lồng ngực giãn nở làm thể tích phổi tăng. Coi lượng khí trong phổi xác định và nhiệt độ\nkhông đổi thì áp suất khí trong phổi giảm. Mối quan hệ này tuân theo định luật Boyle, được biểu diễn bằng hệ\nthức",
       "options": [
-        "đột biến mất đoạn.",
-        "Đột biến lặp đoạn.",
-        "Đột biến đa bội.",
-        "Đột biến đảo đoạn."
+        "p₁ + V₁ = p₂ + V₂.",
+        "p₁/V₁ = p₂/V₂.",
+        "p₁V₁² = p₂V₂².",
+        "p₁V₁ = p₂V₂."
       ],
-      "answer": 2
+      "answer": 3
     },
     {
       "id": 27,
       "type": "multiple_choice",
-      "question": "Đột biến lệch bội là sự biến đổi số lượng NST liên quan tới",
+      "question": "Một quả bóng bay chứa lượng khí xác định được làm lạnh\ntrong ngăn mát tủ lạnh, áp suất khí trong bóng coi như không\nđổi. Hình bên biểu diễn quá trình biến đổi từ trạng thái A\n(trong phòng) đến trạng thái B (trong tủ lạnh). Nhiệt độ trong\nngăn mát của tủ lạnh là",
       "options": [
-        "một số cặp NST.",
-        "một số hoặc toàn bộ các cặp NST.",
-        "một, một số hoặc toàn bộ các cặp NST.",
-        "một hoặc một số cặp NST."
+        "25 °C.",
+        "11 °C.",
+        "2 °C.",
+        "5 °C."
       ],
-      "answer": 3
+      "answer": 2
     },
     {
       "id": 28,
       "type": "multiple_choice",
-      "question": "Khẳng định nào sau đây về đột biến nhiễm sắc thể là không đúng?",
+      "question": "Một bình oxygen y tế có thể tích không đổi được đặt trong phòng có nhiệt độ ổn định. Khi nạp thêm khí\nvào bình, số chỉ của áp kế gắn trên bình tăng lên. Theo mô hình động học phân tử chất khí, nguyên nhân của hiện\ntượng này là",
       "options": [
-        "Biến đổi về số lượng NST trong tế bào.",
-        "Biến đổi về cấu trúc NST trong tế bào.",
-        "Là những biến đổi về cấu trúc hoặc số lượng NST trong tế bào.",
-        "Là những biến đổi đồng loạt trước cùng một điều kiện sống."
+        "lực hút giữa các phân tử khí tăng lên.",
+        "kích thước của các phân tử khí tăng lên.",
+        "mật độ phân tử tăng.",
+        "tốc độ trung bình của mỗi phân tử khí tăng lên."
       ],
-      "answer": 3
+      "answer": 2
     },
     {
       "id": 29,
       "type": "multiple_choice",
-      "question": "Khi nói về đột biến cấu trúc nhiễm sắc thể, phát biểu nào sau đây đúng?",
+      "question": "Hệ thống phanh hơi của xe buýt dùng bình chứa khí nén. Khảo\nsát một lượng khí xác định trong bình ở nhiệt độ không đổi,\nngười ta vẽ đồ thị biểu diễn p theo 1/V như Hình bên. Điểm\nA ứng với pA = 1,0·10⁵ Pa và 1/VA = 0,25 L⁻¹. Thể tích khí ở\ntrạng thái B có áp suất 2,5·10⁵ Pa là",
       "options": [
-        "Đột biến cấu trúc nhiễm sắc thể chỉ xảy ra ở NST thường mà không xảy ra ở NST giới tính.",
-        "Đột biến đảo đoạn làm cho gene từ nhóm liên kết này chuyển sang nhóm liên kết khác.",
-        "Đột biến mất đoạn không làm thay đổi số lượng gene trên nhiễm sắc thể.",
-        "Đột biến mất đoạn làm mất cân bằng gene nên thường gây chết đối với cơ thể đột biến."
+        "4,0 L.",
+        "10 L.",
+        "1,6 L.",
+        "2,5 L."
       ],
-      "answer": 3
+      "answer": 2
     },
     {
       "id": 30,
       "type": "multiple_choice",
-      "question": "Hình vẽ bên mô tả đột biến cấu trúc NST dạng",
+      "question": "Cùng một lượng khí được khảo sát ở hai áp suất p₁ và p₂, kết\nquả biểu diễn bằng hai đường đẳng áp trên đồ thị V–T như\nHình bên (các đường kéo dài đều đi qua gốc toạ độ). Nhận xét\nnào sau đây đúng?",
       "options": [
-        "lặp đoạn",
-        "chuyển đoạn",
-        "Mất đoạn.",
-        "Đảo đoạn."
+        "p₁ = p₂.",
+        "Không xác định được p₁ và p₂.",
+        "p₁ > p₂.",
+        "p₁ < p₂."
       ],
       "answer": 3
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question": "Một nhóm nghiên cứu mô phỏng khí argon trong bình kín bằng máy tính, ghi lại động năng tịnh tiến\ntrung bình Ēd của phân tử theo nhiệt độ tuyệt đối T như bảng sau:\nKết luận nào sau đây phù hợp với bảng số liệu?",
+      "options": [
+        "Ēd tỉ lệ thuận với T².",
+        "Ēd không phụ thuộc vào T.",
+        "Ēd tỉ lệ nghịch với T.",
+        "Ēd tỉ lệ thuận với T."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "question": "Một ruột xe đạp có dung tích 2,0 L và coi như thể tích không đổi, chứa khí ở áp suất 1,0·10⁵ Pa. Dùng\nbơm tay, mỗi lần bơm đẩy vào ruột xe 0,10 L không khí ngoài trời ở áp suất 1,0·10⁵ Pa. Coi nhiệt độ không đổi.\nSau 15 lần bơm, áp suất khí trong ruột xe là",
+      "options": [
+        "1,50·10⁵ Pa.",
+        "3,50·10⁵ Pa.",
+        "2,00·10⁵ Pa.",
+        "1,75·10⁵ Pa."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "question": "Một học sinh đo thể tích V của một lượng khí trong xi-lanh thuỷ\ntinh ở áp suất không đổi, ứng với các nhiệt độ t khác nhau và vẽ\nđồ thị như hình bên, cho biết các điểm đo nằm trên một đường\nthẳng. Kéo dài đường thẳng này cho đến khi V = 0, nó cắt trục\nnhiệt độ tại giá trị nào và giá trị đó có ý nghĩa gì?",
+      "options": [
+        "−273 °C; nhiệt độ thấp nhất về lí thuyết.",
+        "0 °C; nhiệt độ đóng băng của nước.",
+        "−273 °C; nhiệt độ cao nhất mà khí có thể đạt.",
+        "273 °C; nhiệt độ thấp nhất về lí thuyết."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "question": "Một nhóm nghiên cứu khảo sát cùng một lượng khí ở hai nhiệt\nđộ T₁ và T₂ khác nhau, thu được hai đường đẳng nhiệt như\nhình bên. Nhận định nào sau đây đúng",
+      "options": [
+        "T₁ > T₂.",
+        "T₁ = T₂.",
+        "T₁ < T₂.",
+        "Không đủ dữ kiện để so sánh T₁ và T₂."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "question": "Trong y học, các mẫu tế bào gốc được bảo quản trong nitrogen lỏng ở nhiệt độ 77 K. Giá trị này tương\nứng với nhiệt độ nào trên thang Celsius?",
+      "options": [
+        "−77 °C.",
+        "196 °C.",
+        "−196 °C.",
+        "−350 °C."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question": "Vắc-xin thường được bảo quản trong khoảng nhiệt độ từ 2 °C đến 8 °C. Nhiệt độ 5 °C tương ứng với\ngiá trị nào sau đây trên thang nhiệt độ Kelvin?",
+      "options": [
+        "268 K.",
+        "278 K.",
+        "283 K.",
+        "5 K"
+      ],
+      "answer": 1
     }
   ]
 }
