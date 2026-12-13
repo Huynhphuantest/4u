@@ -34,7 +34,6 @@ async function init() {
   createTabs();
   setupTabNavigation();
   setupRankingToggles();
-  setupFilterButtons();
   setupSettings();
   setupUsername();
   setupMenu();
@@ -44,19 +43,17 @@ async function init() {
     loadExams(),
     loadCompletions()
   ]);
+  
+  setupFilterButtons();
 }
 
 init().catch(console.error);
 
 function setupFilterButtons() {
-  setTimeout(() => {
-    const i = 1;
+  const i = 1;
 
-    document.querySelectorAll("[time]").forEach(e => e.classList.add("hidden"));
-    document.querySelectorAll(`[time="00${i + 1}"]`).forEach(e => e.classList.remove("hidden"));
-
-
-  }, 500)
+  document.querySelectorAll("[time]").forEach(e => e.classList.add("hidden"));
+  document.querySelectorAll(`[time="00${i + 1}"]`).forEach(e => e.classList.remove("hidden"));
 
   filterButtons.forEach((container) => {
     Array.from(container.children).forEach((button, index) => {
