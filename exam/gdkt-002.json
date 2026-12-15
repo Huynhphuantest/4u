@@ -1,0 +1,767 @@
+{
+  "id": "gdkt-002",
+  "subject": "GDKT-PL",
+  "title": "Kiểm tra cuối kì I",
+  "outdated": false,
+  "blocks": [],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Loại hình bảo hiểm nào sau đây có sự bảo đảm thay thế hoặc bù đắp một phần thu nhập của người lao động khi họ bị giảm hoặc mất thu nhập do ốm đau, thai sản, tai nạn lao động, bệnh nghề nghiệp, hết tuổi lao động hoặc chết trên cơ sở đóng vào quỹ bảo hiểm?",
+      "options": [
+        "Bảo hiểm y tế.",
+        "Bảo hiểm thương mại.",
+        "Bảo hiểm xã hội.",
+        "Bảo hiểm thất nghiệp."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "Loại hình bảo hiểm do Nhà nước tổ chức thực hiện nhằm chăm sóc sức khỏe toàn dân, không vì mục đích lợi nhuận là",
+      "options": [
+        "bảo hiểm nhân thọ.",
+        "bảo hiểm y tế.",
+        "bảo hiểm tài sản.",
+        "bảo hiểm trách nhiệm dân sự."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "Hệ thống chính sách an sinh xã hội ở nước ta hiện nay bao gồm các chính sách cơ bản nào sau đây?",
+      "options": [
+        "Tín dụng ưu đãi, miễn giảm thuế doanh nghiệp, kiểm soát lạm phát, tỷ giá.",
+        "Đầu tư công, thu hút vốn nước ngoài, xuất khẩu lao động, trợ giá nông sản.",
+        "Bảo hiểm, trợ giúp xã hội, việc làm và giảm nghèo, dịch vụ xã hội cơ bản.",
+        "Quy hoạch đô thị, bảo vệ tài nguyên, phát triển du lịch, chuyển đổi số."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Chính sách nào sau đây thuộc hệ thống an sinh xã hội nhằm tạo cơ hội cho người lao động nâng cao trình độ, tìm kiếm việc làm ổn định và hỗ trợ người nghèo vươn lên thoát nghèo bền vững?",
+      "options": [
+        "Chính sách việc làm, thu nhập và giảm nghèo.",
+        "Chính sách bảo hộ mậu dịch quốc tế.",
+        "Chính sách điều tiết cung cầu hàng hóa.",
+        "Chính sách quản lý thị trường chứng khoán."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Khi lập kế hoạch kinh doanh, nội dung đầu tiên mà chủ thể kinh doanh cần xác định để làm căn cứ lựa chọn sản phẩm, dịch vụ và đối tượng phục vụ là gì?",
+      "options": [
+        "Định hướng và ý tưởng kinh doanh.",
+        "Báo cáo thuế giá trị gia tăng.",
+        "Hồ sơ giải thể doanh nghiệp.",
+        "Quy chế trả lương thưởng."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Trong các bước lập kế hoạch kinh doanh, bước xác định mục tiêu kinh doanh đòi hỏi mục tiêu được đặt ra phải bảo đảm những yêu cầu nào sau đây?",
+      "options": [
+        "Cụ thể, rõ ràng, thực tế và phù hợp với khả năng.",
+        "Chung chung, mơ hồ và thay đổi tùy tiện mỗi ngày.",
+        "Vượt quá mọi nguồn lực hiện có của người lập kế hoạch.",
+        "Chỉ tập trung vào lợi nhuận dài hạn mà bỏ qua ngắn hạn."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Theo nội dung cơ bản của kế hoạch kinh doanh, việc nhận diện các yếu tố thuận lợi, khó khăn, nhu cầu khách hàng, đối thủ cạnh tranh và nguồn lực thuộc nội dung nào?",
+      "options": [
+        "Xác định mức thuế xuất nhập khẩu.",
+        "Phân tích các điều kiện thực hiện ý tưởng kinh doanh.",
+        "Đăng ký bản quyền sáng chế quốc tế.",
+        "Tổng kết lợi nhuận cuối năm tài chính."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Khi xây dựng chiến lược kinh doanh trong bản kế hoạch, chủ thể kinh doanh thường tập trung xác định phương hướng về những khía cạnh nào sau đây?",
+      "options": [
+        "Định mức chi tiêu công của địa phương.",
+        "Thủ tục bổ nhiệm cán bộ quản lý nhà nước.",
+        "Sản phẩm, giá cả, quảng bá và cách tiếp cận khách hàng.",
+        "Cơ cấu tổ chức của cơ quan kiểm sát."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "Khi dự định mở tiệm bánh ngọt gần khu vực trường học, bạn H dành thời gian khảo sát khẩu vị học sinh, giá bán các quán xung quanh và nguồn vốn tiết kiệm của gia đình trước khi quyết định quy mô cửa hàng. Việc làm của bạn H thể hiện sự hiểu biết đúng đắn nào về quá trình lập kế hoạch kinh doanh?",
+      "options": [
+        "Chỉ cần sao chép nguyên mẫu mô hình của đối thủ là có thể thu lợi nhuận cao.",
+        "Phân tích kĩ điều kiện thực hiện giúp lựa chọn quy mô và hướng đi phù hợp thực tế.",
+        "Việc khảo sát nhu cầu khách hàng chỉ cần thực hiện sau khi đã khai trương cửa hàng.",
+        "Nguồn vốn cá nhân không ảnh hưởng đến việc xác định mục tiêu kinh doanh ban đầu."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Sau khi lập kế hoạch bán đồ dùng học tập trực tuyến, chị M nhận thấy doanh thu tháng đầu thấp hơn dự kiến do chi phí quảng cáo cao mà tỉ lệ chốt đơn thấp. Để điều chỉnh hành vi kinh doanh phù hợp theo kế hoạch, chị M nên ưu tiên thực hiện việc làm nào sau đây?",
+      "options": [
+        "Đóng cửa ngay lập tức mà không cần tìm hiểu nguyên nhân giảm đơn hàng.",
+        "Vay thêm vốn lớn để tiếp tục chạy quảng cáo ồ ạt theo cách cũ.",
+        "Rà soát lại chiến lược tiếp thị, điều chỉnh nội dung quảng cáo và tối ưu chi phí.",
+        "Tăng giá bán sản phẩm lên gấp đôi để bù đắp khoản chi phí quảng cáo đã mất."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "Trong bản kế hoạch mở quán cà phê sách, anh T đặt mục tiêu: \"Trong 6 tháng đầu hoạt động, thu hút trung bình 80 lượt khách mỗi ngày và đạt điểm hòa vốn vào cuối tháng thứ 6\". Mục tiêu của anh T phản ánh nguyên tắc nào khi xây dựng kế hoạch kinh doanh?",
+      "options": [
+        "Mục tiêu phải mang tính cụ thể, đo lường được và gắn với mốc thời gian xác định.",
+        "Mục tiêu càng chung chung thì càng dễ tạo động lực phấn đấu cho người thực hiện.",
+        "Chỉ cần đặt mục tiêu lợi nhuận cao nhất mà không cần quan tâm thời gian hoàn vốn.",
+        "Mục tiêu kinh doanh nên thay đổi liên tục mỗi tuần để tạo sự mới mẻ cho nhân viên."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "Khi lập kế hoạch kinh doanh nông sản sạch tại địa phương, hợp tác xã X đã dự phòng phương án ký kết hợp đồng bao tiêu với siêu thị và chế biến nông sản sấy khô phòng khi thị trường tươi sống bị ùn ứ. Hành động này cho thấy hợp tác xã X đã chú trọng nội dung nào của kế hoạch kinh doanh?",
+      "options": [
+        "Xác định ý tưởng kinh doanh ban đầu theo cảm tính.",
+        "Đánh giá rủi ro tiềm ẩn và chủ động đề ra biện pháp xử lí phù hợp.",
+        "Cắt giảm toàn bộ chi phí sản xuất để hạ giá thành xuống mức thấp nhất.",
+        "Loại bỏ hoàn toàn sự cạnh tranh từ các cơ sở sản xuất khác trên địa bàn."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Trách nhiệm kinh tế của doanh nghiệp được thể hiện trực tiếp qua việc làm nào sau đây?",
+      "options": [
+        "Sản xuất, kinh doanh hàng hóa và dịch vụ có chất lượng, tạo việc làm và thu nhập hợp pháp.",
+        "Tự ý xả chất thải chưa qua xử lí ra môi trường tự nhiên.",
+        "Trốn tránh nghĩa vụ kê khai và nộp thuế theo quy định.",
+        "Cố tình cung cấp thông tin sai lệch về nguồn gốc sản phẩm."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Những chuẩn mực, nguyên tắc mà doanh nghiệp tự nguyện thực hiện nhằm đáp ứng kì vọng của xã hội, vượt lên trên những yêu cầu tối thiểu của pháp luật thuộc loại hình trách nhiệm nào?",
+      "options": [
+        "Trách nhiệm đạo đức.",
+        "Trách nhiệm pháp lí.",
+        "Trách nhiệm hành chính bắt buộc.",
+        "Trách nhiệm thu ngân sách."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Khoản hỗ trợ tài chính nhằm bù đắp một phần thu nhập của người lao động khi bị mất việc làm, đồng thời hỗ trợ họ học nghề, duy trì và tìm kiếm việc làm mới trên cơ sở đóng vào quỹ bảo hiểm thuộc loại hình nào?",
+      "options": [
+        "Bảo hiểm thất nghiệp.",
+        "Bảo hiểm hưu trí tự nguyện.",
+        "Bảo hiểm phi nhân thọ.",
+        "Bảo hiểm y tế hộ gia đình."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "Hoạt động của tổ chức bảo hiểm chấp nhận rủi ro của người được bảo hiểm, trên cơ sở bên mua bảo hiểm đóng phí bảo hiểm để tổ chức bảo hiểm bồi thường, trả tiền bảo hiểm khi xảy ra sự kiện bảo hiểm theo thỏa thuận trong hợp đồng được gọi là",
+      "options": [
+        "bảo hiểm xã hội.",
+        "bảo hiểm thất nghiệp.",
+        "bảo hiểm thương mại.",
+        "bảo hiểm y tế bắt buộc."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "Chính sách bảo đảm các dịch vụ xã hội cơ bản trong hệ thống an sinh xã hội giúp người dân tiếp cận tốt hơn với những lĩnh vực thiết yếu nào?",
+      "options": [
+        "Tài chính ngân hàng, bất động sản, bảo hiểm nhân thọ, chứng khoán.",
+        "Xuất nhập khẩu, vận tải biển, hàng không, công nghiệp nặng.",
+        "Du lịch nghỉ dưỡng, giải trí cao cấp, thương mại điện tử, logistics.",
+        "Giáo dục, y tế, nhà ở, nước sạch và thông tin truyền thông."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Đối với đối tượng được hưởng chính sách, an sinh xã hội mang lại vai trò trực tiếp nào sau đây?",
+      "options": [
+        "Miễn trừ mọi trách nhiệm dân sự khi vi phạm pháp luật.",
+        "Được hỗ trợ giải quyết việc làm, tăng thu nhập, khắc phục rủi ro và ổn định cuộc sống.",
+        "Bảo đảm mức thu nhập ngang bằng nhau giữa tất cả mọi công dân.",
+        "Tự động trở thành chủ sở hữu các doanh nghiệp nhà nước."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Phần nội dung trong kế hoạch kinh doanh quy định rõ đầu việc, mốc thời gian hoàn thành và nguồn lực cần huy động để đưa chiến lược vào thực tiễn là gì?",
+      "options": [
+        "Đánh giá rủi ro tài chính quốc tế.",
+        "Kế hoạch tổ chức thực hiện chiến lược.",
+        "Báo cáo lưu chuyển tiền tệ quá khứ.",
+        "Đề xuất điều chỉnh chính sách tiền tệ."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Nội dung đánh giá rủi ro tiềm ẩn và đề ra biện pháp xử lí trong kế hoạch kinh doanh giúp chủ thể kinh doanh đạt được điều gì?",
+      "options": [
+        "Loại bỏ hoàn toàn mọi biến động của thị trường.",
+        "Không cần theo dõi kết quả thực hiện kế hoạch.",
+        "Chuyển toàn bộ chi phí phát sinh cho người tiêu dùng.",
+        "Chủ động ứng phó và giảm thiểu tác động tiêu cực đến hoạt động kinh doanh."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Đối với cá nhân chuẩn bị khởi sự kinh doanh, việc lập kế hoạch kinh doanh giúp nhận diện rõ điểm mạnh, điểm yếu và năng lực bản thân nhằm phục vụ trực tiếp cho việc gì?",
+      "options": [
+        "Hoạt động kinh doanh không cần cân nhắc tính khả thi.",
+        "Tránh phải tìm hiểu nhu cầu thực tế của khách hàng.",
+        "Phát huy lợi thế cá nhân và chuẩn bị nguồn lực phù hợp trước khi triển khai.",
+        "Phụ thuộc hoàn toàn vào may rủi thị trường."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Ở bước xác định ý tưởng kinh doanh, việc người học tự đánh giá đam mê, sở trường và kiến thức cá nhân kết hợp với nhu cầu thực tế giúp ích gì cho quá trình phát triển bản thân?",
+      "options": [
+        "Bỏ qua bước đánh giá tính khả thi của ý tưởng.",
+        "Xác định được hướng đi phù hợp với năng lực và sở trường của bản thân.",
+        "Áp đặt ý tưởng của người khác mà không cần cân nhắc nguồn lực.",
+        "Làm giảm tính chủ động khi tham gia hoạt động kinh tế."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Nhận thấy xu hướng tiêu dùng xanh ngày càng tăng, anh K điều chỉnh kế hoạch kinh doanh đồ uống mang đi bằng cách chuyển toàn bộ ly nhựa dùng một lần sang ly giấy phân hủy sinh học, dù chi phí đầu vào tăng nhẹ. Việc điều chỉnh này thể hiện trách nhiệm nào của chủ thể khi lập và thực hiện kế hoạch kinh doanh?",
+      "options": [
+        "Chỉ chạy theo lợi nhuận ngắn hạn mà bỏ qua tác động đến môi trường sống.",
+        "Gắn mục tiêu kinh tế với bảo vệ môi trường và đáp ứng thị hiếu tiêu dùng bền vững.",
+        "Tự ý nâng giá bán bất hợp lí để ép buộc người tiêu dùng chi trả thêm.",
+        "Giảm chất lượng đồ uống để bù đắp chi phí bao bì thân thiện môi trường."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "Trong quá trình triển khai kế hoạch mở xưởng may gia công, bà P phân công rõ từng tổ phụ trách cắt vải, may mẫu, kiểm tra chất lượng và ấn định thời hạn giao hàng từng tuần. Cách làm của bà P giúp hoạt động kinh doanh đạt được hiệu quả nào sau đây?",
+      "options": [
+        "Giúp các bộ phận phối hợp nhịp nhàng, đúng tiến độ và dễ kiểm soát chất lượng.",
+        "Xóa bỏ hoàn toàn nhu cầu kiểm tra, giám sát trong suốt quá trình sản xuất.",
+        "Cho phép người lao động tự do làm việc mà không cần tuân thủ quy trình chung.",
+        "Giảm bớt trách nhiệm của người quản lí khi xảy ra sai sót kĩ thuật."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "Trước khi quyết định đầu tư toàn bộ tiền tiết kiệm vào mô hình kinh doanh quần áo thời trang, bạn N nhận ra bản thân thiếu kiến thức về quản lí tài chính và nguồn cung hàng hóa nên đã tạm hoãn để học thêm khóa quản trị bán lẻ và tìm nguồn hàng uy tín. Hành vi của bạn N thể hiện điều gì?",
+      "options": [
+        "Sự thiếu quyết đoán, làm bỏ lỡ mọi cơ hội làm giàu nhanh chóng.",
+        "Coi nhẹ vai trò của việc lập kế hoạch trước khi bắt tay vào kinh doanh.",
+        "Tâm lí ỷ lại, không dám tự mình chịu trách nhiệm với quyết định kinh tế.",
+        "Biết tự đánh giá năng lực bản thân và bổ sung điều kiện cần thiết để giảm rủi ro."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "Khi xây dựng chiến lược sản phẩm và giá cả cho tiệm giặt là bình dân phục vụ công nhân khu công nghiệp, chị L quyết định chọn gói giặt theo cân với mức giá hợp lí và mở cửa đến 22 giờ hằng ngày. Quyết định này xuất phát từ sự thấu hiểu yếu tố nào trong kế hoạch kinh doanh?",
+      "options": [
+        "Mức giá niêm yết tại các khách sạn cao cấp ở trung tâm thành phố.",
+        "Quy định bắt buộc của cơ quan quản lí thị trường đối với ngành dịch vụ.",
+        "Đặc điểm thu nhập và thời gian sinh hoạt của nhóm khách hàng mục tiêu.",
+        "Sở thích cá nhân của chủ cửa hàng mà không cần khảo sát thị trường."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question": "Đối với người tiêu dùng và công dân, việc doanh nghiệp thực hiện tốt trách nhiệm xã hội góp phần mang lại lợi ích nào sau đây?",
+      "options": [
+        "Buộc phải mua hàng hóa với mức giá cao nhất thị trường.",
+        "Được miễn toàn bộ chi phí sinh hoạt hằng tháng.",
+        "Không cần tuân thủ các quy định pháp luật về tiêu dùng.",
+        "Được sử dụng sản phẩm an toàn, chất lượng và sống trong môi trường ít ô nhiễm hơn."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "Khi tham gia các hoạt động trải nghiệm, hướng nghiệp hoặc tiêu dùng hằng ngày, việc nhận biết các hành vi kinh doanh có trách nhiệm xã hội giúp học sinh hình thành thái độ nào?",
+      "options": [
+        "Ủng hộ các hành vi gian lận thương mại để có giá rẻ nhất.",
+        "Thờ ơ trước các vấn đề môi trường và quyền lợi người tiêu dùng.",
+        "Biết phê phán hành vi vi phạm pháp luật, đạo đức kinh doanh và lựa chọn hành vi phù hợp.",
+        "Coi nhẹ trách nhiệm xã hội của chủ thể tham gia thị trường."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Ở góc độ rèn luyện hành vi kinh tế - xã hội cho bản thân, việc nhận diện đúng các hình thức trách nhiệm xã hội của doanh nghiệp giúp công dân trẻ tránh được hành vi nào sau đây?",
+      "options": [
+        "Tìm hiểu thông tin rõ ràng về nguồn gốc sản phẩm trước khi mua.",
+        "Tiếp tay, tiêu thụ hàng giả, hàng nhái hoặc sản phẩm gây hại cho sức khỏe và môi trường.",
+        "Tôn trọng quy định về bảo vệ môi trường khi tham gia hoạt động tập thể.",
+        "Chia sẻ thông tin tích cực về các mô hình kinh doanh bền vững."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question": "Nhận biết được mối liên hệ giữa trách nhiệm xã hội của doanh nghiệp với phát triển bền vững giúp mỗi cá nhân định hướng hành vi của mình theo hướng nào?",
+      "options": [
+        "Gắn lợi ích cá nhân với việc tôn trọng pháp luật, đạo đức xã hội và bảo vệ môi trường.",
+        "Đặt lợi ích vật chất trước mắt lên trên mọi quy chuẩn cộng đồng.",
+        "Chỉ quan tâm đến lợi ích của bản thân mà bỏ qua tác động xã hội.",
+        "Né tránh mọi trách nhiệm liên quan đến cộng đồng và môi trường sống."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question": "Nhận định nào sau đây giải thích đúng mối quan hệ giữa việc thực hiện trách nhiệm xã hội với sự phát triển bền vững của chính doanh nghiệp?",
+      "options": [
+        "Thực hiện trách nhiệm xã hội luôn làm giảm sút năng lực cạnh tranh và khiến doanh nghiệp thua lỗ.",
+        "Trách nhiệm xã hội chỉ mang lại lợi ích cho cộng đồng mà không tạo ra giá trị kinh tế cho doanh nghiệp.",
+        "Doanh nghiệp chỉ cần thực hiện trách nhiệm xã hội sau khi đã chiếm lĩnh độc quyền toàn bộ thị trường.",
+        "Thực hiện tốt trách nhiệm xã hội giúp nâng cao uy tín thương hiệu, tạo niềm tin với khách hàng và đối tác."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "question": "Xưởng sản xuất giấy K thường xuyên xả nước thải chưa qua xử lí trực tiếp ra sông khiến nguồn nước sinh hoạt của người dân bị ô nhiễm nghiêm trọng, gây thiệt hại cho hoạt động nuôi trồng thủy sản. Hậu quả kinh tế - xã hội trực tiếp từ hành vi thiếu trách nhiệm này của xưởng K là gì?",
+      "options": [
+        "Gây suy thoái môi trường sống, ảnh hưởng sức khỏe cộng đồng và thiệt hại sinh kế của người dân.",
+        "Giúp giảm chi phí sản xuất nên thúc đẩy tăng trưởng kinh tế bền vững cho toàn vùng.",
+        "Nâng cao năng lực cạnh tranh dài hạn của sản phẩm giấy trên thị trường quốc tế.",
+        "Góp phần tăng nguồn thu ngân sách địa phương thông qua hoạt động xuất khẩu."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "question": "Công ty chế biến thủy sản X đầu tư dây chuyền sản xuất hiện đại nhằm tạo ra sản phẩm đạt chuẩn xuất khẩu, bảo đảm việc làm ổn định và thu nhập tăng đều hằng năm cho hơn 500 công nhân địa phương. Việc làm này cho thấy công ty X đã thực hiện tốt khía cạnh nào trong trách nhiệm xã hội của doanh nghiệp?",
+      "options": [
+        "Thực hiện trách nhiệm kinh tế thông qua nâng cao chất lượng sản phẩm và đời sống người lao động.",
+        "Chỉ tập trung vào hoạt động từ thiện mà bỏ qua mục tiêu tăng trưởng của doanh nghiệp.",
+        "Thực hiện trách nhiệm nhân đạo bằng cách miễn toàn bộ nghĩa vụ tài chính cho người lao động.",
+        "Thay thế vai trò quản lí thị trường của cơ quan nhà nước tại địa phương."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "question": "Mặc dù chi phí nguyên liệu đầu vào tăng cao, doanh nghiệp may mặc Y vẫn trích nộp đầy đủ bảo hiểm xã hội, bảo hiểm y tế cho công nhân và kê khai thuế trung thực theo đúng thời hạn quy định. Hành động của doanh nghiệp Y phản ánh đúng ý nghĩa của hình thức trách nhiệm xã hội nào?",
+      "options": [
+        "Trách nhiệm đạo đức tự nguyện vượt ngoài khung quy định của pháp luật.",
+        "Trách nhiệm pháp lí thông qua việc tuân thủ nghiêm quy định về lao động và thuế.",
+        "Trách nhiệm nhân đạo nhằm quảng bá hình ảnh thương hiệu trên thị trường.",
+        "Trách nhiệm kinh tế nhằm tối đa hóa lợi nhuận ngắn hạn bằng mọi giá."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "question": "Trong quá trình sản xuất đồ uống đóng chai, công ty Z chủ động chuyển đổi từ bao bì nhựa khó phân hủy sang vật liệu tái chế thân thiện với môi trường và công khai minh bạch thành phần dinh dưỡng trên nhãn mác dù pháp luật chưa bắt buộc áp dụng tiêu chuẩn cao như vậy. Việc làm này thể hiện rõ nhất biểu hiện của loại trách nhiệm nào?",
+      "options": [
+        "Trách nhiệm pháp lí tối thiểu của cơ sở sản xuất.",
+        "Trách nhiệm đạo đức vì sức khỏe người tiêu dùng và môi trường bền vững.",
+        "Trách nhiệm hành chính bắt buộc đối với mọi doanh nghiệp nhỏ.",
+        "Trách nhiệm phân phối lại thu nhập trong nội bộ ngành."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question": "Hằng năm, tập đoàn viễn thông M đều dành một phần lợi nhuận sau thuế để xây dựng điểm trường vùng cao, trao học bổng cho học sinh nghèo vượt khó và hỗ trợ đồng bào khắc phục hậu quả bão lũ. Ý nghĩa xã hội trực tiếp của hoạt động này là gì?",
+      "options": [
+        "Góp phần sẻ chia khó khăn với cộng đồng, lan tỏa tinh thần nhân ái và hỗ trợ an sinh xã hội.",
+        "Giúp doanh nghiệp được miễn trừ hoàn toàn các nghĩa vụ nộp thuế thu nhập doanh nghiệp.",
+        "Bắt buộc người dân tại địa phương phải sử dụng dịch vụ của doanh nghiệp.",
+        "Thay thế hoàn toàn ngân sách nhà nước trong lĩnh vực giáo dục và cứu trợ thiên tai."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "question": "Nội dung nào sau đây phản ánh đúng sự cần thiết của việc quản lí thu, chi trong gia đình?",
+      "options": [
+        "Giúp kiểm soát các nguồn thu, chi và chủ động ứng phó với các tình huống bất ngờ.",
+        "Giúp gia đình được miễn toàn bộ nghĩa vụ đóng thuế và các khoản phí dịch vụ.",
+        "Bảo đảm gia đình luôn có nguồn thu nhập cao nhất so với mặt bằng xã hội.",
+        "Loại bỏ hoàn toàn mọi nhu cầu sinh hoạt vật chất của các thành viên."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "question": "Việc quản lí thu, chi hiệu quả giúp các thành viên trong gia đình thực hiện được mục tiêu tài chính nào sau đây?",
+      "options": [
+        "Tự ý sử dụng quỹ chung cho mục đích cá nhân không chính đáng.",
+        "Chi tiêu vượt quá khả năng thu nhập thực tế mà không cần vay mượn.",
+        "Cân đối tài chính, tạo nguồn tiết kiệm để thực hiện các mục tiêu tương lai.",
+        "Xóa bỏ hoàn toàn sự chênh lệch thu nhập giữa các vùng miền."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "question": "Thực hiện tốt quản lí thu, chi góp phần duy trì yếu tố tinh thần nào trong đời sống gia đình?",
+      "options": [
+        "Khiến mọi thành viên chỉ tập trung vào mục tiêu tích lũy vật chất.",
+        "Tạo ra sự cạnh tranh gay gắt về lợi ích kinh tế giữa các thành viên.",
+        "Làm giảm sự gắn kết và chia sẻ trách nhiệm giữa cha mẹ và con cái.",
+        "Góp phần xây dựng gia đình hòa thuận, hạnh phúc và nâng cao chất lượng cuộc sống."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "question": "Khi nhận biết được sự cần thiết của quản lí thu, chi trong gia đình, mỗi thành viên cần hình thành ý thức nào sau đây?",
+      "options": [
+        "Tiêu dùng có kế hoạch, tiết kiệm và cùng chia sẻ trách nhiệm tài chính với gia đình.",
+        "Mua sắm theo cảm hứng cá nhân mà không cần quan tâm đến thu nhập chung.",
+        "Phó mặc hoàn toàn việc cân đối chi tiêu cho một thành viên duy nhất.",
+        "Chỉ tham gia tiết kiệm khi gia đình đang rơi vào tình trạng thiếu hụt tài chính."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "question": "Dịch vụ tài chính thông qua đó người tham gia đóng phí cho tổ chức bảo hiểm để được bồi thường hoặc chi trả cho những thiệt hại khi rủi ro hay sự kiện bảo hiểm xảy ra được gọi là gì?",
+      "options": [
+        "Tín dụng.",
+        "Bảo hiểm.",
+        "Ngân sách.",
+        "Thuế khóa."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 42,
+      "type": "multiple_choice",
+      "question": "Theo quy định hiện hành, hệ thống bảo hiểm ở nước ta không bao gồm loại hình nào dưới đây?",
+      "options": [
+        "Bảo hiểm xã hội.",
+        "Bảo hiểm y tế.",
+        "Bảo hiểm thất nghiệp.",
+        "Bảo hiểm đầu cơ."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "question": "Hệ thống các chính sách can thiệp của Nhà nước và các lực lượng xã hội thực hiện nhằm giảm mức độ nghèo đói, nâng cao năng lực tự bảo vệ của người dân và xã hội trước những rủi ro hay nguy cơ giảm hoặc mất thu nhập, bảo đảm ổn định, phát triển và công bằng xã hội được gọi là gì?",
+      "options": [
+        "Tăng trưởng kinh tế.",
+        "An sinh xã hội.",
+        "Cán cân thương mại.",
+        "Cạnh tranh thị trường."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 44,
+      "type": "multiple_choice",
+      "question": "Chính sách an sinh xã hội nào dưới đây nhằm giúp đỡ thường xuyên hoặc đột xuất bằng tiền, hiện vật, dịch vụ đối với những đối tượng có hoàn cảnh đặc biệt khó khăn, người yếu thế không có khả năng tự bảo đảm cuộc sống tối thiểu?",
+      "options": [
+        "Chính sách bảo hiểm thương mại.",
+        "Chính sách phát triển công nghiệp.",
+        "Chính sách tiền tệ quốc gia.",
+        "Chính sách trợ giúp xã hội."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "question": "Quá trình xây dựng bản kế hoạch cụ thể để triển khai một ý tưởng kinh doanh, giúp chủ thể xác định rõ mục tiêu, chiến lược và lộ trình thực hiện nhiệm vụ nhằm kinh doanh hiệu quả được gọi là gì?",
+      "options": [
+        "Phân bổ ngân sách nhà nước.",
+        "Lập kế hoạch kinh doanh.",
+        "Kiểm toán tài chính công.",
+        "Điều tiết cung cầu thị trường."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "question": "Khi rèn luyện kĩ năng lập kế hoạch kinh doanh cho bản thân, việc xác định các mục tiêu ngắn hạn, trung hạn và dài hạn có ý nghĩa như thế nào?",
+      "options": [
+        "Giúp cá nhân định hướng lộ trình phấn đấu và tự đánh giá mức độ hoàn thành công việc.",
+        "Làm mất tính nhất quán trong quá trình thực hiện nhiệm vụ.",
+        "Chỉ áp dụng cho doanh nghiệp lớn, không phù hợp với cá nhân.",
+        "Thay thế hoàn toàn việc tổ chức thực hiện kế hoạch."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "question": "Trong quá trình thực hiện kế hoạch kinh doanh thực phẩm chế biến sẵn, cơ sở của ông V kiên quyết từ chối sử dụng chất bảo quản ngoài danh mục cho phép, dù nguồn nguyên liệu đầu vào tăng giá do thời tiết bất lợi. Hành vi của ông V phản ánh nguyên tắc nào trong hoạt động kinh doanh?",
+      "options": [
+        "Đặt lợi nhuận trước mắt cao hơn sự an toàn và quyền lợi của khách hàng.",
+        "Chỉ thực hiện đúng cam kết chất lượng khi giá nguyên liệu trên thị trường giảm.",
+        "Tuân thủ pháp luật, giữ chữ tín và bảo vệ sức khỏe người tiêu dùng khi gặp khó khăn.",
+        "Bỏ qua các rủi ro về chi phí để duy trì quy mô sản xuất bằng mọi giá."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "question": "Sau khi hoàn thành bản kế hoạch kinh doanh dịch vụ sửa chữa điện tử tại nhà, anh D thường xuyên đối chiếu kết quả thực tế hằng tháng với các chỉ tiêu đã đề ra để kịp thời khắc phục khâu chăm sóc khách hàng còn chậm trễ. Việc làm này cho thấy anh D hiểu rõ vai trò nào của bản kế hoạch kinh doanh?",
+      "options": [
+        "Là văn bản mang tính hình thức chỉ dùng để nộp cho cơ quan cấp phép đăng kí kinh doanh.",
+        "Là công cụ định hướng và làm căn cứ để theo dõi, đánh giá, điều chỉnh hành vi kinh doanh.",
+        "Là bản cam kết cố định không được phép thay đổi dù thị trường biến động thế nào.",
+        "Là giải pháp thay thế hoàn toàn kĩ năng chuyên môn của người thợ sửa chữa."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "question": "Việc doanh nghiệp tuân thủ đúng các quy định của pháp luật về đăng kí kinh doanh, thuế, lao động, bảo vệ môi trường và an toàn vệ sinh thực phẩm thuộc hình thức trách nhiệm xã hội nào?",
+      "options": [
+        "Trách nhiệm kinh tế.",
+        "Trách nhiệm pháp lí.",
+        "Trách nhiệm nhân đạo tự nguyện.",
+        "Trách nhiệm phân phối lợi nhuận."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 50,
+      "type": "multiple_choice",
+      "question": "Hoạt động doanh nghiệp tự nguyện đóng góp tài chính, hiện vật hoặc nhân lực hỗ trợ cộng đồng khắc phục thiên tai, xây dựng trường học, chăm sóc người có công thuộc khía cạnh nào của trách nhiệm xã hội?",
+      "options": [
+        "Trách nhiệm nhân đạo (từ thiện).",
+        "Trách nhiệm cạnh tranh thị trường.",
+        "Trách nhiệm quản trị nội bộ.",
+        "Trách nhiệm kê khai hải quan."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 51,
+      "type": "correctness",
+      "question": "Sau khi tốt nghiệp đại học ngành Công nghệ thực phẩm, bạn M dự định mở cơ sở sản xuất bánh kẹo truyền thống kết hợp hương vị đặc sản địa phương. Trước khi bắt tay vào thực hiện, M dành hai tháng khảo sát thị hiếu khách du lịch, tính toán nguồn vốn tiết kiệm hiện có của gia đình, liệt kê các nguyên liệu đặc thù và đặt mục tiêu: “Trong 6 tháng đầu hoạt động, tiêu thụ được 1.500 hộp sản phẩm và thu hồi được 50% vốn đầu tư ban đầu”. Tuy nhiên, khi thấy một số cửa hàng gần đó bán hàng chạy nhờ giảm giá sâu, M băn khoăn có nên cắt giảm quy trình kiểm định an toàn thực phẩm để hạ giá thành cạnh tranh hay không.",
+      "options": [
+        "Việc bạn M khảo sát thị hiếu khách du lịch và tính toán nguồn vốn trước khi mở cơ sở sản xuất là bước phân tích các điều kiện thực hiện ý tưởng kinh doanh nhằm lựa chọn hướng đi phù hợp.",
+        "Mục tiêu kinh doanh mà bạn M đặt ra chưa bảo đảm tính khả thi vì chỉ nêu con số cụ thể mà không có mốc thời gian xác định.",
+        "Nếu bạn M cắt giảm quy trình kiểm định an toàn thực phẩm để hạ giá thành sản phẩm là hành vi điều chỉnh chiến lược kinh doanh linh hoạt, hợp lí để cạnh tranh trên thị trường.",
+        "Để thực hiện kế hoạch kinh doanh bền vững, bạn M cần giữ vững chuẩn mực đạo đức và tuân thủ quy định pháp luật về an toàn thực phẩm thay vì chạy theo lợi nhuận trước mắt."
+      ],
+      "answer": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": 52,
+      "type": "correctness",
+      "question": "Anh T lập kế hoạch mở cửa hàng kinh doanh phụ kiện điện thoại và dịch vụ sửa chữa nhanh gần khu vực trường đại học. Trong bản kế hoạch, anh T xác định rõ các đầu việc cần triển khai theo từng tuần, phân công hai nhân viên kĩ thuật phụ trách sửa chữa và một nhân viên phụ trách bán hàng, tư vấn trực tuyến. Sau tháng đầu tiên hoạt động, anh T nhận thấy doanh thu từ dịch vụ sửa chữa đạt vượt chỉ tiêu nhưng mảng bán phụ kiện lại tiêu thụ chậm do mẫu mã chưa đa dạng và giá bán cao hơn mặt bằng chung. Anh T quyết định điều chỉnh lại nguồn nhập hàng phụ kiện, giảm tỉ suất lợi nhuận trên từng sản phẩm để tăng sức hút với sinh viên.",
+      "options": [
+        "Việc anh T phân công nhiệm vụ cụ thể cho từng nhân viên và ấn định tiến độ theo tuần thể hiện nội dung kế hoạch tổ chức thực hiện chiến lược kinh doanh.",
+        "Khi thấy mảng bán phụ kiện tiêu thụ chậm, anh T chỉ cần giữ nguyên kế hoạch cũ vì mọi bản kế hoạch kinh doanh sau khi lập đều không được phép thay đổi.",
+        "Quyết định điều chỉnh nguồn nhập hàng và mức giá bán phụ kiện cho phù hợp với thu nhập của sinh viên cho thấy anh T biết dựa trên kết quả thực tế để điều chỉnh hành vi kinh doanh.",
+        "Việc theo dõi, đối chiếu doanh thu thực tế sau tháng đầu tiên giúp anh T kịp thời nhận diện hạn chế trong chiến lược sản phẩm và giá cả."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 53,
+      "type": "correctness",
+      "question": "Chị H có ý tưởng mở tiệm giặt là tự động phục vụ công nhân tại khu công nghiệp X. Khi xây dựng kế hoạch kinh doanh, ngoài việc dự trù chi phí thuê mặt bằng, mua sắm máy giặt công nghiệp và quảng bá trên mạng xã hội, chị H còn tính đến khả năng nguồn điện hoặc nước bị gián đoạn đột xuất và sự xuất hiện của các tiệm giặt mới trong khu vực. Vì vậy, chị H chủ động trang bị thêm bồn chứa nước dự phòng dung tích lớn, kí hợp đồng bảo trì máy định kì và xây dựng chương trình tích điểm cho khách hàng thân thiết. Khi có người khuyên chị nên xả thẳng nước thải giặt tẩy ra cống thoát nước chung của khu dân cư để tiết kiệm chi phí xử lí, chị H đã kiên quyết từ chối.",
+      "options": [
+        "Việc chị H dự liệu sự cố gián đoạn điện, nước và chuẩn bị phương án dự phòng thể hiện nội dung đánh giá rủi ro tiềm ẩn và đề ra biện pháp xử lí trong kế hoạch kinh doanh.",
+        "Chương trình tích điểm cho khách hàng thân thiết thuộc nội dung phân tích điều kiện tài chính ban đầu của chủ thể kinh doanh.",
+        "Thái độ kiên quyết từ chối xả thải trực tiếp ra môi trường của chị H thể hiện ý thức tuân thủ pháp luật và trách nhiệm xã hội ngay từ khâu triển khai kế hoạch kinh doanh.",
+        "Nếu chị H nghe theo lời khuyên xả thải ra cống chung để giảm chi phí thì sẽ giúp kế hoạch kinh doanh đạt hiệu quả kinh tế bền vững hơn."
+      ],
+      "answer": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": 54,
+      "type": "correctness",
+      "question": "Nhận thấy nhu cầu sử dụng nông sản sạch của người dân đô thị ngày càng tăng, nhóm bạn trẻ do anh K làm trưởng nhóm quyết định lập kế hoạch kinh doanh cửa hàng rau củ hữu cơ kết hợp giao hàng tận nhà. Ban đầu, do chưa có kinh nghiệm bảo quản nên tỉ lệ rau củ hư hỏng trong quá trình vận chuyển khá cao, làm phát sinh chi phí ngoài dự kiến. Thay vì nản chí bỏ cuộc, nhóm của anh K đã rà soát lại quy trình đóng gói, liên kết trực tiếp với các nhà vườn đạt chuẩn VietGAP gần thành phố để rút ngắn thời gian vận chuyển và sử dụng túi giấy, khay bã mía thân thiện với môi trường thay cho túi ni-lông.",
+      "options": [
+        "Ý tưởng kinh doanh rau củ hữu cơ giao tận nhà của nhóm anh K xuất phát từ việc nắm bắt đúng nhu cầu thực tế của thị trường tiêu dùng.",
+        "Khi gặp rủi ro rau củ hư hỏng nhiều trong khâu vận chuyển, nhóm anh K đã kịp thời điều chỉnh quy trình đóng gói và chuỗi cung ứng để khắc phục hạn chế.",
+        "Việc chuyển sang sử dụng túi giấy và khay bã mía thân thiện với môi trường cho thấy nhóm anh K biết điều chỉnh hành vi kinh doanh gắn với bảo vệ môi trường.",
+        "Trong quá trình lập và thực hiện kế hoạch kinh doanh, người khởi sự chỉ cần tập trung giải quyết khâu tìm kiếm khách hàng mà không cần quan tâm đến khâu bảo quản hay nguồn cung."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 55,
+      "type": "correctness",
+      "question": "Đọc tình huống sau: Học xong lớp 12, bạn Q yêu thích làm đồ thủ công mỹ nghệ từ vỏ sò, ốc biển và tre nứa tại địa phương. Q dự định mở gian hàng bán sản phẩm lưu niệm kết hợp trải nghiệm làm đồ thủ công cho khách du lịch vào dịp cuối tuần. Khi tự rà soát năng lực bản thân, Q nhận thấy mình khéo tay, sáng tạo mẫu mã nhưng còn hạn chế về kĩ năng tính toán chi phí, quản lí dòng tiền và chưa từng bán hàng trực tiếp. Để biến ý tưởng thành kế hoạch khả thi, Q chia mục tiêu thành hai giai đoạn: trong 3 tháng đầu hoàn thành khóa học ngắn hạn về quản lí tài chính cá nhân, thử nghiệm làm 100 sản phẩm mẫu với ngân sách tự tích lũy 6 triệu đồng và bán thử tại chợ phiên địa phương; sau 6 tháng mới quyết định mở rộng quy mô nếu có lãi.",
+      "options": [
+        "Việc bạn Q tự nhận diện rõ điểm mạnh (khéo tay, sáng tạo mẫu mã) và điểm hạn chế (tài chính, bán hàng) trước khi lập kế hoạch kinh doanh thể hiện khả năng tự đánh giá năng lực bản thân để phát triển nghề nghiệp.",
+        "Lộ trình chia mục tiêu theo mốc 3 tháng và 6 tháng của bạn Q giúp cá nhân chủ động kiểm soát rủi ro và tự đánh giá mức độ hoàn thành từng bước trong kế hoạch.",
+        "Vì đã có sở thích làm đồ thủ công và vốn 6 triệu đồng, bạn Q nên đầu tư toàn bộ số tiền ngay từ tuần đầu để thuê mặt bằng lớn và nhập hàng số lượng lớn thay vì thử nghiệm từng bước.",
+        "Việc bạn Q kết hợp học thêm kĩ năng quản lí tài chính với việc thử nghiệm quy mô nhỏ cho thấy sự vận dụng linh hoạt kiến thức lập kế hoạch kinh doanh vào việc tự bồi dưỡng năng lực cá nhân."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": 56,
+      "type": "correctness",
+      "question": "Công ty cổ phần Dệt may H chuyên sản xuất hàng xuất khẩu sang thị trường châu Âu. Trong năm tài chính vừa qua, dù giá nguyên liệu bông sợi tăng mạnh, công ty vẫn duy trì việc làm ổn định cho 1.200 công nhân, đóng đầy đủ bảo hiểm xã hội và thực hiện nghĩa vụ nộp thuế đúng hạn. Bên cạnh đó, nhận thấy yêu cầu khắt khe về phát triển xanh của đối tác quốc tế, ban lãnh đạo công ty đã đầu tư hệ thống điện mặt trời áp mái, tuần hoàn 80% nước thải nhuộm vải và trích quỹ phúc lợi hỗ trợ học bổng cho con em công nhân có hoàn cảnh khó khăn.",
+      "options": [
+        "Việc công ty H duy trì việc làm ổn định cho 1.200 công nhân trong bối cảnh chi phí đầu vào tăng cao thể hiện sự thực hiện đồng thời trách nhiệm kinh tế và trách nhiệm đối với người lao động.",
+        "Hành vi đóng bảo hiểm xã hội đầy đủ và nộp thuế đúng hạn của công ty H là biểu hiện của trách nhiệm nhân đạo tự nguyện nhằm quảng bá thương hiệu.",
+        "Đầu tư điện mặt trời áp mái và hệ thống tuần hoàn nước thải giúp công ty H nâng cao năng lực cạnh tranh khi tham gia chuỗi cung ứng xuất khẩu quốc tế.",
+        "Việc trích quỹ hỗ trợ học bổng cho con em công nhân khó khăn góp phần gắn kết người lao động với doanh nghiệp và lan tỏa giá trị an sinh xã hội."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 57,
+      "type": "correctness",
+      "question": "Xưởng chế biến tinh bột sắn K nằm gần khu dân cư xã M thường xuyên hoạt động vượt công suất vào mùa thu hoạch. Để tiết kiệm chi phí vận hành, chủ xưởng chỉ vận hành hệ thống xử lí nước thải mang tính đối phó khi có đoàn kiểm tra và lén lút xả nước thải bốc mùi hôi thối trực tiếp ra kênh thủy lợi chung. Hậu quả là nguồn nước tưới tiêu của hàng chục hộ nông dân bị ô nhiễm, cá nuôi lồng bè chết hàng loạt. Khi người dân phản ánh, chủ xưởng cho rằng doanh nghiệp đã nộp thuế đầy đủ nên không có trách nhiệm bồi thường thiệt hại cho bà con.",
+      "options": [
+        "Hành vi lén lút xả nước thải chưa qua xử lí ra kênh thủy lợi của xưởng K đã vi phạm nghiêm trọng trách nhiệm pháp lí về bảo vệ môi trường.",
+        "Lập luận của chủ xưởng K cho rằng chỉ cần nộp thuế đầy đủ là hoàn thành trách nhiệm xã hội đối với cộng đồng địa phương là hoàn toàn phù hợp với quy định pháp luật.",
+        "Việc gây ô nhiễm nguồn nước làm chết cá nuôi lồng bè cho thấy hành vi thiếu trách nhiệm xã hội của doanh nghiệp có thể trực tiếp phá hủy sinh kế của người dân xung quanh.",
+        "Để giải quyết hài hòa lợi ích kinh tế và xã hội, xưởng K phải chấm dứt hành vi xả thải trái phép, vận hành nghiêm túc hệ thống xử lí môi trường và bồi thường thiệt hại cho người dân."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 58,
+      "type": "correctness",
+      "question": "Siêu thị X ở thành phố N triển khai chiến dịch “Tiêu dùng xanh – Không túi ni-lông dùng một lần”. Theo đó, siêu thị dừng phát miễn phí túi ni-lông khó phân hủy tại quầy thu ngân, thay thế bằng túi vải sử dụng nhiều lần bán không lợi nhuận và giảm giá 5% hóa đơn cho khách hàng mang theo túi đựng cá nhân. Ban đầu, một số khách hàng phàn nàn vì bất tiện, khiến lượng khách giảm nhẹ trong hai tuần đầu, nhưng sau đó chiến dịch nhận được sự ủng hộ rộng rãi và thu hút thêm nhiều khách hàng trẻ.",
+      "options": [
+        "Chiến dịch của siêu thị X thể hiện trách nhiệm đạo đức và vai trò dẫn dắt thói quen tiêu dùng bền vững, bảo vệ môi trường trong cộng đồng.",
+        "Việc lượng khách giảm nhẹ trong hai tuần đầu chứng minh rằng thực hiện trách nhiệm xã hội luôn làm doanh nghiệp thất bại về mặt kinh tế.",
+        "Chính sách giảm giá 5% cho khách mang túi cá nhân là giải pháp kinh tế linh hoạt nhằm khuyến khích người tiêu dùng cùng tham gia bảo vệ môi trường.",
+        "Thông qua hoạt động này, siêu thị X vừa giảm thiểu rác thải nhựa ra xã hội vừa xây dựng được hình ảnh thương hiệu văn minh, hiện đại."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 59,
+      "type": "correctness",
+      "question": "Doanh nghiệp tư nhân T hoạt động trong lĩnh vực sản xuất thực phẩm đóng hộp. Khi phát hiện một lô hàng 5.000 hộp cá ngừ bị lỗi bao bì có nguy cơ làm giảm chất lượng sản phẩm trước hạn sử dụng nhưng chưa gây ngộ độc cấp tính, giám đốc doanh nghiệp đã lập tức thông báo công khai trên truyền thông, chủ động thu hồi toàn bộ lô hàng trên thị trường, hoàn tiền 100% cho khách hàng và tiêu hủy sản phẩm lỗi dưới sự giám sát của cơ quan chức năng, dù việc này khiến lợi nhuận quý đó giảm sút đáng kể.",
+      "options": [
+        "Quyết định chủ động thu hồi và hoàn tiền cho khách hàng của doanh nghiệp T thể hiện trách nhiệm đạo đức cao và sự tôn trọng quyền lợi người tiêu dùng.",
+        "Việc công khai thông tin sản phẩm lỗi sẽ làm doanh nghiệp T mất hoàn toàn uy tín và không thể tiếp tục tồn tại trên thị trường.",
+        "Xét về dài hạn, cách ứng xử minh bạch của doanh nghiệp T giúp củng cố niềm tin của người tiêu dùng và tạo nền tảng cho sự phát triển bền vững.",
+        "Nếu doanh nghiệp T cố tình ém nhẹm thông tin để tiêu thụ nốt lô hàng lỗi nhằm tránh thua lỗ thì sẽ xâm phạm quyền được bảo đảm an toàn của người tiêu dùng."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 60,
+      "type": "correctness",
+      "question": "Tập đoàn Công nghệ số V triển khai dự án “Kết nối tri thức vùng biên” với việc tài trợ miễn phí đường truyền internet tốc độ cao, tặng 500 máy tính bảng cho các trường phổ thông dân tộc bán trú và cử đội ngũ kĩ sư trẻ trực tiếp tập huấn kĩ năng số, an toàn thông tin cho giáo viên, học sinh tại các xã đặc biệt khó khăn. Dự án không gắn điều kiện mua bán sản phẩm nhưng giúp nâng cao đáng kể chất lượng dạy học trực tuyến tại địa phương.",
+      "options": [
+        "Dự án “Kết nối tri thức vùng biên” của tập đoàn V là biểu hiện tiêu biểu của trách nhiệm nhân đạo (từ thiện) hướng tới sự phát triển bền vững của cộng đồng.",
+        "Hoạt động hỗ trợ hạ tầng số và tập huấn kĩ năng của tập đoàn V góp phần thu hẹp khoảng cách số và hỗ trợ thực hiện chính sách an sinh xã hội về giáo dục.",
+        "Vì dự án này không tạo ra doanh thu trực tiếp nên tập đoàn V có thể cắt giảm tiền lương của người lao động để bù đắp chi phí tài trợ.",
+        "Việc gắn hoạt động từ thiện với thế mạnh chuyên môn công nghệ của doanh nghiệp giúp tạo ra giá trị thiết thực, lâu dài hơn so với hình thức hỗ trợ đơn thuần."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ]
+    }
+  ]
+}
