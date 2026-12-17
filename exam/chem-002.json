@@ -1,0 +1,740 @@
+{
+  "id": "chem-002",
+  "subject": "Hóa Học",
+  "title": "Kiểm tra cuối kì I",
+  "outdated": false,
+  "blocks": [],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Hợp chất nào sau đây thuộc loại amine bậc hai?",
+      "options": [
+        "CH3-NH2.",
+        "CH3-NH-CH3.",
+        "(CH3)3N.",
+        "C6H5-NH2."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "Trong các chất dưới đây, chất nào làm quỳ tím ẩm chuyển sang màu xanh?",
+      "options": [
+        "Aniline.",
+        "Methylamine.",
+        "Phenol.",
+        "Ethanol."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "Công thức phân tử tổng quát của amine no, đơn chức, mạch hở có dạng là",
+      "options": [
+        "CnH2n+1N (n ≥ 1).",
+        "CnH2n-1N (n ≥ 2).",
+        "CnH2n+3N (n ≥ 1).",
+        "CnH2n+2N (n ≥ 1)."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Cho phản ứng: C6H5NH2 + Br2(aq) → Kết tủa trắng + 3HBr. Tên của kết tủa trắng thu được là",
+      "options": [
+        "2,4,6-trinitrophenol.",
+        "2,4,6-tribromoaniline.",
+        "2,4,6-tribromophenol.",
+        "2,4,6-trinitroaniline."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "So sánh tính base của các chất: (1) C6H5NH2, (2) NH3, (3) CH3NH2, (4) (CH3)2NH. Trật tự tăng dần tính base là",
+      "options": [
+        "(1) < (2) < (3) < (4).",
+        "(4) < (3) < (2) < (1).",
+        "(2) < (1) < (3) < (4).",
+        "(1) < (3) < (2) < (4)."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Amine nào sau đây ở điều kiện thường là chất khí, có mùi khai độc và tan nhiều trong nước?",
+      "options": [
+        "Aniline.",
+        "Dimethylamine.",
+        "Diphenylamine.",
+        "Benzylamine."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Để rửa sạch ống nghiệm dính bám lớp aniline khó tan trong nước, người ta nên dùng dung dịch nào?",
+      "options": [
+        "Dung dịch NaOH.",
+        "Dung dịch NaCl.",
+        "Dung dịch HCl.",
+        "Dung dịch Na2CO3."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Số đồng cấu tạo amine bậc một có cùng công thức phân tử C3H9N là bao nhiêu?",
+      "options": [
+        "1 đồng phân.",
+        "2 đồng phân.",
+        "3 đồng phân.",
+        "4 đồng phân."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "Cho 3,1 gam methylamine (CH3NH2) tác dụng hoàn toàn với dung dịch HCl dư. Khối lượng muối khan thu được là",
+      "options": [
+        "6,75 gam.",
+        "5,35 gam.",
+        "6,15 gam.",
+        "7,35 gam."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Khi nhỏ dung dịch bromine vào dung dịch aniline thấy xuất hiện kết tủa màu trắng. Phản ứng này chứng minh aniline",
+      "options": [
+        "có tính base rất mạnh.",
+        "dễ tham gia thế nhân thơm.",
+        "có tính khử rất mạnh.",
+        "dễ tham gia phản ứng cộng."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "Amino acid là hợp chất hữu cơ tạp chức mà trong phân tử chứa đồng thời các nhóm chức nào?",
+      "options": [
+        "Nhóm -COOH và nhóm -OH.",
+        "Nhóm -NH2 và nhóm -COOH.",
+        "Nhóm -NH2 và nhóm -CHO.",
+        "Nhóm -CONH- và -COOH."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "Ở điều kiện thường, các amino acid tồn tại chủ yếu dưới dạng ion lưỡng cực nên chúng có tính chất",
+      "options": [
+        "chất khí dễ bay hơi.",
+        "chất kết tinh dễ tan.",
+        "chất lỏng không màu.",
+        "chất rắn khó hòa tan."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Dung dịch chất nào sau đây làm đổi màu quỳ tím sang màu đỏ nhạt?",
+      "options": [
+        "Glycine (Gly).",
+        "Lysine (Lys).",
+        "Glutamic acid (Glu).",
+        "Alanine (Ala)."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Công thức phân tử của Alanine (H2N-CH(CH3)-COOH) là",
+      "options": [
+        "C2H5NO2.",
+        "C3H7NO2.",
+        "C4H9NO2.",
+        "C5H9NO4."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Amino acid nào sau đây trong phân tử có chứa 2 nhóm carboxyl (-COOH) và 1 nhóm amino (-NH2)?",
+      "options": [
+        "Lysine.",
+        "Glutamic acid.",
+        "Alanine.",
+        "Valine."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "Phát biểu nào sau đây mô tả chính xác tính chất hóa học lưỡng tính của amino acid?",
+      "options": [
+        "Tác dụng với acid và base.",
+        "Chỉ phản ứng với dung dịch HCl.",
+        "Chỉ phản ứng với dung dịch NaOH.",
+        "Tác dụng với kim loại kiềm."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "Cho 7,5 gam Glycine (H2N-CH2-COOH) tác dụng hoàn toàn với dung dịch NaOH dư. Khối lượng muối khan thu được là",
+      "options": [
+        "8,5 gam.",
+        "9,7 gam.",
+        "10,5 gam.",
+        "11,1 gam."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Trong dung dịch có pH = 6,0 (điểm đẳng điện pI), amino acid nào sau đây hầu như không di chuyển trong điện trường?",
+      "options": [
+        "Lysine.",
+        "Glutamic acid.",
+        "Glycine.",
+        "Lysine và Glu."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Este hóa Alanine với CH3OH khi có khí HCl làm xúc tác thu được sản phẩm hữu cơ có công thức là",
+      "options": [
+        "H2N-CH(CH3)-COOCH3.",
+        "CH3-CH(NH3Cl)-COOCH3.",
+        "H2N-CH2-COOCH3.",
+        "CH3-CH(NH2)-COOCH3."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Số nhóm amino (-NH2) và nhóm carboxyl (-COOH) có trong phân tử Lysine lần lượt là",
+      "options": [
+        "1 nhóm -NH2 và 1 nhóm -COOH.",
+        "2 nhóm -NH2 và 1 nhóm -COOH.",
+        "1 nhóm -NH2 và 2 nhóm -COOH.",
+        "2 nhóm -NH2 và 2 nhóm -COOH."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Liên kết peptide là liên kết -CO-NH- được hình thành giữa hai đơn vị nào sau đây?",
+      "options": [
+        "Hai α-amino acid.",
+        "Hai β-amino acid.",
+        "Hai γ-amino acid.",
+        "Hai ester bất kỳ."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chất nào sau đây không cho phản ứng màu biuret khi tác dụng với Cu(OH)2 trong môi trường kiềm?",
+      "options": [
+        "Gly-Ala-Val.",
+        "Gly-Gly.",
+        "Ala-Gly-Ala.",
+        "Peptide chứa 4 amino acid."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Thủy phân hoàn toàn 1 mol tripeptide Gly-Ala-Val trong dung dịch HCl dư thu được sản phẩm gồm",
+      "options": [
+        "1 Gly, 1 Ala, 1 Val.",
+        "1 Gly-HCl, 1 Ala-HCl, 1 Val-HCl.",
+        "3 muối hydrochloride.",
+        "1 tripeptide và HCl."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "Hiện tượng lòng trắng trứng bị đông tụ lại khi đun nóng hoặc thêm dung dịch acid vào là hiện tượng",
+      "options": [
+        "sự thủy phân protein.",
+        "sự biến tính protein.",
+        "sự màu hóa protein.",
+        "sự este hóa protein."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "Thuốc thử được dùng để phân biệt hai dung dịch lòng trắng trứng và hồ tinh bột là",
+      "options": [
+        "Dung dịch NaOH.",
+        "Dung dịch HNO3 đặc.",
+        "Dung dịch NaCl.",
+        "Dung dịch HCl."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "Enzyme là những chất đóng vai trò là xúc tác sinh học có đặc điểm nổi bật là",
+      "options": [
+        "tính xúc tác không chọn lọc.",
+        "tính chọn lọc rất cao.",
+        "bền với nhiệt độ cao.",
+        "hoạt động ở mọi pH."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question": "Thủy phân hoàn toàn 1 mol tetrapeptide Gly-Ala-Gly-Val thu được bao nhiêu mol Glycine?",
+      "options": [
+        "1 mol.",
+        "2 mol.",
+        "3 mol.",
+        "4 mol."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "Đốt cháy hoàn toàn một peptide mạch hở X thu được CO2, H2O và N2. Tổng số nguyên tử N trong đipeptide mạch hở là",
+      "options": [
+        "1 nguyên tử.",
+        "2 nguyên tử.",
+        "3 nguyên tử.",
+        "4 nguyên tử."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Cho các chất: Gly-Ala, lòng trắng trứng, hồ tinh bột, aniline. Số chất phản ứng được với Cu(OH)2 ở nhiệt độ thường là",
+      "options": [
+        "1 chất.",
+        "2 chất.",
+        "3 chất.",
+        "4 chất."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question": "Mùi tanh của cá tươi gây ra bởi các amine. Để làm giảm mùi tanh của cá trước khi nấu, người ta nên dùng",
+      "options": [
+        "dung dịch giấm ăn.",
+        "dung dịch muối ăn.",
+        "dung dịch xà phòng.",
+        "dung dịch nước vôi."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question": "Polymer nào sau đây được tổng hợp trực tiếp bằng phản ứng trùng hợp monomer tương ứng?",
+      "options": [
+        "Poly(ethylene terephthalate).",
+        "Poly(vinyl chloride).",
+        "Nylon-6,6.",
+        "Polycaproamide (tơ lapzan)."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "question": "Phát biểu nào sau đây đúng khi nói về cấu trúc mạch phân tử của cao su lưu hóa?",
+      "options": [
+        "Mạch không phân nhánh.",
+        "Mạch phân nhánh.",
+        "Mạch không gian mạng lưới.",
+        "Mạch xoắn hình lò xo."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "question": "Monomer được sử dụng để điều chế poly(methyl methacrylate) (thủy tinh hữu cơ plexiglas) là",
+      "options": [
+        "CH2=CH-COOH.",
+        "CH2=C(CH3)-COOCH3.",
+        "CH2=CH-COOCH3.",
+        "CH3-COO-CH=CH2."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "question": "Polymer nào sau đây thuộc loại polymer thiên nhiên có sẵn trong tự nhiên?",
+      "options": [
+        "Polyethylene (PE).",
+        "Tơ tằm tự nhiên.",
+        "Tơ visco nhân tạo.",
+        "Nylon-6 tổng hợp."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "question": "Trùng hợp 5,6 gam ethylene (CH2=CH2) với hiệu suất 80% thu được khối lượng polyethylene (PE) là",
+      "options": [
+        "4,48 gam.",
+        "5,60 gam.",
+        "7,00 gam.",
+        "3,58 gam."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question": "Công thức cấu tạo của mắt xích trong phân tử poly(vinyl chloride) (PVC) là",
+      "options": [
+        "-CH2-CH2-.",
+        "-CH2-CH(Cl)-.",
+        "-CH2-CH(CH3)-.",
+        "-CF2-CF2-."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "question": "Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng giữa monomer chứa 2 nhóm chức?",
+      "options": [
+        "Polyethylene.",
+        "Poly(vinyl chloride).",
+        "Poly(hexamethylene adipamide).",
+        "Polystyrene."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "question": "Phân tử khối trung bình của PVC là 62 500 amu. Hệ số trùng hợp trung bình (n) của mẫu PVC này là",
+      "options": [
+        "500.",
+        "1000.",
+        "1500.",
+        "2000."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "question": "Tơ nitron (hay olon) được tổng hợp bằng phản ứng trùng hợp monomer nào sau đây?",
+      "options": [
+        "Vinyl chloride.",
+        "Acrylonitrile (CH2=CH-CN).",
+        "Styrene.",
+        "Caprolactam."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "question": "Polymer nào sau đây là chất dẻo có tính cách điện tốt, chịu nhiệt và bền với hóa chất?",
+      "options": [
+        "Polyethylene.",
+        "Teflon (-CF2-CF2-)n.",
+        "Poly(vinyl acetate).",
+        "Polyisoprene."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "question": "Loại tơ nào sau đây thuộc loại tơ bán tổng hợp (tơ nhân tạo) được chế biến từ cellulose?",
+      "options": [
+        "Tơ nilon-6,6.",
+        "Tơ visco.",
+        "Tơ nitron.",
+        "Tơ capron."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 42,
+      "type": "multiple_choice",
+      "question": "Tơ nilon-6,6 được điều chế bằng phản ứng trùng ngưng giữa hai monomer nào?",
+      "options": [
+        "Adipic acid và hexamethylenediamine.",
+        "Terephthalic acid và ethylene glycol.",
+        "Caprolactam và phenol.",
+        "Acrylonitrile và butadiene."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "question": "Tơ tằm và tơ nilon đều kém bền trong môi trường acid và môi trường kiềm do trong phân tử chứa",
+      "options": [
+        "liên kết ester.",
+        "liên kết amide.",
+        "liên kết glycoside.",
+        "liên kết đôi C=C."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 44,
+      "type": "multiple_choice",
+      "question": "Thành phần chính của keo dán siêu dính 502 đóng rắn nhanh khi gặp hơi ẩm không khí là",
+      "options": [
+        "Methyl cyanoacrylate.",
+        "Poly(vinyl acetate).",
+        "Phenol-formaldehyde.",
+        "Cao su chloroprene."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "question": "Mã số ký hiệu tái chế số 4 (LDPE) ghi trên các màng bọc thực phẩm chỉ loại nhựa nào?",
+      "options": [
+        "Polyethylene tỷ trọng thấp.",
+        "Poly(vinyl chloride).",
+        "Polypropylene.",
+        "Polystyrene."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "question": "Sợi Kevlar có độ bền kéo cao gấp 5 lần thép, được dùng chế tạo áo chống đạn nhờ có cấu trúc",
+      "options": [
+        "mạch polyamide thơm song song.",
+        "mạch cao su lưu hóa mạng lưới.",
+        "mạch tơ visco phân nhánh.",
+        "mạch nhựa teflon chịu nhiệt."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "question": "Chỉ khâu phẫu thuật tự tiêu Lactomer được dùng trong y tế nhờ có khả năng",
+      "options": [
+        "thủy phân chậm thành chất vô hại.",
+        "bền vững không bị phân hủy.",
+        "kích thích sự phát triển vi khuẩn.",
+        "tan nhanh trong nước muối."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "question": "Cao su lưu hóa có tính đàn hồi cao, chịu nhiệt và lâu mòn hơn cao su thường do chứa",
+      "options": [
+        "cầu nối disulfide -S-S-.",
+        "liên kết đôi C=C dài hơn.",
+        "nhóm chức ester chịu nước.",
+        "mạch polymer phân nhánh."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "question": "Quá trình sản xuất cao su buna-S thực hiện bằng phản ứng copolymer hóa giữa hai chất nào?",
+      "options": [
+        "Buta-1,3-diene và styrene.",
+        "Buta-1,3-diene và acrylonitrile.",
+        "Isoprene và sulfur.",
+        "Vinyl chloride và styrene."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 50,
+      "type": "multiple_choice",
+      "question": "Biện pháp nào sau đây giúp giảm thiểu ô nhiễm môi trường do rác thải nhựa dẻo gây ra?",
+      "options": [
+        "Tái chế và dùng sản phẩm tự hủy.",
+        "Đốt cháy rác nhựa ngoài không khí.",
+        "Chôn lấp rác nhựa dưới đất.",
+        "Xả rác nhựa ra biển đại dương."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 51,
+      "type": "correctness",
+      "question": "Tiến hành thí nghiệm điện di dung dịch hỗn hợp gồm Lysine (pI = 9,7), Glycine (pI = 6,0) và Glutamic acid (pI = 3,2) trong môi trường dung dịch đệm có pH = 6,0.",
+      "options": [
+        "Ở pH = 6,0, Glycine tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như không di chuyển về cực nào.",
+        "Lysine nhận proton H+ trở thành cation mang điện tích dương nên di chuyển về cực âm (cathode).",
+        "Glutamic acid nhường proton H+ trở thành anion mang điện tích âm nên di chuyển về cực dương (anode).",
+        "Điện di là phương pháp hiệu quả dựa vào điểm đẳng điện pI để tách riêng các amino acid ra khỏi hỗn hợp."
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 52,
+      "type": "correctness",
+      "question": "Thực hiện thí nghiệm thử phản ứng của lòng trắng trứng (albumin) với các thuốc thử hóa học trong phòng thí nghiệm.",
+      "options": [
+        "Cho Cu(OH)2 trong môi trường kiềm NaOH vào dung dịch lòng trắng trứng xuất hiện hợp chất màu tím đặc trưng.",
+        "Nhỏ dung dịch HNO3 đặc vào dung dịch lòng trắng trứng thấy xuất hiện kết tủa màu vàng do phản ứng nitro hóa.",
+        "Khi đun nóng dung dịch lòng trắng trứng, protein bị đông tụ lại thành các mảng chất rắn không tan.",
+        "Thêm dung dịch HCl đặc vào dung dịch lòng trắng trứng làm protein bị thủy phân hoàn toàn ngay ở nhiệt độ thường."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 53,
+      "type": "correctness",
+      "question": "Các hiện tượng thực tế và hương vị thực phẩm liên quan đến amine, amino acid và protein trong đời sống.",
+      "options": [
+        "Vị ngọt đậm đà umami của nước mắm truyền thống và nước tương là do muối của Glutamic acid gây ra.",
+        "Khi nấu canh cua, các mảng riêu cua nổi lên mặt nước là do hiện tượng đông tụ protein bởi nhiệt độ.",
+        "Vắt chanh hoặc thêm giấm ăn vào sữa đậu nành làm sữa bị vón cục là do hiện tượng biến tính protein bởi acid.",
+        "Mùi tanh của cá tươi do amine gây ra có thể được rửa sạch hoàn toàn bằng dung dịch xà phòng có tính kiềm."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 54,
+      "type": "correctness",
+      "question": "Ứng dụng thực tế của các vật liệu polymer trong đời sống và kỹ thuật.",
+      "options": [
+        "Keo dán siêu dính 502 chứa methyl cyanoacrylate đóng rắn nhờ phản ứng trùng hợp khơi mào bởi hơi ẩm H2O.",
+        "Poly(vinyl chloride) (PVC) được dùng làm ống dẫn nước và vỏ cách điện dây điện nhờ tính bền và cách điện.",
+        "Ký hiệu màng bọc thực phẩm PE số 4 (LDPE) cho biết polymer có cấu trúc mạch phân nhánh linh hoạt.",
+        "Thủy tinh hữu cơ plexiglas (PMMA) được điều chế bằng phản ứng trùng hợp methyl methacrylate."
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 55,
+      "type": "correctness",
+      "question": "Ứng dụng của tơ tổng hợp, tơ bán tổng hợp và tơ y tế.",
+      "options": [
+        "Sợi Kevlar có độ bền kéo siêu cao được ứng dụng làm áo chống đạn nhờ các liên kết hydrogen liên mạch phẳng.",
+        "Chỉ khâu phẫu thuật tự tiêu Lactomer bị thủy phân thành lactic acid tự nhiên không độc hại cho cơ thể.",
+        "Tơ visco và tơ acetate thuộc loại tơ tổng hợp hoàn toàn từ các monomer trong công nghiệp hóa dầu.",
+        "Quần áo dệt từ tơ nilon-6,6 không nên giặt bằng xà phòng có độ kiềm cao hoặc giặt trong nước nóng."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": 56,
+      "type": "correctness",
+      "question": "Tính chất và công nghệ sản xuất cao su thiên nhiên và cao su tổng hợp.",
+      "options": [
+        "Cao su thiên nhiên là polymer của isoprene có cấu trúc cis-1,4-polyisoprene có tính đàn hồi.",
+        "Quá trình lưu hóa cao su bằng sulfur tạo ra cầu nối disulfide -S-S- tạo mạng lưới không gian bền vững.",
+        "Cao su lưu hóa có tính đàn hồi cao hơn, chịu nhiệt tốt hơn và lâu mòn hơn so với cao su chưa lưu hóa.",
+        "Trùng hợp butadiene với styrene thu được cao su buna-S có chứa nguyên tố sulfur trong phân tử."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": 57,
+      "type": "correctness",
+      "question": "So sánh tính chất hóa học của amine và amino acid.",
+      "options": [
+        "Tất cả các amine đều có tính base và làm đổi màu chỉ thị quỳ tím sang màu xanh.",
+        "Aniline có tính base rất yếu, dung dịch aniline không làm đổi màu quỳ tím nhúng vào.",
+        "Các α-amino acid thiên nhiên đều là những hợp chất cơ sở để cấu tạo nên các protein sinh học.",
+        "Amino acid có tính chất lưỡng tính vì phân tử chứa cả nhóm base (-NH2) và nhóm acid (-COOH)."
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 58,
+      "type": "correctness",
+      "question": "Phản ứng tổng hợp polymer và quản lý rác thải nhựa bảo vệ môi trường.",
+      "options": [
+        "Phản ứng trùng hợp đòi hỏi monomer phải có liên kết bội C=C hoặc vòng nhỏ kém bền có thể mở vòng.",
+        "Phản ứng trùng ngưng đòi hỏi monomer phải có ít nhất hai nhóm chức có khả năng phản ứng với nhau.",
+        "Rác thải nhựa chất dẻo không phân hủy gây ra hiện tượng 'ô nhiễm trắng' nghiêm trọng trên Trái Đất.",
+        "Tăng cường phân loại, tái chế nhựa và sử dụng polymer sinh học tự hủy là giải pháp bảo vệ môi trường."
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}
