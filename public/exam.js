@@ -141,7 +141,9 @@ async function getExam() {
     $("question-amount").textContent = counts.join(" · ");
 
     if (!questions.length) {
-        finishExam();
+        document.querySelector("main").innerHTML = `
+        <img src='reminder.png'>
+        `
         return;
     }
 
