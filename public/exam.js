@@ -141,9 +141,11 @@ async function getExam() {
     $("question-amount").textContent = counts.join(" · ");
 
     if (!questions.length) {
-        document.querySelector("main").innerHTML = `
-        <img src='assets/reminder.png'>
-        `;
+        const img = document.createElement("img");
+        img.src = "/assets/reminder.png";
+        const main = document.querySelector("main");
+        main.innerHTML = '';
+        main.appendChild(img);
         return;
     }
 
