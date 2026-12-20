@@ -142,7 +142,7 @@ async function getExam() {
 
     if (!questions.length) {
         document.querySelector("main").innerHTML = `
-        <img src='reminder.png'>
+        <img src='assets/reminder.png'>
         `
         return;
     }
