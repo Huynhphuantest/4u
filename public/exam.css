@@ -85,6 +85,9 @@ main {
   display:none
 }
 
+.disclaimer {
+    color:var(--muted);
+}
 .question-block {
     display:block;
     padding:0.5rem;

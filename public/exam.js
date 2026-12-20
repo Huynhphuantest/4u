@@ -138,7 +138,15 @@ async function getExam() {
         counts.push(`${correctnessAmount} Câu đúng sai`);
     }
 
-    $("question-amount").textContent = counts.join(" · ");
+    if (settings.skip.length > 0) {
+        const disclaimer = document.querySelector(".disclaimer");
+        const text = [];
+        if(settings.skip.includes("multiple-choices")) text.push("Bỏ qua trắc nghiệm");
+        if(settings.skip.includes("correctness")) text.push("Bỏ qua đúng sai");
+        disclaimer.innerText = text.join(", ");
+    }
+
+    $("question-amount").textContent = " "+ counts.join(" · ");
 
     if (!questions.length) {
         const img = document.createElement("img");
