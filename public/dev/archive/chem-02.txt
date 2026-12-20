@@ -1,0 +1,164 @@
+Câu 1: Hợp chất nào sau đây thuộc loại amine bậc hai?
+A. CH3-NH2.        B. CH3-NH-CH3.        C. (CH3)3N.        D. C6H5-NH2.
+Câu 2: Trong các chất dưới đây, chất nào làm quỳ tím ẩm chuyển sang màu xanh?
+A. Aniline.        B. Methylamine.        C. Phenol.        D. Ethanol.
+Câu 3: Công thức phân tử tổng quát của amine no, đơn chức, mạch hở có dạng là
+A. CnH2n+1N (n ≥ 1).        B. CnH2n-1N (n ≥ 2).        C. CnH2n+3N (n ≥ 1).        D. CnH2n+2N (n ≥ 1).
+Câu 4: Cho phản ứng: C6H5NH2 + Br2(aq) → Kết tủa trắng + 3HBr. Tên của kết tủa trắng thu được là
+A. 2,4,6-trinitrophenol.                    B. 2,4,6-tribromoaniline.
+C. 2,4,6-tribromophenol.                    D. 2,4,6-trinitroaniline.
+Câu 5: So sánh tính base của các chất: (1) C6H5NH2, (2) NH3, (3) CH3NH2, (4) (CH3)2NH. Trật tự tăng dần tính base là
+A. (1) < (2) < (3) < (4).                    B. (4) < (3) < (2) < (1).
+C. (2) < (1) < (3) < (4).                    D. (1) < (3) < (2) < (4).
+Câu 6: Amine nào sau đây ở điều kiện thường là chất khí, có mùi khai độc và tan nhiều trong nước?
+A. Aniline.        B. Dimethylamine.        C. Diphenylamine.        D. Benzylamine.
+Câu 7: Để rửa sạch ống nghiệm dính bám lớp aniline khó tan trong nước, người ta nên dùng dung dịch nào?
+A. Dung dịch NaOH.        B. Dung dịch NaCl.        C. Dung dịch HCl.        D. Dung dịch Na2CO3.
+Câu 8: Số đồng cấu tạo amine bậc một có cùng công thức phân tử C3H9N là bao nhiêu?
+A. 1 đồng phân.        B. 2 đồng phân.        C. 3 đồng phân.        D. 4 đồng phân.
+Câu 9: Cho 3,1 gam methylamine (CH3NH2) tác dụng hoàn toàn với dung dịch HCl dư. Khối lượng muối khan thu được là
+A. 6,75 gam.        B. 5,35 gam.        C. 6,15 gam.        D. 7,35 gam.
+Câu 10: Khi nhỏ dung dịch bromine vào dung dịch aniline thấy xuất hiện kết tủa màu trắng. Phản ứng này chứng minh aniline
+A. có tính base rất mạnh.                    B. dễ tham gia thế nhân thơm.
+C. có tính khử rất mạnh.                    D. dễ tham gia phản ứng cộng.
+Câu 11: Amino acid là hợp chất hữu cơ tạp chức mà trong phân tử chứa đồng thời các nhóm chức nào?
+A. Nhóm -COOH và nhóm -OH.                    B. Nhóm -NH2 và nhóm -COOH.
+C. Nhóm -NH2 và nhóm -CHO.                    D. Nhóm -CONH- và -COOH.
+Câu 12: Ở điều kiện thường, các amino acid tồn tại chủ yếu dưới dạng ion lưỡng cực nên chúng có tính chất
+A. chất khí dễ bay hơi.                    B. chất kết tinh dễ tan.
+C. chất lỏng không màu.                    D. chất rắn khó hòa tan.
+Câu 13: Dung dịch chất nào sau đây làm đổi màu quỳ tím sang màu đỏ nhạt?
+A. Glycine (Gly).        B. Lysine (Lys).        C. Glutamic acid (Glu).        D. Alanine (Ala).
+Câu 14: Công thức phân tử của Alanine (H2N-CH(CH3)-COOH) là
+A. C2H5NO2.        B. C3H7NO2.        C. C4H9NO2.        D. C5H9NO4.
+Câu 15: Amino acid nào sau đây trong phân tử có chứa 2 nhóm carboxyl (-COOH) và 1 nhóm amino (-NH2)?
+A. Lysine.        B. Glutamic acid.        C. Alanine.        D. Valine.
+Câu 16: Phát biểu nào sau đây mô tả chính xác tính chất hóa học lưỡng tính của amino acid?
+A. Tác dụng với acid và base.                    B. Chỉ phản ứng với dung dịch HCl.
+C. Chỉ phản ứng với dung dịch NaOH.                    D. Tác dụng với kim loại kiềm.
+Câu 17: Cho 7,5 gam Glycine (H2N-CH2-COOH) tác dụng hoàn toàn với dung dịch NaOH dư. Khối lượng muối khan thu được là
+A. 8,5 gam.        B. 9,7 gam.        C. 10,5 gam.        D. 11,1 gam.
+Câu 18: Trong dung dịch có pH = 6,0 (điểm đẳng điện pI), amino acid nào sau đây hầu như không di chuyển trong điện trường?
+A. Lysine.        B. Glutamic acid.        C. Glycine.        D. Lysine và Glu.
+Câu 19: Este hóa Alanine với CH3OH khi có khí HCl làm xúc tác thu được sản phẩm hữu cơ có công thức là
+A. H2N-CH(CH3)-COOCH3.        B. CH3-CH(NH3Cl)-COOCH3.        
+C. H2N-CH2-COOCH3.        	D. CH3-CH(NH2)-COOCH3.
+Câu 20: Số nhóm amino (-NH2) và nhóm carboxyl (-COOH) có trong phân tử Lysine lần lượt là
+A. 1 nhóm -NH2 và 1 nhóm -COOH.                    B. 2 nhóm -NH2 và 1 nhóm -COOH.
+C. 1 nhóm -NH2 và 2 nhóm -COOH.                    D. 2 nhóm -NH2 và 2 nhóm -COOH.
+Câu 21: Liên kết peptide là liên kết -CO-NH- được hình thành giữa hai đơn vị nào sau đây?
+A. Hai α-amino acid.        B. Hai β-amino acid.        C. Hai γ-amino acid.        D. Hai ester bất kỳ.
+Câu 22: Chất nào sau đây không cho phản ứng màu biuret khi tác dụng với Cu(OH)2 trong môi trường kiềm?
+A. Gly-Ala-Val.                    B. Gly-Gly.    C. Ala-Gly-Ala.                    D. Peptide chứa 4 amino acid.
+Câu 23: Thủy phân hoàn toàn 1 mol tripeptide Gly-Ala-Val trong dung dịch HCl dư thu được sản phẩm gồm
+A. 1 Gly, 1 Ala, 1 Val.                    B. 1 Gly-HCl, 1 Ala-HCl, 1 Val-HCl.
+C. 3 muối hydrochloride.                    D. 1 tripeptide và HCl.
+Câu 24: Hiện tượng lòng trắng trứng bị đông tụ lại khi đun nóng hoặc thêm dung dịch acid vào là hiện tượng
+A. sự thủy phân protein.                    B. sự biến tính protein.
+C. sự màu hóa protein.                    D. sự este hóa protein.
+Câu 25: Thuốc thử được dùng để phân biệt hai dung dịch lòng trắng trứng và hồ tinh bột là
+A. Dung dịch NaOH.        B. Dung dịch HNO3 đặc.        C. Dung dịch NaCl.        D. Dung dịch HCl.
+Câu 26: Enzyme là những chất đóng vai trò là xúc tác sinh học có đặc điểm nổi bật là
+A. tính xúc tác không chọn lọc.                    B. tính chọn lọc rất cao.
+C. bền với nhiệt độ cao.                    D. hoạt động ở mọi pH.
+Câu 27: Thủy phân hoàn toàn 1 mol tetrapeptide Gly-Ala-Gly-Val thu được bao nhiêu mol Glycine?
+A. 1 mol.        B. 2 mol.        C. 3 mol.        D. 4 mol.
+Câu 28: Đốt cháy hoàn toàn một peptide mạch hở X thu được CO2, H2O và N2. Tổng số nguyên tử N trong đipeptide mạch hở là
+A. 1 nguyên tử.        B. 2 nguyên tử.        C. 3 nguyên tử.        D. 4 nguyên tử.
+Câu 29: Cho các chất: Gly-Ala, lòng trắng trứng, hồ tinh bột, aniline. Số chất phản ứng được với Cu(OH)2 ở nhiệt độ thường là
+A. 1 chất.        B. 2 chất.        C. 3 chất.        D. 4 chất.
+Câu 30: Mùi tanh của cá tươi gây ra bởi các amine. Để làm giảm mùi tanh của cá trước khi nấu, người ta nên dùng
+A. dung dịch giấm ăn.        B. dung dịch muối ăn.        C. dung dịch xà phòng.     D. dung dịch nước vôi.
+Câu 31: Polymer nào sau đây được tổng hợp trực tiếp bằng phản ứng trùng hợp monomer tương ứng?
+A. Poly(ethylene terephthalate).                    B. Poly(vinyl chloride).
+C. Nylon-6,6.                   			     D. Polycaproamide (tơ lapzan).
+Câu 32: Phát biểu nào sau đây đúng khi nói về cấu trúc mạch phân tử của cao su lưu hóa?
+A. Mạch không phân nhánh.                          B. Mạch phân nhánh.
+C. Mạch không gian mạng lưới.                    D. Mạch xoắn hình lò xo.
+Câu 33: Monomer được sử dụng để điều chế poly(methyl methacrylate) (thủy tinh hữu cơ plexiglas) là
+A. CH2=CH-COOH.       			 B. CH2=C(CH3)-COOCH3.        
+C. CH2=CH-COOCH3.        		D. CH3-COO-CH=CH2.
+Câu 34: Polymer nào sau đây thuộc loại polymer thiên nhiên có sẵn trong tự nhiên?
+A. Polyethylene (PE).        B. Tơ tằm tự nhiên.        C. Tơ visco nhân tạo.        D. Nylon-6 tổng hợp.
+Câu 35: Trùng hợp 5,6 gam ethylene (CH2=CH2) với hiệu suất 80% thu được khối lượng polyethylene (PE) là
+A. 4,48 gam.        B. 5,60 gam.        C. 7,00 gam.        D. 3,58 gam.
+Câu 36: Công thức cấu tạo của mắt xích trong phân tử poly(vinyl chloride) (PVC) là
+A. -CH2-CH2-.        B. -CH2-CH(Cl)-.        C. -CH2-CH(CH3)-.        D. -CF2-CF2-.
+Câu 37: Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng giữa monomer chứa 2 nhóm chức?
+A. Polyethylene.                    B. Poly(vinyl chloride).
+C. Poly(hexamethylene adipamide).                    D. Polystyrene.
+Câu 38: Phân tử khối trung bình của PVC là 62 500 amu. Hệ số trùng hợp trung bình (n) của mẫu PVC này là
+A. 500.        B. 1000.        C. 1500.        D. 2000.
+Câu 39: Tơ nitron (hay olon) được tổng hợp bằng phản ứng trùng hợp monomer nào sau đây?
+A. Vinyl chloride.                    B. Acrylonitrile (CH2=CH-CN).
+C. Styrene.                    D. Caprolactam.
+Câu 40: Polymer nào sau đây là chất dẻo có tính cách điện tốt, chịu nhiệt và bền với hóa chất?
+A. Polyethylene.        B. Teflon (-CF2-CF2-)n.        C. Poly(vinyl acetate).        D. Polyisoprene.
+Câu 41: Loại tơ nào sau đây thuộc loại tơ bán tổng hợp (tơ nhân tạo) được chế biến từ cellulose?
+A. Tơ nilon-6,6.        B. Tơ visco.        C. Tơ nitron.        D. Tơ capron.
+Câu 42: Tơ nilon-6,6 được điều chế bằng phản ứng trùng ngưng giữa hai monomer nào?
+A. Adipic acid và hexamethylenediamine.                    B. Terephthalic acid và ethylene glycol.
+C. Caprolactam và phenol.                    D. Acrylonitrile và butadiene.
+Câu 43: Tơ tằm và tơ nilon đều kém bền trong môi trường acid và môi trường kiềm do trong phân tử chứa
+A. liên kết ester.        B. liên kết amide.        C. liên kết glycoside.        D. liên kết đôi C=C.
+Câu 44: Thành phần chính của keo dán siêu dính 502 đóng rắn nhanh khi gặp hơi ẩm không khí là
+A. Methyl cyanoacrylate.        B. Poly(vinyl acetate).        
+C. Phenol-formaldehyde.        D. Cao su chloroprene.
+Câu 45: Mã số ký hiệu tái chế số 4 (LDPE) ghi trên các màng bọc thực phẩm chỉ loại nhựa nào?
+A. Polyethylene tỷ trọng thấp.                    B. Poly(vinyl chloride).
+C. Polypropylene.                    		D. Polystyrene.
+Câu 46: Sợi Kevlar có độ bền kéo cao gấp 5 lần thép, được dùng chế tạo áo chống đạn nhờ có cấu trúc
+A. mạch polyamide thơm song song.                    B. mạch cao su lưu hóa mạng lưới.
+C. mạch tơ visco phân nhánh.                    D. mạch nhựa teflon chịu nhiệt.
+Câu 47: Chỉ khâu phẫu thuật tự tiêu Lactomer được dùng trong y tế nhờ có khả năng
+A. thủy phân chậm thành chất vô hại.                    B. bền vững không bị phân hủy.
+C. kích thích sự phát triển vi khuẩn.                    D. tan nhanh trong nước muối.
+Câu 48: Cao su lưu hóa có tính đàn hồi cao, chịu nhiệt và lâu mòn hơn cao su thường do chứa
+A. cầu nối disulfide -S-S-.                    B. liên kết đôi C=C dài hơn.
+C. nhóm chức ester chịu nước.                    D. mạch polymer phân nhánh.
+Câu 49: Quá trình sản xuất cao su buna-S thực hiện bằng phản ứng copolymer hóa giữa hai chất nào?
+A. Buta-1,3-diene và styrene.                    B. Buta-1,3-diene và acrylonitrile.
+C. Isoprene và sulfur.                    D. Vinyl chloride và styrene.
+Câu 50: Biện pháp nào sau đây giúp giảm thiểu ô nhiễm môi trường do rác thải nhựa dẻo gây ra?
+A. Tái chế và dùng sản phẩm tự hủy.                    B. Đốt cháy rác nhựa ngoài không khí.
+C. Chôn lấp rác nhựa dưới đất.                    D. Xả rác nhựa ra biển đại dương.
+Câu 1: Tiến hành thí nghiệm điện di dung dịch hỗn hợp gồm Lysine (pI = 9,7), Glycine (pI = 6,0) và Glutamic acid (pI = 3,2) trong môi trường dung dịch đệm có pH = 6,0.
+a) Ở pH = 6,0, Glycine tồn tại chủ yếu ở dạng ion lưỡng cực nên hầu như không di chuyển về cực nào.
+b) Lysine nhận proton H+ trở thành cation mang điện tích dương nên di chuyển về cực âm (cathode).
+c) Glutamic acid nhường proton H+ trở thành anion mang điện tích âm nên di chuyển về cực dương (anode).
+d) Điện di là phương pháp hiệu quả dựa vào điểm đẳng điện pI để tách riêng các amino acid ra khỏi hỗn hợp.
+Câu 2: Thực hiện thí nghiệm thử phản ứng của lòng trắng trứng (albumin) với các thuốc thử hóa học trong phòng thí nghiệm.
+a) Cho Cu(OH)2 trong môi trường kiềm NaOH vào dung dịch lòng trắng trứng xuất hiện hợp chất màu tím đặc trưng.
+b) Nhỏ dung dịch HNO3 đặc vào dung dịch lòng trắng trứng thấy xuất hiện kết tủa màu vàng do phản ứng nitro hóa.
+c) Khi đun nóng dung dịch lòng trắng trứng, protein bị đông tụ lại thành các mảng chất rắn không tan.
+d) Thêm dung dịch HCl đặc vào dung dịch lòng trắng trứng làm protein bị thủy phân hoàn toàn ngay ở nhiệt độ thường.
+Câu 3: Các hiện tượng thực tế và hương vị thực phẩm liên quan đến amine, amino acid và protein trong đời sống.
+a) Vị ngọt đậm đà umami của nước mắm truyền thống và nước tương là do muối của Glutamic acid gây ra.
+b) Khi nấu canh cua, các mảng riêu cua nổi lên mặt nước là do hiện tượng đông tụ protein bởi nhiệt độ.
+c) Vắt chanh hoặc thêm giấm ăn vào sữa đậu nành làm sữa bị vón cục là do hiện tượng biến tính protein bởi acid.
+d) Mùi tanh của cá tươi do amine gây ra có thể được rửa sạch hoàn toàn bằng dung dịch xà phòng có tính kiềm.
+Câu 4: Ứng dụng thực tế của các vật liệu polymer trong đời sống và kỹ thuật.
+a) Keo dán siêu dính 502 chứa methyl cyanoacrylate đóng rắn nhờ phản ứng trùng hợp khơi mào bởi hơi ẩm H2O.
+b) Poly(vinyl chloride) (PVC) được dùng làm ống dẫn nước và vỏ cách điện dây điện nhờ tính bền và cách điện.
+c) Ký hiệu màng bọc thực phẩm PE số 4 (LDPE) cho biết polymer có cấu trúc mạch phân nhánh linh hoạt.
+d) Thủy tinh hữu cơ plexiglas (PMMA) được điều chế bằng phản ứng trùng hợp methyl methacrylate.
+Câu 5: Ứng dụng của tơ tổng hợp, tơ bán tổng hợp và tơ y tế.
+a) Sợi Kevlar có độ bền kéo siêu cao được ứng dụng làm áo chống đạn nhờ các liên kết hydrogen liên mạch phẳng.
+b) Chỉ khâu phẫu thuật tự tiêu Lactomer bị thủy phân thành lactic acid tự nhiên không độc hại cho cơ thể.
+c) Tơ visco và tơ acetate thuộc loại tơ tổng hợp hoàn toàn từ các monomer trong công nghiệp hóa dầu.
+d) Quần áo dệt từ tơ nilon-6,6 không nên giặt bằng xà phòng có độ kiềm cao hoặc giặt trong nước nóng.
+Câu 6: Tính chất và công nghệ sản xuất cao su thiên nhiên và cao su tổng hợp.
+a) Cao su thiên nhiên là polymer của isoprene có cấu trúc cis-1,4-polyisoprene có tính đàn hồi.
+b) Quá trình lưu hóa cao su bằng sulfur tạo ra cầu nối disulfide -S-S- tạo mạng lưới không gian bền vững.
+c) Cao su lưu hóa có tính đàn hồi cao hơn, chịu nhiệt tốt hơn và lâu mòn hơn so với cao su chưa lưu hóa.
+d) Trùng hợp butadiene với styrene thu được cao su buna-S có chứa nguyên tố sulfur trong phân tử.
+Câu 7: So sánh tính chất hóa học của amine và amino acid.
+a) Tất cả các amine đều có tính base và làm đổi màu chỉ thị quỳ tím sang màu xanh.
+b) Aniline có tính base rất yếu, dung dịch aniline không làm đổi màu quỳ tím nhúng vào.
+c) Các α-amino acid thiên nhiên đều là những hợp chất cơ sở để cấu tạo nên các protein sinh học.
+d) Amino acid có tính chất lưỡng tính vì phân tử chứa cả nhóm base (-NH2) và nhóm acid (-COOH).
+Câu 8: Phản ứng tổng hợp polymer và quản lý rác thải nhựa bảo vệ môi trường.
+a) Phản ứng trùng hợp đòi hỏi monomer phải có liên kết bội C=C hoặc vòng nhỏ kém bền có thể mở vòng.
+b) Phản ứng trùng ngưng đòi hỏi monomer phải có ít nhất hai nhóm chức có khả năng phản ứng với nhau.
+c) Rác thải nhựa chất dẻo không phân hủy gây ra hiện tượng 'ô nhiễm trắng' nghiêm trọng trên Trái Đất.
+d) Tăng cường phân loại, tái chế nhựa và sử dụng polymer sinh học tự hủy là giải pháp bảo vệ môi trường.
