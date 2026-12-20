@@ -61,6 +61,11 @@ main:not(.active) {
   color:white;
   background:var(--blue);
 }
+.change-tab {
+  display:flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
 #pfp-container {
     display: flex;
     align-items: center;
