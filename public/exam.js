@@ -143,7 +143,7 @@ async function getExam() {
     if (!questions.length) {
         const img = document.createElement("img");
         img.src = "/assets/reminder.png";
-        const main = document.querySelector("main");
+        const main = document.querySelector(".question");
         main.innerHTML = '';
         main.appendChild(img);
         return;
