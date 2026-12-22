@@ -304,7 +304,8 @@ async function main() {
         id: "geo-002",
         subject: "Địa Lý",
         title: "Kiểm tra giữa kì II",
-        outdated: false
+        outdated: false,
+        time: 2
     });
 
     fs.writeFileSync(

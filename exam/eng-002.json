@@ -1,8 +1,9 @@
 {
   "id": "eng-002",
   "subject": "Tiếng Anh",
-  "title": "Kiểm tra cuối kì I",
+  "title": "Kiểm tra cuối kì I - Full",
   "outdated": false,
+  "time": 2,
   "blocks": [
   {
     "id": 1,
