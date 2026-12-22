@@ -63,6 +63,7 @@ function parseHeading(block) {
     };
 }
 function parseOptions(content, id) {
+    //const regex = /^\s*(\*)?([A-Da-d])[.)]\s*/gm;
     const regex = /^\s*(\*)?([A-Da-d])[.)]\s*/gm;
     const matches = [...content.matchAll(regex)];
 
@@ -165,7 +166,6 @@ function parseExam(input) {
             containingBlock?.end ?? input.length
         );
         const parsed = parseHeading(input.slice(event.start, end));
-        console.log(parsed)
         if (!parsed) continue;
 
         const id = questions.length + 1;
@@ -174,6 +174,9 @@ function parseExam(input) {
         const result = parseOptions(content, id);
         const type = determineType(result.options, id);
 
+        if(result.options.length != 4) {
+            console.log(`\x1b[33m Question ${id}(${parsed.id} have ${result.options.length} options, are you sure what you are doing is correct?)\x1b[0m`);
+        }
         questions.push({
             id,
             originalId: parsed.id,

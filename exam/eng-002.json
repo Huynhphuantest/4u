@@ -1,0 +1,1965 @@
+{
+  "id": "eng-002",
+  "subject": "Tiếng Anh",
+  "title": "Kiểm tra cuối kì I",
+  "outdated": false,
+  "blocks": [],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Rapid ______ in major Vietnamese cities has created thousands of jobs, yet it also puts heavy pressure on public transport and water supplies.",
+      "options": [
+        "qualification",
+        "supervision",
+        "urbanisation",
+        "globalisation"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "Working as a paediatric nurse is emotionally demanding, but helping sick children recover makes the job deeply ______.",
+      "options": [
+        "rewarding",
+        "unpaid",
+        "casual",
+        "repetitive"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "Despite facing extreme hardship during the war, the young doctor ______ his entire life to treating wounded soldiers in field hospitals.",
+      "options": [
+        "adopted",
+        "admired",
+        "bonded",
+        "devoted"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Finding ______ housing near the city centre has become increasingly difficult for young graduates earning entry-level salaries.",
+      "options": [
+        "colonial",
+        "affordable",
+        "rural",
+        "unreliable"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Many recent graduates avoid traditional ______ office jobs because they prefer flexible schedules and remote work options.",
+      "options": [
+        "nine-to-five",
+        "on-the-job",
+        "high-rise",
+        "single-use"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "To ease traffic congestion during rush hour, the municipal government plans to invest heavily in modernising public ______.",
+      "options": [
+        "vacancies",
+        "footsteps",
+        "infrastructure",
+        "salaries"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "International students often experience ______ during their first few months abroad when local customs differ sharply from their own.",
+      "options": [
+        "carbon footprint",
+        "tug of war",
+        "rush hour",
+        "culture shock"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Besides a competitive monthly salary, the tech firm offers attractive ______ such as health insurance, gym memberships, and annual travel vouchers.",
+      "options": [
+        "shifts",
+        "perks",
+        "wages",
+        "slums"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "Every year, thousands of rural residents migrate to megacities in order to ______ better employment opportunities and higher living standards.",
+      "options": [
+        "seek",
+        "expand",
+        "supervise",
+        "decompose"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Because I have evening classes three days a week, I had to turn down the store manager's offer to work night ______.",
+      "options": [
+        "bonuses",
+        "applications",
+        "shifts",
+        "references"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "Remember to ______ plastic food containers thoroughly before placing them in the recycling bin so they do not contaminate paper waste.",
+      "options": [
+        "drop out of",
+        "keep up with",
+        "put up with",
+        "rinse out"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "Over the last two decades, dozens of ______ apartment blocks have replaced old two-storey houses along the riverbank.",
+      "options": [
+        "unpaid",
+        "high-rise",
+        "flexible",
+        "leftover"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Factory workers who agree to work ______ during peak export months are paid 150 percent of their regular hourly rate.",
+      "options": [
+        "overtime",
+        "vacancy",
+        "commute",
+        "footstep"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Living in a densely populated neighbourhood means residents frequently have to ______ construction noise and crowded pavements.",
+      "options": [
+        "carry out",
+        "take after",
+        "put up with",
+        "look down on"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Our company currently has two ______ in the marketing department for creative candidates fluent in English.",
+      "options": [
+        "proportions",
+        "qualifications",
+        "residences",
+        "vacancies"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "Steve Jobs ______ university after just one semester, yet he went on to co-found one of the world's most influential technology companies.",
+      "options": [
+        "passed away",
+        "dropped out of",
+        "worked out",
+        "sorted out"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "Fresh graduates do not need prior experience for this trainee role because the hotel provides comprehensive ______ training.",
+      "options": [
+        "nine-to-five",
+        "high-rise",
+        "on-the-job",
+        "single-use"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "A ______ public bus network with punctual departures is essential to persuade city commuters to leave their private motorbikes at home.",
+      "options": [
+        "reliable",
+        "casual",
+        "stressful",
+        "visionary"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "In a fast-moving digital economy, employees must attend regular workshops to ______ rapid changes in workplace software.",
+      "options": [
+        "interfere with",
+        "get on with",
+        "run out of",
+        "keep up with"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Cultural ______ enriches urban neighbourhoods by bringing together diverse festivals, languages, and culinary traditions.",
+      "options": [
+        "unemployment",
+        "diversity",
+        "landfill",
+        "concern"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "The ______ of people living in urban areas worldwide is projected to surpass 68 percent by 2050.",
+      "options": [
+        "proportion",
+        "bonus",
+        "origin",
+        "salary"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Minh decided to follow in his mother's ______ and pursue a career in civil engineering after graduating from high school.",
+      "options": [
+        "vacancies",
+        "shifts",
+        "footsteps",
+        "perks"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Part-time work during university can provide valuable income, provided that it does not ______ your academic performance.",
+      "options": [
+        "look after",
+        "interfere with",
+        "apply for",
+        "rely on"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "Unplanned urban sprawl often leads to the growth of overcrowded ______ on the outskirts of megacities, where basic sanitation is lacking.",
+      "options": [
+        "containers",
+        "festivities",
+        "skyscrapers",
+        "slums"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "Choosing public transit and turning leftover vegetables into garden ______ are practical ways to shrink your household's carbon footprint.",
+      "options": [
+        "compost",
+        "cuisine",
+        "wage",
+        "housing"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "When applying for an internship, remember to include only work experience and certificates that are ______ to the position.",
+      "options": [
+        "colonial",
+        "affordable",
+        "relevant",
+        "gradual"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question": "Commuters heading into District 1 often spend more than an hour stuck in a severe ______ during the morning rush hour.",
+      "options": [
+        "leisure activity",
+        "application letter",
+        "bamboo dancing",
+        "traffic jam"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "Because Ms. Hoa is responsible for ______ a team of fifteen customer-service representatives, she needs strong communication and leadership skills.",
+      "options": [
+        "commuting",
+        "supervising",
+        "modernising",
+        "emigrating"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Many supermarkets have replaced disposable plastic bags with ______ cloth totes to reduce waste ending up in landfills.",
+      "options": [
+        "demanding",
+        "challenging",
+        "reusable",
+        "stressful"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question": "City planners are expressing growing ______ about air quality as the number of private vehicles continues to climb every year.",
+      "options": [
+        "concern",
+        "trend",
+        "bond",
+        "perk"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Over the past decade, the skyline of Thu Duc City ______ beyond recognition with new metro lines and residential towers.",
+      "options": [
+        "changed",
+        "has changed",
+        "was changing",
+        "changes"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "______ the software engineering role offers a generous salary, many applicants hesitate because of the frequent late-night deadlines.",
+      "options": [
+        "Because",
+        "Therefore",
+        "Moreover",
+        "Although"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "The more crowded the inner city becomes, ______ housing prices rise for young working families.",
+      "options": [
+        "the higher",
+        "the highest",
+        "higher",
+        "more high"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "While the young inventor ______ an affordable water filter in his garage, a local investor offered to fund his research.",
+      "options": [
+        "tested",
+        "has tested",
+        "was testing",
+        "tests"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "You should proofread your application letter carefully ______ you do not leave a poor impression on the hiring manager.",
+      "options": [
+        "whereas",
+        "in spite of",
+        "because of",
+        "so that"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "This is the first time our provincial capital ______ an elevated urban railway system to ease rush-hour congestion.",
+      "options": [
+        "built",
+        "has built",
+        "builds",
+        "was building"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Remote work saves commuters hours of travel every week; ______, some employees struggle to separate their personal life from work.",
+      "options": [
+        "however",
+        "therefore",
+        "moreover",
+        "consequently"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Traditional Vietnamese cuisine, such as pho and banh mi, has gained remarkable popularity across ______ United States and Europe.",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "Ø (no article)"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "As more rural workers move to industrial zones, traffic congestion in suburban areas is getting ______.",
+      "options": [
+        "bad and bad",
+        "worse and worse",
+        "worst and worst",
+        "more and more bad"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Neither the team leader ______ the junior interns expected the product launch to attract so many international clients.",
+      "options": [
+        "or",
+        "and",
+        "but",
+        "nor"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "The local government ______ three new public parks since the urban greening master plan was approved in 2022.",
+      "options": [
+        "has opened",
+        "opened",
+        "opens",
+        "had opened"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "To achieve true green living, city dwellers must care deeply ______ how their daily shopping habits affect the environment.",
+      "options": [
+        "with",
+        "on",
+        "about",
+        "at"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Minh worked as a part-time barista throughout his first year of college ______ gain customer-service experience.",
+      "options": [
+        "so that",
+        "because",
+        "even though",
+        "in order to"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "The ______ you prepare for a job interview, the more confident you will sound when answering tricky questions.",
+      "options": [
+        "most thoroughly",
+        "more thoroughly",
+        "thoroughly",
+        "as thoroughly"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Not only ______ a competitive monthly wage, but the company also provides paid leave for professional training courses.",
+      "options": [
+        "does the job offer",
+        "the job offers",
+        "offers the job",
+        "did the job offered"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "The city council banned single-use plastic cups at all public festivals, ______ has dramatically reduced street litter.",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "which"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "______ have so many young professionals relocated to coastal satellite cities in search of a quieter lifestyle.",
+      "options": [
+        "Recently",
+        "Never before",
+        "Since last year",
+        "For five years"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Lan enjoys working collaboratively in a lively open-plan office, ______ her twin sister prefers quiet, independent tasks at home.",
+      "options": [
+        "because",
+        "therefore",
+        "whereas",
+        "so"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Urban living is becoming ______ expensive for low-income families due to rising rents and utility bills.",
+      "options": [
+        "more and more",
+        "most and most",
+        "much and much",
+        "the more and more"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "______ his lack of formal management experience, Khoa was promoted to shift supervisor thanks to his reliability and strong work ethic.",
+      "options": [
+        "Although",
+        "Because",
+        "Whereas",
+        "Despite"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Every spring, ______ cultural exchange festival is held in the square to celebrate the heritage of ethnic groups living in the city.",
+      "options": [
+        "the",
+        "an",
+        "a",
+        "Ø (no article)"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "How many affordable housing units ______ in this district since the municipal redevelopment programme began?",
+      "options": [
+        "were completed",
+        "have been completed",
+        "are completed",
+        "completed"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "We will not finalize the internship shortlist ______ all candidates have completed their online aptitude tests.",
+      "options": [
+        "until",
+        "since",
+        "although",
+        "whereas"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "The faster a megacity expands without proper planning, ______ its drainage and waste management systems become.",
+      "options": [
+        "more overloaded",
+        "most overloaded",
+        "overloaded",
+        "the more overloaded"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "When the famous philanthropist ______ at the charity gala last Friday, hundreds of guests stood up to applaud her speech.",
+      "options": [
+        "was arriving",
+        "arrived",
+        "has arrived",
+        "arrives"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "Ms. Linh speaks three foreign languages fluently; ______, she has five years of experience managing international hospitality teams.",
+      "options": [
+        "nevertheless",
+        "otherwise",
+        "furthermore",
+        "however"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question": "That is the most modern pedestrian bridge that our city ______ over the past thirty years.",
+      "options": [
+        "has ever constructed",
+        "ever constructed",
+        "was constructing",
+        "constructs"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "You should arrive at least ten minutes early for the interview, ______ you might miss the chance to introduce yourself calmly.",
+      "options": [
+        "although",
+        "moreover",
+        "because",
+        "otherwise"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Many rural migrants rely heavily ______ affordable public buses to commute from suburban dormitories to downtown factories.",
+      "options": [
+        "in",
+        "on",
+        "with",
+        "at"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question": "______ the urban metro line opens next month, daily commuting times from the eastern suburbs will drop by nearly half.",
+      "options": [
+        "Even though",
+        "Unless",
+        "As soon as",
+        "Whereas\n]\n[\nMarker: PART II: SENTENCE & PARAGRAPH ARRANGEMENT"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "a.\tNam: Definitely! Since the new metro line opened, my daily commute has dropped from an hour to just twenty minutes.\nb.\tHoa: Have you noticed how much faster traffic moves along the eastern boulevard these days?\nc.\tHoa: That's fantastic—maybe I'll leave my motorbike at home and try taking the train tomorrow.",
+      "options": [
+        "a – b – c",
+        "b – a – c",
+        "c – b – a",
+        "b – c – a"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "a.\tTuan: I'm updating my CV and practising interview answers because I'm applying for a summer internship at a logistics firm.\nb.\tMai: Good luck! Make sure you highlight your teamwork skills from last year's school charity fair.\nc.\tMai: You've been glued to your laptop all afternoon, Tuan. What are you working on?",
+      "options": [
+        "a – c – b",
+        "b – a – c",
+        "c – b – a",
+        "c – a – b"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "a.\tLinh: I started sorting out kitchen waste for compost and carrying a reusable bottle everywhere I go.\nb.\tMinh: Hey Linh, our Youth Union just launched a \"Green Living Week.\" What small habit are you trying first?\nc.\tMinh: Great idea! Small changes like those really add up when the whole school joins in.",
+      "options": [
+        "b – a – c",
+        "a – b – c",
+        "b – c – a",
+        "c – a – b"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "a.\tVy: That sounds tough. Why don't you ask your manager for weekend shifts only so it won't interfere with your studies?\nb.\tKhoa: I just got a part-time job as a café server, and the hourly wage is quite good.\nc.\tVy: Congratulations, Khoa! How are you balancing the job with our Grade 12 exam preparation?\nd.\tKhoa: Good suggestion—I'll talk to her tomorrow morning before next month's roster is finalized.\ne.\tKhoa: Honestly, it's been exhausting because working four weekday evenings leaves me very little time to revise.",
+      "options": [
+        "b – e – c – a – d",
+        "c – b – e – a – d",
+        "b – c – e – a – d",
+        "b – c – a – e – d"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "a.\tAn: True, the new hospitals and shopping malls are super convenient, though I really miss the quiet green rice fields we used to cycle past.\nb.\tBinh: Have you walked around our old neighbourhood near the river recently, An?\nc.\tBinh: I agree—urbanisation brings better facilities, so the real challenge is keeping enough parks and green spaces for residents.\nd.\tBinh: I went there yesterday and couldn't believe it—nearly all the small lanes have been replaced by high-rise apartment blocks!\ne.\tAn: Not since last summer. Has much changed over there?",
+      "options": [
+        "b – a – d – e – c",
+        "b – e – d – a – c",
+        "e – b – d – a – c",
+        "b – e – a – d – c"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "a.\tChi: I'm leaning towards the food stalls—tasting Japanese takoyaki and Korean tteokbokki while learning about their origins sounds amazing!\nb.\tPhong: Wait until you see the bamboo dancing workshop right next to them; foreign exchange students are joining us this year.\nc.\tPhong: Are you going to the International Cultural Day at our school this Saturday, Chi?\nd.\tChi: Count me in! Events like this really help us appreciate cultural diversity without even leaving the city.\ne.\tChi: Of course! I'm still deciding whether to visit the traditional costume exhibition or the international food stalls first.",
+      "options": [
+        "c – a – e – b – d",
+        "e – c – a – b – d",
+        "c – e – b – a – d",
+        "c – e – a – b – d"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Dear Hiring Manager,\na.\tIn addition to strong English communication skills, I gained practical experience welcoming guests and organizing schedules while volunteering at our school's annual Career Fair.\nb.\tI am writing to apply for the part-time Weekend Receptionist position advertised on your hotel's official website on November 20th.\nc.\tThank you for considering my application, and I look forward to the opportunity to discuss how I can contribute to your front-desk team.\nd.\tBecause I am a reliable, well-organised final-year student with flexible weekend availability, I am confident I can handle busy check-in periods calmly.\ne.\tI have attached my CV along with a reference letter from my homeroom teacher for your review.\nYours faithfully,\nNguyen Minh Anh",
+      "options": [
+        "b – a – d – e – c",
+        "b – d – a – e – c",
+        "a – b – d – e – c",
+        "b – a – e – d – c"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Dear Sarah,\na.\tThe most exciting change is the brand-new pedestrian square along the riverbank, where families now gather every evening for live acoustic music.\nb.\tI'm writing to catch up and tell you how dramatically my hometown has transformed since you visited three years ago!\nc.\tOn the downside, rapid urbanisation has pushed up apartment rents, and the main avenue gets painfully congested during rush hour.\nd.\tStill, the city council has recently expanded the electric bus network, which gives me hope that getting around will soon become cleaner and easier.\ne.\tNext time you fly back to Viet Nam, you must stay for a whole week so I can show you all the new cafés and museums!\nWarm wishes,\nHuy",
+      "options": [
+        "b – c – a – d – e",
+        "a – b – c – d – e",
+        "b – a – c – d – e",
+        "b – a – d – c – e"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "Dear Interns,\na.\tPlease bring your student ID card and a notebook, as our HR team will guide you through workplace safety rules and flexible shift registration.\nb.\tWelcome to Sunrise Media Group, and congratulations on being selected for our Winter Career Readiness Internship!\nc.\tFollowing the morning orientation, each intern will meet their assigned mentor to review key goals and on-the-job training milestones for the next eight weeks.\nd.\tYour first day begins at 8:30 a.m. this Monday, December 14th, in Conference Room B on the fifth floor.\ne.\tIf you have any questions about commuting routes or dress code before Monday, please reply directly to this email.\nf.\tAt noon, we will host a casual welcome lunch in the staff lounge so you can network with colleagues from different departments.\nBest regards,\nTran Thu Ha – HR Coordinator",
+      "options": [
+        "b – a – d – c – f – e",
+        "d – b – a – c – f – e",
+        "b – d – c – a – f – e",
+        "b – d – a – c – f – e"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "a.\tConsequently, commuters lose hours every week in gridlocked traffic, while exhaust fumes steadily worsen urban air quality.\nb.\tRapid population growth has turned many Southeast Asian capitals into bustling economic engines, yet it has also strained outdated road networks.\nc.\tTo break this cycle, urban planners must pair reliable public rail systems with safe cycling lanes and shaded walkways.\nd.\tAs millions of new residents settle in outer suburbs without convenient metro connections, private car and motorbike ownership continues to surge.\ne.\tOnly when public transport becomes faster and more comfortable than driving will citizens willingly change their daily travel habits.",
+      "options": [
+        "b – a – d – c – e",
+        "b – d – a – c – e",
+        "d – b – a – c – e",
+        "b – d – c – a – e"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "a.\tFor example, repetitive data-entry roles are gradually shrinking, whereas careers in renewable energy, cybersecurity, and healthcare are expanding rapidly.\nb.\tArtificial intelligence and automation are reshaping the global job market faster than any previous industrial shift.\nc.\tIn short, career readiness today depends far more on adaptability and lifelong learning than on memorizing static facts.\nd.\tBecause job descriptions evolve every few years, young workers can no longer expect a single university degree to cover an entire forty-year career.\ne.\tInstead, they must combine technical proficiency with uniquely human strengths such as critical thinking, empathy, and creative problem-solving.",
+      "options": [
+        "b – a – d – e – c",
+        "b – d – a – e – c",
+        "a – b – d – e – c",
+        "b – a – e – d – c"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "a.\tRather than letting this early rejection discourage her, she spent two years refining her designs and studying sustainable local materials.\nb.\tToday, Nguyen Thi Lan is widely admired as one of Viet Nam's most innovative young eco-architects, yet her path to success was far from smooth.\nc.\tHer inspiring story proves that resilience and dedication often matter just as much as natural talent.\nd.\tAfter graduating from university, she submitted her first affordable bamboo-housing proposal to five firms, only to be turned down by every one of them.\ne.\tHer perseverance finally paid off when an international green-building competition awarded her prototype first prize, attracting investors nationwide.",
+      "options": [
+        "b – a – d – e – c",
+        "d – b – a – e – c",
+        "b – d – a – e – c",
+        "b – d – e – a – c"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "a.\tFirst, vertical forests and rooftop gardens absorb rainwater, lower surrounding temperatures, and filter harmful dust particles from the air.\nb.\tAs megacities expand and concrete replaces natural landscapes, urban heat islands have become a serious threat to residents' health.\nc.\tMoreover, converting unused plots into pocket parks gives crowded neighbourhoods accessible places to exercise and socialize.\nd.\tTo combat this problem, architects around the world are integrating greenery directly into modern city design.\ne.\tSingapore, for instance, requires new high-rise developments to replace any greenery lost on the ground with landscaped sky terraces.\nf.\tSuch nature-based solutions demonstrate that urban density and environmental well-being do not have to be opposites.",
+      "options": [
+        "b – a – d – c – e – f",
+        "b – d – a – c – e – f",
+        "d – b – a – c – e – f",
+        "b – d – c – a – e – f"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "a.\tOn the one hand, working from home eliminates exhausting daily commutes and allows employees to tailor their schedules around family responsibilities.\nb.\tOver the past five years, hybrid and remote working arrangements have moved from rare corporate perks to mainstream expectations.\nc.\tHowever, without physical boundaries between the office and the living room, many remote staff report working unpaid overtime late into the evening.\nd.\tTherefore, forward-thinking companies are adopting clear \"right-to-disconnect\" policies alongside regular in-person team days.\ne.\tFurthermore, new hires often find it harder to absorb company culture and build mentoring relationships solely through video calls.\nf.\tStriking this healthy balance ensures that workplace flexibility boosts productivity without leading to burnout.",
+      "options": [
+        "b – c – a – e – d – f",
+        "a – b – c – e – d – f",
+        "b – a – e – c – d – f",
+        "b – a – c – e – d – f"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "a.\tFor centuries, traditional Vietnamese markets relied on banana leaves, lotus leaves, and woven bamboo baskets to wrap fresh produce.\nb.\tFortunately, a growing wave of eco-conscious young entrepreneurs is reviving these biodegradable traditions for modern urban shoppers.\nc.\tBy blending cultural heritage with green living, communities can protect both their local identity and the natural environment.\nd.\tOver the last few decades, however, cheap single-use plastic bags quickly displaced these natural materials in both rural stalls and city supermarkets.\ne.\tToday, several supermarket chains in Ho Chi Minh City and Ha Noi proudly wrap herbs and vegetables in banana leaves once again.\nf.\tWhile the switch may seem modest, it prevents millions of plastic bags from entering municipal landfills every year.",
+      "options": [
+        "a – d – b – e – f – c",
+        "a – b – d – e – f – c",
+        "d – a – b – e – f – c",
+        "a – d – e – b – f – c\n]\n[\nMarker: part 1 img"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "flexible schedule job",
+        "job flexible schedule",
+        "flexible part-time job",
+        "part-time job flexible"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "detailed event programmes",
+        "event detailed programmes",
+        "programmes detailed event",
+        "detailed programmes event"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "at",
+        "on",
+        "for",
+        "in"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "supervising",
+        "on-the-job",
+        "nine-to-five",
+        "unpaid"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "included",
+        "which including",
+        "consisting of",
+        "consisted of"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "taken\n]\n[\nMarker: part 2 img"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "holding",
+        "held",
+        "which holds",
+        "is held"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "transport public reliable networks",
+        "reliable networks public transport",
+        "public reliable transport networks",
+        "reliable public transport networks"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "more vital",
+        "most vital",
+        "vital",
+        "more vitally"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "attracted",
+        "was attracting",
+        "has attracted",
+        "attracts"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "carry",
+        "carrying",
+        "carried",
+        "to carry"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "rural",
+        "colonial",
+        "stressful",
+        "liveable\n]\n[\nMarker: part 3 img"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "with",
+        "on",
+        "at",
+        "into"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Although",
+        "Because",
+        "Whether",
+        "Unless"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "drop out",
+        "stand out",
+        "run out",
+        "sort out"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "designing",
+        "which design",
+        "to design",
+        "designed"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "to register",
+        "registering",
+        "register",
+        "registered"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "rewarding journey career",
+        "journey rewarding career",
+        "rewarding career journey",
+        "career journey rewarding\n]\n[\nMarker: part 4 img"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Because of",
+        "In spite of",
+        "Instead of",
+        "In addition to"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "that",
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "launched",
+        "was launching",
+        "has launched",
+        "launches"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "The more",
+        "The most",
+        "More",
+        "As"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "on",
+        "at",
+        "for",
+        "into"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "supervise",
+        "claim",
+        "decompose",
+        "emigrate\n]\n[\nMarker: part 5 img"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "urban",
+        "multicultural",
+        "unpaid",
+        "demanding"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "bamboo dancing",
+        "rush hour",
+        "carbon footprint",
+        "shift work"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "honoured",
+        "which honour",
+        "to honour",
+        "honouring"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Because",
+        "Therefore",
+        "Although",
+        "Unless"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "but",
+        "so",
+        "or",
+        "nor"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "sort",
+        "rinse",
+        "expand",
+        "bring\n]\n[\nMarker: part 6 img"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "on",
+        "at",
+        "in",
+        "with"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "containers eco-friendly reusable",
+        "reusable eco-friendly containers",
+        "eco-friendly containers reusable",
+        "containers reusable eco-friendly"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "compost",
+        "landfill",
+        "vacancy",
+        "salary"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "set up",
+        "have set up",
+        "sets up",
+        "were setting up"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "urban sprawl",
+        "green living",
+        "culture shock",
+        "shift work\n]\n[\nMarker: part 7 img"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "rural areas have completely stopped producing food for urban markets",
+        "this proportion is expected to climb steadily over the next thirty years",
+        "fewer people are interested in working in modern industrial zones",
+        "most megacities have decided to ban new residential apartment buildings"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Consequently, urban residents rarely need to travel far for medical care",
+        "In contrast, rural villages usually have more skyscrapers than capital cities",
+        "Therefore, construction companies refuse to build new roads or bridges",
+        "Public facilities often fail to expand quickly enough to keep pace with incoming residents"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "property prices and monthly rents climb far beyond the reach of ordinary families",
+        "affordable apartments automatically become available in every downtown district",
+        "most young graduates choose to buy luxury villas near the city centre",
+        "municipal governments stop collecting taxes from real-estate developers"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Built in the early twentieth century, historic buildings attract foreign tourists",
+        "Designed primarily for pedestrians, ancient town centres rarely allow large buses",
+        "Moving millions of workers smoothly between home and work every day requires massive transit investment",
+        "Having worked overtime all week, many employees prefer to rest on Sundays"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "which ignoring environmental rules to build wider highways for private cars",
+        "that combine long-term urban planning with clean public transport and green spaces",
+        "where traffic jams and air pollution have forced factories to shut down permanently",
+        "whose residents are forbidden from using electric buses or shared bicycles\n]\n[\nMarker: part 8 img"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "forcing nearly every office employee to work overnight shifts on weekends",
+        "have banned traditional companies from hiring full-time university graduates",
+        "have fundamentally redefined where, when, and how professional work gets done",
+        "completely eliminated the need for teamwork and communication skills"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Eliminating the daily commute saves both money and valuable energy",
+        "Working in a crowded factory requires wearing protective helmets at all times",
+        "Applying for an unpaid internship takes longer than applying for a full-time job",
+        "Most office buildings now offer free gym memberships to senior managers"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "although they must pay higher utility bills for larger downtown offices",
+        "because they prefer hiring candidates who live within five minutes of headquarters",
+        "whereas employees must commute longer distances every Monday morning",
+        "no longer restricted to hiring applicants living within a single city"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Every remote worker automatically earns double the salary of an office colleague",
+        "Maintaining strong team spirit and clear boundaries requires deliberate effort",
+        "Modern video-conferencing apps make face-to-face meetings completely unnecessary",
+        "Employers never need to supervise or evaluate the performance of home-based staff"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Unless workers refuse to install messaging apps on their personal smartphones",
+        "Although hybrid schedules prevent employees from ever meeting their supervisors",
+        "By pairing structured in-person collaboration with quiet remote focus days",
+        "Because nine-to-five factory shifts remain the only productive way to operate\n]\n[\nMarker: i dont fucking know"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "these positions are mostly unpaid volunteer tasks done during summer holidays",
+        "traditional coal mines have stopped recruiting engineers and safety inspectors",
+        "green-collar workers never need to learn technical or digital skills",
+        "these careers focus directly on reducing emissions, saving energy, and protecting urban ecosystems"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "As a result, thousands of older city parks are being replaced by shopping centres",
+        "This wave of investment is creating tens of thousands of new vacancies across metropolitan areas",
+        "Nevertheless, very few young graduates show any interest in renewable energy",
+        "Therefore, municipal authorities have stopped funding public transportation upgrades"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Only candidates with doctoral degrees in climate science can apply for sustainability roles",
+        "Most green companies refuse to hire workers without ten years of office experience",
+        "Skilled technicians and tradespeople play an equally vital role in building sustainable cities",
+        "Automated robots have already replaced every technician in the solar-energy industry"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Many eco-construction firms report struggling to find qualified workers to fill open positions",
+        "Almost every high school already offers mandatory degrees in solar-grid engineering",
+        "Unemployment rates have dropped to zero in every fast-growing megacity worldwide",
+        "Employers generally prefer applicants who have no interest in environmental issues"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "ignoring renewable energy in favour of cheaper single-use plastic products",
+        "discouraging students from enrolling in vocational and engineering programmes",
+        "restricting green-collar employment exclusively to remote rural provinces",
+        "investing in green education and practical workforce training today\n]\n[\nMarker: part 9 img"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "many answers to modern environmental problems already exist within traditional culture",
+        "cultural traditions should be abandoned completely to make room for global trends",
+        "single-use plastics are always more eco-friendly than natural plant-based wrappers",
+        "ancient communities produced far more landfill waste than modern megacities do"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Rural families imported expensive plastic containers from overseas every week",
+        "Globalisation forced traditional markets to close down in the nineteenth century",
+        "Almost nothing in a traditional household was treated as disposable trash",
+        "Young villagers rarely helped their parents with farming or gardening tasks"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "Most of them have dropped out of environmental projects to pursue fast fashion",
+        "Blending traditional natural materials with modern manufacturing, they are creating practical green alternatives",
+        "Refusing to use any modern machinery, they only sell products inside their own villages",
+        "They argue that consumers should stop visiting cultural festivals to save electricity"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "because they are far more harmful to marine wildlife than plastic bags",
+        "although international tourists refuse to buy locally crafted goods",
+        "whereas traditional artisans have lost all interest in natural materials",
+        "but they also create stable livelihoods for rural artisans and farming families"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "",
+      "options": [
+        "By celebrating and modernising the sustainable wisdom passed down by earlier generations",
+        "Unless governments ban international cuisines and foreign cultural exchanges",
+        "Even though young entrepreneurs have no interest in protecting natural resources",
+        "Because modern cities have completely forgotten their historical origins\n]\n[\nMarker: part 10 img"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Which of the following advantages of megacities is NOT mentioned in paragraph 1?",
+      "options": [
+        "Leading universities",
+        "Specialized hospitals",
+        "Free public transport",
+        "Diverse job markets"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "The word \"prohibitive\" in paragraph 2 is OPPOSITE in meaning to ______.",
+      "options": [
+        "affordable",
+        "excessive",
+        "stressful",
+        "unreliable"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "The word \"they\" in paragraph 2 refers to ______.",
+      "options": [
+        "commercial districts",
+        "average wages",
+        "studio apartments",
+        "essential workers"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The word \"equitable\" in paragraph 4 could be best replaced by ______.",
+      "options": [
+        "luxurious",
+        "fair",
+        "rapid",
+        "overcrowded"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "options": [
+        "Some progressive cities have passed regulations obliging private developers to set aside part of each new apartment project as affordable housing.",
+        "Private real-estate firms in forward-thinking cities are allowed to build luxury towers without offering any affordable units.",
+        "Inclusionary zoning laws forbid private developers from constructing new residential towers near downtown areas.",
+        "Several cities have hired private companies to demolish older towers and replace them exclusively with commercial offices."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Which of the following is TRUE according to the passage?",
+      "options": [
+        "Average urban wages in booming megacities generally rise faster than downtown property prices.",
+        "Vienna and Singapore isolate low-income housing estates far away from metro stations and public parks.",
+        "Modular prefabricated construction can cut down the time required to build apartments significantly.",
+        "Converting empty office buildings into apartments has worsened housing shortages in downtown districts."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer explain how rising downtown rents force essential workers into long daily commutes?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer highlight modern construction techniques and repurposing old buildings to lower housing costs?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4\n]\n[\nMarker: part 11 img"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Which of the following components of a \"portfolio career\" is NOT mentioned in paragraph 1?",
+      "options": [
+        "Part-time employment",
+        "Lifetime factory shifts",
+        "Freelance consulting",
+        "Digital content creation"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "The word \"monotonous\" in paragraph 2 is OPPOSITE in meaning to ______.",
+      "options": [
+        "repetitive",
+        "exhausting",
+        "rigid",
+        "varied"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "The word \"their\" in paragraph 3 refers to ______.",
+      "options": [
+        "independent professionals'",
+        "salaried employees'",
+        "bank loans'",
+        "corporate hierarchies'"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The word \"bridging\" in paragraph 4 could be best replaced by ______.",
+      "options": [
+        "widening",
+        "ignoring",
+        "closing",
+        "supervising"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "options": [
+        "Flexible work automatically eliminates financial anxiety even for workers who lack self-discipline.",
+        "Salaried employees experience far more constant anxiety than freelancers who plan their finances carefully.",
+        "Strong self-discipline prevents freelancers from enjoying the freedom of flexible working schedules.",
+        "If independent workers fail to manage themselves and their money wisely, flexible work can become a source of ongoing stress."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Which of the following is TRUE according to the passage?",
+      "options": [
+        "Freelancers typically enjoy paid sick leave and guaranteed bonuses funded by their clients.",
+        "Economic shifts and a desire for greater autonomy have encouraged many young workers to diversify their careers.",
+        "Traditional nine-to-five jobs have completely disappeared from the modern global economy.",
+        "Governments have refused to consider social-security protections for independent workers."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer outline the financial risks and missing benefits associated with freelance and portfolio work?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer contrast the traditional lifelong career ladder with today's multi-stream \"portfolio careers\"?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4\n]\n[\nMarker: part 12 img"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Which of the following is NOT mentioned in paragraph 1 as a factor behind the growth of on-demand delivery platforms?",
+      "options": [
+        "Free government-funded motorbikes",
+        "Rapid urbanisation",
+        "Longer working hours of city residents",
+        "Growing demand for convenience"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "The word \"accessible\" in paragraph 2 is OPPOSITE in meaning to ______.",
+      "options": [
+        "convenient",
+        "affordable",
+        "unattainable",
+        "flexible"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "The word \"they\" in paragraph 3 refers to ______.",
+      "options": [
+        "busy city residents",
+        "gig riders",
+        "countdown timers",
+        "tropical downpours"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The word \"humane\" in paragraph 4 could be best replaced by ______.",
+      "options": [
+        "exhausting",
+        "casual",
+        "outdated",
+        "compassionate"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "options": [
+        "Delivery riders rarely face traffic hazards because they only work short shifts on quiet suburban roads.",
+        "Busy traffic and polluted streets motivate delivery riders to work shorter hours for higher monthly salaries.",
+        "Spending long shifts navigating polluted, jammed roads puts delivery riders at high risk of exhaustion and traffic accidents.",
+        "Physical fatigue among urban commuters has forced delivery platforms to ban riding during peak rush hours."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Which of the following is TRUE according to the passage?",
+      "options": [
+        "Gig platforms allow university students and migrants to earn income quickly with flexible schedules.",
+        "Delivery riders receive a guaranteed fixed monthly salary regardless of how many orders they complete.",
+        "Algorithm-based rating systems never penalize drivers when unexpected traffic jams cause delays.",
+        "Tech companies have completely eliminated shaded rest stations for outdoor delivery staff."
+      ],
+      "answer": 0
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer describe practical measures cities and platforms are taking to improve gig workers' safety and welfare?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer explain why app-based gig work attracts migrants and university students?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4\n]\n[\nMarker: part 13 img"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Which of the following symbols of uniformity caused by globalisation is NOT mentioned in paragraph 1?",
+      "options": [
+        "International coffee chains",
+        "Fast-fashion stores",
+        "Plastic-wrapped snacks",
+        "High-rise glass skyscrapers"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "The word \"thriving\" in paragraph 4 is OPPOSITE in meaning to ______.",
+      "options": [
+        "flourishing",
+        "declining",
+        "sustainable",
+        "diverse"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "The word \"it\" in paragraph 4 refers to ______.",
+      "options": [
+        "a high-tech laboratory",
+        "collective wisdom",
+        "tackling global climate challenges",
+        "multicultural empathy"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "The word \"synergies\" in paragraph 3 could be best replaced by ______.",
+      "options": [
+        "productive combinations",
+        "sharp conflicts",
+        "serious shortages",
+        "outdated traditions"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "options": [
+        "Artisans have abandoned natural raw materials completely in order to speed up factory production.",
+        "Although artisans use modern machines to work faster, they still rely on natural ingredients to protect nearby waterways and land.",
+        "Modern machinery prevents traditional craft villages from using natural indigo dyes near local rivers.",
+        "Local rivers and soil are harmed whenever artisans combine natural materials with traditional hand-weaving techniques."
+      ],
+      "answer": 1
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Which of the following is TRUE according to the passage?",
+      "options": [
+        "Globalisation has completely stopped communities from sharing traditional ecological knowledge.",
+        "Wangari Maathai launched the Green Belt Movement to promote fast-fashion stores across Kenya.",
+        "Residents of Kamikatsu refuse to sort household rubbish because of traditional Japanese customs.",
+        "The Green Belt Movement combined tree-planting with economic empowerment for rural women."
+      ],
+      "answer": 3
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer challenge the common criticism that globalisation merely creates cultural uniformity?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "In which paragraph does the writer give Asian examples of traditional philosophies and crafts supporting sustainability?",
+      "options": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4\n]"
+      ],
+      "answer": 2
+    }
+  ]
+}
