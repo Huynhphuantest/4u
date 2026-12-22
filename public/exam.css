@@ -88,6 +88,9 @@ main {
 .disclaimer {
     color:var(--muted);
 }
+#questionText {
+    white-space: pre-line;
+}
 .question-block {
     display:block;
     padding:0.5rem;
