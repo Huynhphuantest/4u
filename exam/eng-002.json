@@ -3,7 +3,173 @@
   "subject": "Tiếng Anh",
   "title": "Kiểm tra cuối kì I",
   "outdated": false,
-  "blocks": [],
+  "blocks": [
+    {
+      "id": 1,
+      "content": "PART I: USE OF ENGLISH",
+      "includes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+32,
+33,
+34,
+35,
+36,
+37,
+38,
+39,
+40,
+41,
+42,
+43,
+44,
+45,
+46,
+47,
+48,
+49,
+50,
+51,
+52,
+53,
+54,
+55,
+56,
+57,
+58,
+59,
+60
+      ]
+    },
+    {
+      "id": 2,
+      "content": "PART II: SENTENCE & PARAGRAPH ARRANGEMENT",
+      "includes": [
+        61,
+62,
+63,
+64,
+65,
+66,
+67,
+68,
+69,
+70,
+71,
+72,
+73,
+74,
+75
+      ]
+    },
+    {
+  "id": 2,
+  "content": "PART II: SENTENCE & PARAGRAPH ARRANGEMENT",
+  "includes": [
+    61, 62, 63, 64, 65, 66, 67, 68, 69, 70,
+    71, 72, 73, 74, 75
+  ]
+},
+{
+  "id": 3,
+  "content": "part 1 img",
+  "includes": [76, 77, 78, 79, 80, 81]
+},
+{
+  "id": 4,
+  "content": "part 2 img",
+  "includes": [82, 83, 84, 85, 86, 87]
+},
+{
+  "id": 5,
+  "content": "part 3 img",
+  "includes": [88, 89, 90, 91, 92, 93]
+},
+{
+  "id": 6,
+  "content": "part 4 img",
+  "includes": [94, 95, 96, 97, 98, 99]
+},
+{
+  "id": 7,
+  "content": "part 5 img",
+  "includes": [100, 101, 102, 103, 104, 105]
+},
+{
+  "id": 8,
+  "content": "part 6 img",
+  "includes": [106, 107, 108, 109, 110, 111]
+},
+{
+  "id": 9,
+  "content": "part 7 img",
+  "includes": [112, 113, 114, 115, 116]
+},
+{
+  "id": 10,
+  "content": "part 8 img",
+  "includes": [117, 118, 119, 120, 121]
+},
+{
+  "id": 11,
+  "content": "i dont fucking know",
+  "includes": [122, 123, 124, 125, 126]
+},
+{
+  "id": 12,
+  "content": "part 9 img",
+  "includes": [127, 128, 129, 130, 131]
+},
+{
+  "id": 13,
+  "content": "part 10 img",
+  "includes": [132, 133, 134, 135, 136, 137, 138, 139]
+},
+{
+  "id": 14,
+  "content": "part 11 img",
+  "includes": [140, 141, 142, 143, 144, 145, 146, 147]
+},
+{
+  "id": 15,
+  "content": "part 12 img",
+  "includes": [148, 149, 150, 151, 152, 153, 154, 155]
+},
+{
+  "id": 16,
+  "content": "part 13 img",
+  "includes": [156, 157, 158, 159, 160, 161, 162, 163]
+}
+  ],
   "questions": [
     {
       "id": 1,
@@ -366,7 +532,7 @@
       "answer": 0
     },
     {
-      "id": 1,
+      "id": 31,
       "type": "multiple_choice",
       "question": "Over the past decade, the skyline of Thu Duc City ______ beyond recognition with new metro lines and residential towers.",
       "options": [
@@ -378,7 +544,7 @@
       "answer": 1
     },
     {
-      "id": 2,
+      "id": 32,
       "type": "multiple_choice",
       "question": "______ the software engineering role offers a generous salary, many applicants hesitate because of the frequent late-night deadlines.",
       "options": [
@@ -390,7 +556,7 @@
       "answer": 3
     },
     {
-      "id": 3,
+      "id": 33,
       "type": "multiple_choice",
       "question": "The more crowded the inner city becomes, ______ housing prices rise for young working families.",
       "options": [
@@ -402,7 +568,7 @@
       "answer": 0
     },
     {
-      "id": 4,
+      "id": 34,
       "type": "multiple_choice",
       "question": "While the young inventor ______ an affordable water filter in his garage, a local investor offered to fund his research.",
       "options": [
@@ -414,7 +580,7 @@
       "answer": 2
     },
     {
-      "id": 5,
+      "id": 35,
       "type": "multiple_choice",
       "question": "You should proofread your application letter carefully ______ you do not leave a poor impression on the hiring manager.",
       "options": [
@@ -426,7 +592,7 @@
       "answer": 3
     },
     {
-      "id": 6,
+      "id": 36,
       "type": "multiple_choice",
       "question": "This is the first time our provincial capital ______ an elevated urban railway system to ease rush-hour congestion.",
       "options": [
@@ -438,7 +604,7 @@
       "answer": 1
     },
     {
-      "id": 7,
+      "id": 37,
       "type": "multiple_choice",
       "question": "Remote work saves commuters hours of travel every week; ______, some employees struggle to separate their personal life from work.",
       "options": [
@@ -450,7 +616,7 @@
       "answer": 0
     },
     {
-      "id": 8,
+      "id": 38,
       "type": "multiple_choice",
       "question": "Traditional Vietnamese cuisine, such as pho and banh mi, has gained remarkable popularity across ______ United States and Europe.",
       "options": [
@@ -462,7 +628,7 @@
       "answer": 2
     },
     {
-      "id": 9,
+      "id": 39,
       "type": "multiple_choice",
       "question": "As more rural workers move to industrial zones, traffic congestion in suburban areas is getting ______.",
       "options": [
@@ -474,7 +640,7 @@
       "answer": 1
     },
     {
-      "id": 10,
+      "id": 40,
       "type": "multiple_choice",
       "question": "Neither the team leader ______ the junior interns expected the product launch to attract so many international clients.",
       "options": [
@@ -486,7 +652,7 @@
       "answer": 3
     },
     {
-      "id": 11,
+      "id": 41,
       "type": "multiple_choice",
       "question": "The local government ______ three new public parks since the urban greening master plan was approved in 2022.",
       "options": [
@@ -498,7 +664,7 @@
       "answer": 0
     },
     {
-      "id": 12,
+      "id": 42,
       "type": "multiple_choice",
       "question": "To achieve true green living, city dwellers must care deeply ______ how their daily shopping habits affect the environment.",
       "options": [
@@ -510,7 +676,7 @@
       "answer": 2
     },
     {
-      "id": 13,
+      "id": 43,
       "type": "multiple_choice",
       "question": "Minh worked as a part-time barista throughout his first year of college ______ gain customer-service experience.",
       "options": [
@@ -522,7 +688,7 @@
       "answer": 3
     },
     {
-      "id": 14,
+      "id": 44,
       "type": "multiple_choice",
       "question": "The ______ you prepare for a job interview, the more confident you will sound when answering tricky questions.",
       "options": [
@@ -534,7 +700,7 @@
       "answer": 1
     },
     {
-      "id": 15,
+      "id": 45,
       "type": "multiple_choice",
       "question": "Not only ______ a competitive monthly wage, but the company also provides paid leave for professional training courses.",
       "options": [
@@ -546,7 +712,7 @@
       "answer": 0
     },
     {
-      "id": 16,
+      "id": 46,
       "type": "multiple_choice",
       "question": "The city council banned single-use plastic cups at all public festivals, ______ has dramatically reduced street litter.",
       "options": [
@@ -558,7 +724,7 @@
       "answer": 3
     },
     {
-      "id": 17,
+      "id": 47,
       "type": "multiple_choice",
       "question": "______ have so many young professionals relocated to coastal satellite cities in search of a quieter lifestyle.",
       "options": [
@@ -570,7 +736,7 @@
       "answer": 1
     },
     {
-      "id": 18,
+      "id": 48,
       "type": "multiple_choice",
       "question": "Lan enjoys working collaboratively in a lively open-plan office, ______ her twin sister prefers quiet, independent tasks at home.",
       "options": [
@@ -582,7 +748,7 @@
       "answer": 2
     },
     {
-      "id": 19,
+      "id": 49,
       "type": "multiple_choice",
       "question": "Urban living is becoming ______ expensive for low-income families due to rising rents and utility bills.",
       "options": [
@@ -594,7 +760,7 @@
       "answer": 0
     },
     {
-      "id": 20,
+      "id": 50,
       "type": "multiple_choice",
       "question": "______ his lack of formal management experience, Khoa was promoted to shift supervisor thanks to his reliability and strong work ethic.",
       "options": [
@@ -606,7 +772,7 @@
       "answer": 3
     },
     {
-      "id": 21,
+      "id": 51,
       "type": "multiple_choice",
       "question": "Every spring, ______ cultural exchange festival is held in the square to celebrate the heritage of ethnic groups living in the city.",
       "options": [
@@ -618,7 +784,7 @@
       "answer": 2
     },
     {
-      "id": 22,
+      "id": 52,
       "type": "multiple_choice",
       "question": "How many affordable housing units ______ in this district since the municipal redevelopment programme began?",
       "options": [
@@ -630,7 +796,7 @@
       "answer": 1
     },
     {
-      "id": 23,
+      "id": 53,
       "type": "multiple_choice",
       "question": "We will not finalize the internship shortlist ______ all candidates have completed their online aptitude tests.",
       "options": [
@@ -642,7 +808,7 @@
       "answer": 0
     },
     {
-      "id": 24,
+      "id": 54,
       "type": "multiple_choice",
       "question": "The faster a megacity expands without proper planning, ______ its drainage and waste management systems become.",
       "options": [
@@ -654,7 +820,7 @@
       "answer": 3
     },
     {
-      "id": 25,
+      "id": 55,
       "type": "multiple_choice",
       "question": "When the famous philanthropist ______ at the charity gala last Friday, hundreds of guests stood up to applaud her speech.",
       "options": [
@@ -666,7 +832,7 @@
       "answer": 1
     },
     {
-      "id": 26,
+      "id": 56,
       "type": "multiple_choice",
       "question": "Ms. Linh speaks three foreign languages fluently; ______, she has five years of experience managing international hospitality teams.",
       "options": [
@@ -678,7 +844,7 @@
       "answer": 2
     },
     {
-      "id": 27,
+      "id": 57,
       "type": "multiple_choice",
       "question": "That is the most modern pedestrian bridge that our city ______ over the past thirty years.",
       "options": [
@@ -690,7 +856,7 @@
       "answer": 0
     },
     {
-      "id": 28,
+      "id": 58,
       "type": "multiple_choice",
       "question": "You should arrive at least ten minutes early for the interview, ______ you might miss the chance to introduce yourself calmly.",
       "options": [
@@ -702,7 +868,7 @@
       "answer": 3
     },
     {
-      "id": 29,
+      "id": 59,
       "type": "multiple_choice",
       "question": "Many rural migrants rely heavily ______ affordable public buses to commute from suburban dormitories to downtown factories.",
       "options": [
@@ -714,19 +880,19 @@
       "answer": 1
     },
     {
-      "id": 30,
+      "id": 60,
       "type": "multiple_choice",
       "question": "______ the urban metro line opens next month, daily commuting times from the eastern suburbs will drop by nearly half.",
       "options": [
         "Even though",
         "Unless",
         "As soon as",
-        "Whereas\n]\n[\nMarker: PART II: SENTENCE & PARAGRAPH ARRANGEMENT"
+        "Whereas\n]"
       ],
       "answer": 2
     },
     {
-      "id": 1,
+      "id": 61,
       "type": "multiple_choice",
       "question": "a.\tNam: Definitely! Since the new metro line opened, my daily commute has dropped from an hour to just twenty minutes.\nb.\tHoa: Have you noticed how much faster traffic moves along the eastern boulevard these days?\nc.\tHoa: That's fantastic—maybe I'll leave my motorbike at home and try taking the train tomorrow.",
       "options": [
@@ -738,7 +904,7 @@
       "answer": 1
     },
     {
-      "id": 2,
+      "id": 62,
       "type": "multiple_choice",
       "question": "a.\tTuan: I'm updating my CV and practising interview answers because I'm applying for a summer internship at a logistics firm.\nb.\tMai: Good luck! Make sure you highlight your teamwork skills from last year's school charity fair.\nc.\tMai: You've been glued to your laptop all afternoon, Tuan. What are you working on?",
       "options": [
@@ -750,7 +916,7 @@
       "answer": 3
     },
     {
-      "id": 3,
+      "id": 63,
       "type": "multiple_choice",
       "question": "a.\tLinh: I started sorting out kitchen waste for compost and carrying a reusable bottle everywhere I go.\nb.\tMinh: Hey Linh, our Youth Union just launched a \"Green Living Week.\" What small habit are you trying first?\nc.\tMinh: Great idea! Small changes like those really add up when the whole school joins in.",
       "options": [
@@ -762,7 +928,7 @@
       "answer": 0
     },
     {
-      "id": 4,
+      "id": 64,
       "type": "multiple_choice",
       "question": "a.\tVy: That sounds tough. Why don't you ask your manager for weekend shifts only so it won't interfere with your studies?\nb.\tKhoa: I just got a part-time job as a café server, and the hourly wage is quite good.\nc.\tVy: Congratulations, Khoa! How are you balancing the job with our Grade 12 exam preparation?\nd.\tKhoa: Good suggestion—I'll talk to her tomorrow morning before next month's roster is finalized.\ne.\tKhoa: Honestly, it's been exhausting because working four weekday evenings leaves me very little time to revise.",
       "options": [
@@ -774,7 +940,7 @@
       "answer": 2
     },
     {
-      "id": 5,
+      "id": 65,
       "type": "multiple_choice",
       "question": "a.\tAn: True, the new hospitals and shopping malls are super convenient, though I really miss the quiet green rice fields we used to cycle past.\nb.\tBinh: Have you walked around our old neighbourhood near the river recently, An?\nc.\tBinh: I agree—urbanisation brings better facilities, so the real challenge is keeping enough parks and green spaces for residents.\nd.\tBinh: I went there yesterday and couldn't believe it—nearly all the small lanes have been replaced by high-rise apartment blocks!\ne.\tAn: Not since last summer. Has much changed over there?",
       "options": [
@@ -786,7 +952,7 @@
       "answer": 1
     },
     {
-      "id": 6,
+      "id": 66,
       "type": "multiple_choice",
       "question": "a.\tChi: I'm leaning towards the food stalls—tasting Japanese takoyaki and Korean tteokbokki while learning about their origins sounds amazing!\nb.\tPhong: Wait until you see the bamboo dancing workshop right next to them; foreign exchange students are joining us this year.\nc.\tPhong: Are you going to the International Cultural Day at our school this Saturday, Chi?\nd.\tChi: Count me in! Events like this really help us appreciate cultural diversity without even leaving the city.\ne.\tChi: Of course! I'm still deciding whether to visit the traditional costume exhibition or the international food stalls first.",
       "options": [
@@ -798,7 +964,7 @@
       "answer": 3
     },
     {
-      "id": 7,
+      "id": 67,
       "type": "multiple_choice",
       "question": "Dear Hiring Manager,\na.\tIn addition to strong English communication skills, I gained practical experience welcoming guests and organizing schedules while volunteering at our school's annual Career Fair.\nb.\tI am writing to apply for the part-time Weekend Receptionist position advertised on your hotel's official website on November 20th.\nc.\tThank you for considering my application, and I look forward to the opportunity to discuss how I can contribute to your front-desk team.\nd.\tBecause I am a reliable, well-organised final-year student with flexible weekend availability, I am confident I can handle busy check-in periods calmly.\ne.\tI have attached my CV along with a reference letter from my homeroom teacher for your review.\nYours faithfully,\nNguyen Minh Anh",
       "options": [
@@ -810,7 +976,7 @@
       "answer": 1
     },
     {
-      "id": 8,
+      "id": 68,
       "type": "multiple_choice",
       "question": "Dear Sarah,\na.\tThe most exciting change is the brand-new pedestrian square along the riverbank, where families now gather every evening for live acoustic music.\nb.\tI'm writing to catch up and tell you how dramatically my hometown has transformed since you visited three years ago!\nc.\tOn the downside, rapid urbanisation has pushed up apartment rents, and the main avenue gets painfully congested during rush hour.\nd.\tStill, the city council has recently expanded the electric bus network, which gives me hope that getting around will soon become cleaner and easier.\ne.\tNext time you fly back to Viet Nam, you must stay for a whole week so I can show you all the new cafés and museums!\nWarm wishes,\nHuy",
       "options": [
@@ -822,7 +988,7 @@
       "answer": 2
     },
     {
-      "id": 9,
+      "id": 69,
       "type": "multiple_choice",
       "question": "Dear Interns,\na.\tPlease bring your student ID card and a notebook, as our HR team will guide you through workplace safety rules and flexible shift registration.\nb.\tWelcome to Sunrise Media Group, and congratulations on being selected for our Winter Career Readiness Internship!\nc.\tFollowing the morning orientation, each intern will meet their assigned mentor to review key goals and on-the-job training milestones for the next eight weeks.\nd.\tYour first day begins at 8:30 a.m. this Monday, December 14th, in Conference Room B on the fifth floor.\ne.\tIf you have any questions about commuting routes or dress code before Monday, please reply directly to this email.\nf.\tAt noon, we will host a casual welcome lunch in the staff lounge so you can network with colleagues from different departments.\nBest regards,\nTran Thu Ha – HR Coordinator",
       "options": [
@@ -834,7 +1000,7 @@
       "answer": 3
     },
     {
-      "id": 10,
+      "id": 70,
       "type": "multiple_choice",
       "question": "a.\tConsequently, commuters lose hours every week in gridlocked traffic, while exhaust fumes steadily worsen urban air quality.\nb.\tRapid population growth has turned many Southeast Asian capitals into bustling economic engines, yet it has also strained outdated road networks.\nc.\tTo break this cycle, urban planners must pair reliable public rail systems with safe cycling lanes and shaded walkways.\nd.\tAs millions of new residents settle in outer suburbs without convenient metro connections, private car and motorbike ownership continues to surge.\ne.\tOnly when public transport becomes faster and more comfortable than driving will citizens willingly change their daily travel habits.",
       "options": [
@@ -846,7 +1012,7 @@
       "answer": 1
     },
     {
-      "id": 11,
+      "id": 71,
       "type": "multiple_choice",
       "question": "a.\tFor example, repetitive data-entry roles are gradually shrinking, whereas careers in renewable energy, cybersecurity, and healthcare are expanding rapidly.\nb.\tArtificial intelligence and automation are reshaping the global job market faster than any previous industrial shift.\nc.\tIn short, career readiness today depends far more on adaptability and lifelong learning than on memorizing static facts.\nd.\tBecause job descriptions evolve every few years, young workers can no longer expect a single university degree to cover an entire forty-year career.\ne.\tInstead, they must combine technical proficiency with uniquely human strengths such as critical thinking, empathy, and creative problem-solving.",
       "options": [
@@ -858,7 +1024,7 @@
       "answer": 0
     },
     {
-      "id": 12,
+      "id": 72,
       "type": "multiple_choice",
       "question": "a.\tRather than letting this early rejection discourage her, she spent two years refining her designs and studying sustainable local materials.\nb.\tToday, Nguyen Thi Lan is widely admired as one of Viet Nam's most innovative young eco-architects, yet her path to success was far from smooth.\nc.\tHer inspiring story proves that resilience and dedication often matter just as much as natural talent.\nd.\tAfter graduating from university, she submitted her first affordable bamboo-housing proposal to five firms, only to be turned down by every one of them.\ne.\tHer perseverance finally paid off when an international green-building competition awarded her prototype first prize, attracting investors nationwide.",
       "options": [
@@ -870,7 +1036,7 @@
       "answer": 2
     },
     {
-      "id": 13,
+      "id": 73,
       "type": "multiple_choice",
       "question": "a.\tFirst, vertical forests and rooftop gardens absorb rainwater, lower surrounding temperatures, and filter harmful dust particles from the air.\nb.\tAs megacities expand and concrete replaces natural landscapes, urban heat islands have become a serious threat to residents' health.\nc.\tMoreover, converting unused plots into pocket parks gives crowded neighbourhoods accessible places to exercise and socialize.\nd.\tTo combat this problem, architects around the world are integrating greenery directly into modern city design.\ne.\tSingapore, for instance, requires new high-rise developments to replace any greenery lost on the ground with landscaped sky terraces.\nf.\tSuch nature-based solutions demonstrate that urban density and environmental well-being do not have to be opposites.",
       "options": [
@@ -882,7 +1048,7 @@
       "answer": 1
     },
     {
-      "id": 14,
+      "id": 74,
       "type": "multiple_choice",
       "question": "a.\tOn the one hand, working from home eliminates exhausting daily commutes and allows employees to tailor their schedules around family responsibilities.\nb.\tOver the past five years, hybrid and remote working arrangements have moved from rare corporate perks to mainstream expectations.\nc.\tHowever, without physical boundaries between the office and the living room, many remote staff report working unpaid overtime late into the evening.\nd.\tTherefore, forward-thinking companies are adopting clear \"right-to-disconnect\" policies alongside regular in-person team days.\ne.\tFurthermore, new hires often find it harder to absorb company culture and build mentoring relationships solely through video calls.\nf.\tStriking this healthy balance ensures that workplace flexibility boosts productivity without leading to burnout.",
       "options": [
@@ -894,19 +1060,19 @@
       "answer": 3
     },
     {
-      "id": 15,
+      "id": 75,
       "type": "multiple_choice",
       "question": "a.\tFor centuries, traditional Vietnamese markets relied on banana leaves, lotus leaves, and woven bamboo baskets to wrap fresh produce.\nb.\tFortunately, a growing wave of eco-conscious young entrepreneurs is reviving these biodegradable traditions for modern urban shoppers.\nc.\tBy blending cultural heritage with green living, communities can protect both their local identity and the natural environment.\nd.\tOver the last few decades, however, cheap single-use plastic bags quickly displaced these natural materials in both rural stalls and city supermarkets.\ne.\tToday, several supermarket chains in Ho Chi Minh City and Ha Noi proudly wrap herbs and vegetables in banana leaves once again.\nf.\tWhile the switch may seem modest, it prevents millions of plastic bags from entering municipal landfills every year.",
       "options": [
         "a – d – b – e – f – c",
         "a – b – d – e – f – c",
         "d – a – b – e – f – c",
-        "a – d – e – b – f – c\n]\n[\nMarker: part 1 img"
+        "a – d – e – b – f – c\n]"
       ],
       "answer": 0
     },
     {
-      "id": 1,
+      "id": 76,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -918,7 +1084,7 @@
       "answer": 2
     },
     {
-      "id": 2,
+      "id": 77,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -930,7 +1096,7 @@
       "answer": 0
     },
     {
-      "id": 3,
+      "id": 78,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -942,7 +1108,7 @@
       "answer": 3
     },
     {
-      "id": 4,
+      "id": 79,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -954,7 +1120,7 @@
       "answer": 1
     },
     {
-      "id": 5,
+      "id": 80,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -966,19 +1132,19 @@
       "answer": 2
     },
     {
-      "id": 6,
+      "id": 81,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "to take",
         "taking",
         "take",
-        "taken\n]\n[\nMarker: part 2 img"
+        "taken\n]"
       ],
       "answer": 0
     },
     {
-      "id": 1,
+      "id": 82,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -990,7 +1156,7 @@
       "answer": 1
     },
     {
-      "id": 2,
+      "id": 83,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1002,7 +1168,7 @@
       "answer": 3
     },
     {
-      "id": 3,
+      "id": 84,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1014,7 +1180,7 @@
       "answer": 0
     },
     {
-      "id": 4,
+      "id": 85,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1026,7 +1192,7 @@
       "answer": 2
     },
     {
-      "id": 5,
+      "id": 86,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1038,19 +1204,19 @@
       "answer": 1
     },
     {
-      "id": 6,
+      "id": 87,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "rural",
         "colonial",
         "stressful",
-        "liveable\n]\n[\nMarker: part 3 img"
+        "liveable\n]"
       ],
       "answer": 3
     },
     {
-      "id": 1,
+      "id": 88,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1062,7 +1228,7 @@
       "answer": 0
     },
     {
-      "id": 2,
+      "id": 89,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1074,7 +1240,7 @@
       "answer": 2
     },
     {
-      "id": 3,
+      "id": 90,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1086,7 +1252,7 @@
       "answer": 1
     },
     {
-      "id": 4,
+      "id": 91,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1098,7 +1264,7 @@
       "answer": 3
     },
     {
-      "id": 5,
+      "id": 92,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1110,19 +1276,19 @@
       "answer": 0
     },
     {
-      "id": 6,
+      "id": 93,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "rewarding journey career",
         "journey rewarding career",
         "rewarding career journey",
-        "career journey rewarding\n]\n[\nMarker: part 4 img"
+        "career journey rewarding\n]"
       ],
       "answer": 2
     },
     {
-      "id": 1,
+      "id": 94,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1134,7 +1300,7 @@
       "answer": 3
     },
     {
-      "id": 2,
+      "id": 95,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1146,7 +1312,7 @@
       "answer": 1
     },
     {
-      "id": 3,
+      "id": 96,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1158,7 +1324,7 @@
       "answer": 2
     },
     {
-      "id": 4,
+      "id": 97,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1170,7 +1336,7 @@
       "answer": 0
     },
     {
-      "id": 5,
+      "id": 98,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1182,19 +1348,19 @@
       "answer": 3
     },
     {
-      "id": 6,
+      "id": 99,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "supervise",
         "claim",
         "decompose",
-        "emigrate\n]\n[\nMarker: part 5 img"
+        "emigrate\n]"
       ],
       "answer": 1
     },
     {
-      "id": 1,
+      "id": 100,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1206,7 +1372,7 @@
       "answer": 1
     },
     {
-      "id": 2,
+      "id": 101,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1218,7 +1384,7 @@
       "answer": 0
     },
     {
-      "id": 3,
+      "id": 102,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1230,7 +1396,7 @@
       "answer": 3
     },
     {
-      "id": 4,
+      "id": 103,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1242,7 +1408,7 @@
       "answer": 2
     },
     {
-      "id": 5,
+      "id": 104,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1254,19 +1420,19 @@
       "answer": 0
     },
     {
-      "id": 6,
+      "id": 105,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "sort",
         "rinse",
         "expand",
-        "bring\n]\n[\nMarker: part 6 img"
+        "bring\n]"
       ],
       "answer": 3
     },
     {
-      "id": 1,
+      "id": 106,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1278,7 +1444,7 @@
       "answer": 2
     },
     {
-      "id": 2,
+      "id": 107,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1290,7 +1456,7 @@
       "answer": 1
     },
     {
-      "id": 3,
+      "id": 108,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1302,7 +1468,7 @@
       "answer": 0
     },
     {
-      "id": 4,
+      "id": 109,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1314,7 +1480,7 @@
       "answer": 3
     },
     {
-      "id": 5,
+      "id": 110,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1326,19 +1492,19 @@
       "answer": 2
     },
     {
-      "id": 6,
+      "id": 111,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "urban sprawl",
         "green living",
         "culture shock",
-        "shift work\n]\n[\nMarker: part 7 img"
+        "shift work\n]"
       ],
       "answer": 1
     },
     {
-      "id": 1,
+      "id": 112,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1350,7 +1516,7 @@
       "answer": 1
     },
     {
-      "id": 2,
+      "id": 113,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1362,7 +1528,7 @@
       "answer": 3
     },
     {
-      "id": 3,
+      "id": 114,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1374,7 +1540,7 @@
       "answer": 0
     },
     {
-      "id": 4,
+      "id": 115,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1386,19 +1552,19 @@
       "answer": 2
     },
     {
-      "id": 5,
+      "id": 116,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "which ignoring environmental rules to build wider highways for private cars",
         "that combine long-term urban planning with clean public transport and green spaces",
         "where traffic jams and air pollution have forced factories to shut down permanently",
-        "whose residents are forbidden from using electric buses or shared bicycles\n]\n[\nMarker: part 8 img"
+        "whose residents are forbidden from using electric buses or shared bicycles\n]"
       ],
       "answer": 1
     },
     {
-      "id": 1,
+      "id": 117,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1410,7 +1576,7 @@
       "answer": 2
     },
     {
-      "id": 2,
+      "id": 118,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1422,7 +1588,7 @@
       "answer": 0
     },
     {
-      "id": 3,
+      "id": 119,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1434,7 +1600,7 @@
       "answer": 3
     },
     {
-      "id": 4,
+      "id": 120,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1446,19 +1612,19 @@
       "answer": 1
     },
     {
-      "id": 5,
+      "id": 121,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "Unless workers refuse to install messaging apps on their personal smartphones",
         "Although hybrid schedules prevent employees from ever meeting their supervisors",
         "By pairing structured in-person collaboration with quiet remote focus days",
-        "Because nine-to-five factory shifts remain the only productive way to operate\n]\n[\nMarker: i dont fucking know"
+        "Because nine-to-five factory shifts remain the only productive way to operate\n]"
       ],
       "answer": 2
     },
     {
-      "id": 1,
+      "id": 122,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1470,7 +1636,7 @@
       "answer": 3
     },
     {
-      "id": 2,
+      "id": 123,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1482,7 +1648,7 @@
       "answer": 1
     },
     {
-      "id": 3,
+      "id": 124,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1494,7 +1660,7 @@
       "answer": 2
     },
     {
-      "id": 4,
+      "id": 125,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1506,19 +1672,19 @@
       "answer": 0
     },
     {
-      "id": 5,
+      "id": 126,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "ignoring renewable energy in favour of cheaper single-use plastic products",
         "discouraging students from enrolling in vocational and engineering programmes",
         "restricting green-collar employment exclusively to remote rural provinces",
-        "investing in green education and practical workforce training today\n]\n[\nMarker: part 9 img"
+        "investing in green education and practical workforce training today\n]"
       ],
       "answer": 3
     },
     {
-      "id": 1,
+      "id": 127,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1530,7 +1696,7 @@
       "answer": 0
     },
     {
-      "id": 2,
+      "id": 128,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1542,7 +1708,7 @@
       "answer": 2
     },
     {
-      "id": 3,
+      "id": 129,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1554,7 +1720,7 @@
       "answer": 1
     },
     {
-      "id": 4,
+      "id": 130,
       "type": "multiple_choice",
       "question": "",
       "options": [
@@ -1566,19 +1732,19 @@
       "answer": 3
     },
     {
-      "id": 5,
+      "id": 131,
       "type": "multiple_choice",
       "question": "",
       "options": [
         "By celebrating and modernising the sustainable wisdom passed down by earlier generations",
         "Unless governments ban international cuisines and foreign cultural exchanges",
         "Even though young entrepreneurs have no interest in protecting natural resources",
-        "Because modern cities have completely forgotten their historical origins\n]\n[\nMarker: part 10 img"
+        "Because modern cities have completely forgotten their historical origins\n]"
       ],
       "answer": 0
     },
     {
-      "id": 1,
+      "id": 132,
       "type": "multiple_choice",
       "question": "Which of the following advantages of megacities is NOT mentioned in paragraph 1?",
       "options": [
@@ -1590,7 +1756,7 @@
       "answer": 2
     },
     {
-      "id": 2,
+      "id": 133,
       "type": "multiple_choice",
       "question": "The word \"prohibitive\" in paragraph 2 is OPPOSITE in meaning to ______.",
       "options": [
@@ -1602,7 +1768,7 @@
       "answer": 0
     },
     {
-      "id": 3,
+      "id": 134,
       "type": "multiple_choice",
       "question": "The word \"they\" in paragraph 2 refers to ______.",
       "options": [
@@ -1614,7 +1780,7 @@
       "answer": 3
     },
     {
-      "id": 4,
+      "id": 135,
       "type": "multiple_choice",
       "question": "The word \"equitable\" in paragraph 4 could be best replaced by ______.",
       "options": [
@@ -1626,7 +1792,7 @@
       "answer": 1
     },
     {
-      "id": 5,
+      "id": 136,
       "type": "multiple_choice",
       "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
       "options": [
@@ -1638,7 +1804,7 @@
       "answer": 0
     },
     {
-      "id": 6,
+      "id": 137,
       "type": "multiple_choice",
       "question": "Which of the following is TRUE according to the passage?",
       "options": [
@@ -1650,7 +1816,7 @@
       "answer": 2
     },
     {
-      "id": 7,
+      "id": 138,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer explain how rising downtown rents force essential workers into long daily commutes?",
       "options": [
@@ -1662,19 +1828,19 @@
       "answer": 1
     },
     {
-      "id": 8,
+      "id": 139,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer highlight modern construction techniques and repurposing old buildings to lower housing costs?",
       "options": [
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]\n[\nMarker: part 11 img"
+        "Paragraph 4\n]"
       ],
       "answer": 3
     },
     {
-      "id": 1,
+      "id": 140,
       "type": "multiple_choice",
       "question": "Which of the following components of a \"portfolio career\" is NOT mentioned in paragraph 1?",
       "options": [
@@ -1686,7 +1852,7 @@
       "answer": 1
     },
     {
-      "id": 2,
+      "id": 141,
       "type": "multiple_choice",
       "question": "The word \"monotonous\" in paragraph 2 is OPPOSITE in meaning to ______.",
       "options": [
@@ -1698,7 +1864,7 @@
       "answer": 3
     },
     {
-      "id": 3,
+      "id": 142,
       "type": "multiple_choice",
       "question": "The word \"their\" in paragraph 3 refers to ______.",
       "options": [
@@ -1710,7 +1876,7 @@
       "answer": 0
     },
     {
-      "id": 4,
+      "id": 143,
       "type": "multiple_choice",
       "question": "The word \"bridging\" in paragraph 4 could be best replaced by ______.",
       "options": [
@@ -1722,7 +1888,7 @@
       "answer": 2
     },
     {
-      "id": 5,
+      "id": 144,
       "type": "multiple_choice",
       "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
       "options": [
@@ -1734,7 +1900,7 @@
       "answer": 3
     },
     {
-      "id": 6,
+      "id": 145,
       "type": "multiple_choice",
       "question": "Which of the following is TRUE according to the passage?",
       "options": [
@@ -1746,7 +1912,7 @@
       "answer": 1
     },
     {
-      "id": 7,
+      "id": 146,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer outline the financial risks and missing benefits associated with freelance and portfolio work?",
       "options": [
@@ -1758,19 +1924,19 @@
       "answer": 2
     },
     {
-      "id": 8,
+      "id": 147,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer contrast the traditional lifelong career ladder with today's multi-stream \"portfolio careers\"?",
       "options": [
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]\n[\nMarker: part 12 img"
+        "Paragraph 4\n]"
       ],
       "answer": 0
     },
     {
-      "id": 1,
+      "id": 148,
       "type": "multiple_choice",
       "question": "Which of the following is NOT mentioned in paragraph 1 as a factor behind the growth of on-demand delivery platforms?",
       "options": [
@@ -1782,7 +1948,7 @@
       "answer": 0
     },
     {
-      "id": 2,
+      "id": 149,
       "type": "multiple_choice",
       "question": "The word \"accessible\" in paragraph 2 is OPPOSITE in meaning to ______.",
       "options": [
@@ -1794,7 +1960,7 @@
       "answer": 2
     },
     {
-      "id": 3,
+      "id": 150,
       "type": "multiple_choice",
       "question": "The word \"they\" in paragraph 3 refers to ______.",
       "options": [
@@ -1806,7 +1972,7 @@
       "answer": 1
     },
     {
-      "id": 4,
+      "id": 151,
       "type": "multiple_choice",
       "question": "The word \"humane\" in paragraph 4 could be best replaced by ______.",
       "options": [
@@ -1818,7 +1984,7 @@
       "answer": 3
     },
     {
-      "id": 5,
+      "id": 152,
       "type": "multiple_choice",
       "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
       "options": [
@@ -1830,7 +1996,7 @@
       "answer": 2
     },
     {
-      "id": 6,
+      "id": 153,
       "type": "multiple_choice",
       "question": "Which of the following is TRUE according to the passage?",
       "options": [
@@ -1842,7 +2008,7 @@
       "answer": 0
     },
     {
-      "id": 7,
+      "id": 154,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer describe practical measures cities and platforms are taking to improve gig workers' safety and welfare?",
       "options": [
@@ -1854,19 +2020,19 @@
       "answer": 3
     },
     {
-      "id": 8,
+      "id": 155,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer explain why app-based gig work attracts migrants and university students?",
       "options": [
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]\n[\nMarker: part 13 img"
+        "Paragraph 4\n]"
       ],
       "answer": 1
     },
     {
-      "id": 1,
+      "id": 156,
       "type": "multiple_choice",
       "question": "Which of the following symbols of uniformity caused by globalisation is NOT mentioned in paragraph 1?",
       "options": [
@@ -1878,7 +2044,7 @@
       "answer": 3
     },
     {
-      "id": 2,
+      "id": 157,
       "type": "multiple_choice",
       "question": "The word \"thriving\" in paragraph 4 is OPPOSITE in meaning to ______.",
       "options": [
@@ -1890,7 +2056,7 @@
       "answer": 1
     },
     {
-      "id": 3,
+      "id": 158,
       "type": "multiple_choice",
       "question": "The word \"it\" in paragraph 4 refers to ______.",
       "options": [
@@ -1902,7 +2068,7 @@
       "answer": 2
     },
     {
-      "id": 4,
+      "id": 159,
       "type": "multiple_choice",
       "question": "The word \"synergies\" in paragraph 3 could be best replaced by ______.",
       "options": [
@@ -1914,7 +2080,7 @@
       "answer": 0
     },
     {
-      "id": 5,
+      "id": 160,
       "type": "multiple_choice",
       "question": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
       "options": [
@@ -1926,7 +2092,7 @@
       "answer": 1
     },
     {
-      "id": 6,
+      "id": 161,
       "type": "multiple_choice",
       "question": "Which of the following is TRUE according to the passage?",
       "options": [
@@ -1938,7 +2104,7 @@
       "answer": 3
     },
     {
-      "id": 7,
+      "id": 162,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer challenge the common criticism that globalisation merely creates cultural uniformity?",
       "options": [
@@ -1950,7 +2116,7 @@
       "answer": 0
     },
     {
-      "id": 8,
+      "id": 163,
       "type": "multiple_choice",
       "question": "In which paragraph does the writer give Asian examples of traditional philosophies and crafts supporting sustainability?",
       "options": [
