@@ -61,7 +61,6 @@ app.use(session({
     }
 }));
 
-
 app.use(express.static(PUBLIC_DIR));
 
 app.get("/", (req, res) => {
@@ -96,7 +95,8 @@ app.get("/api/exams", async (req, res) => {
                         id: exam.id,
                         title: exam.title,
                         subject: exam.subject,
-                        outdated: exam.outdated
+                        outdated: exam.outdated,
+                        time: exam.time
                     };
                 })
         );
