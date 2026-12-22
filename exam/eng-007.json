@@ -189,7 +189,7 @@
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]"
+        "Paragraph 4"
       ],
       "answer": 3
     },
@@ -285,7 +285,7 @@
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]"
+        "Paragraph 4"
       ],
       "answer": 0
     },
@@ -381,7 +381,7 @@
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]"
+        "Paragraph 4"
       ],
       "answer": 1
     },
@@ -477,7 +477,7 @@
         "Paragraph 1",
         "Paragraph 2",
         "Paragraph 3",
-        "Paragraph 4\n]"
+        "Paragraph 4"
       ],
       "answer": 2
     }

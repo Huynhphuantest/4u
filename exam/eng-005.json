@@ -165,7 +165,7 @@
         "to take",
         "taking",
         "take",
-        "taken\n]"
+        "taken"
       ],
       "answer": 0
     },
@@ -237,7 +237,7 @@
         "rural",
         "colonial",
         "stressful",
-        "liveable\n]"
+        "liveable"
       ],
       "answer": 3
     },
@@ -309,7 +309,7 @@
         "rewarding journey career",
         "journey rewarding career",
         "rewarding career journey",
-        "career journey rewarding\n]"
+        "career journey rewarding"
       ],
       "answer": 2
     },
@@ -381,7 +381,7 @@
         "supervise",
         "claim",
         "decompose",
-        "emigrate\n]"
+        "emigrate"
       ],
       "answer": 1
     },
@@ -453,7 +453,7 @@
         "sort",
         "rinse",
         "expand",
-        "bring\n]"
+        "bring"
       ],
       "answer": 3
     },
@@ -525,7 +525,7 @@
         "urban sprawl",
         "green living",
         "culture shock",
-        "shift work\n]"
+        "shift work"
       ],
       "answer": 1
     }

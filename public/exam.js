@@ -161,7 +161,6 @@ async function getExam() {
 }
 getExam().catch(error => {
     console.error(error);
-    alert("Không thể tải đề thi. Vui lòng thử lại.");
 });
 function prepareQuestions(exam) {
     const questions = convertExam(exam)
@@ -434,6 +433,5 @@ async function submitExam() {
         }
     } catch (error) {
         console.error(error);
-        alert("Failed to save your result. Please try again.");
     }
 }
