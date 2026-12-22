@@ -53,7 +53,7 @@ function setupFilterButtons() {
   const i = 1;
 
   document.querySelectorAll("[time]").forEach(e => e.classList.add("hidden"));
-  document.querySelectorAll(`[time="00${i + 1}"]`).forEach(e => e.classList.remove("hidden"));
+  document.querySelectorAll(`[time="${i + 1}"]`).forEach(e => e.classList.remove("hidden"));
 
   filterButtons.forEach((container) => {
     Array.from(container.children).forEach((button, index) => {
@@ -61,7 +61,7 @@ function setupFilterButtons() {
         filterButtons.forEach(c => Array.from(c.children).forEach(b => b.classList.remove("active")));
         filterButtons.forEach(c => c.children[index].classList.add("active"));
         document.querySelectorAll("[time]").forEach(e => e.classList.add("hidden"));
-        document.querySelectorAll(`[time="00${index + 1}"]`).forEach(e => e.classList.remove("hidden"));
+        document.querySelectorAll(`[time="${index + 1}"]`).forEach(e => e.classList.remove("hidden"));
       })
     })
   })
@@ -124,14 +124,14 @@ function setupRankingToggles() {
 }
 async function loadExams() {
   try {
-    const response = await fetch("/api/exams");
-
+    const response = await fetch("/api/exams?v=2");
     if (!response.ok) {
       throw new Error("Failed to fetch exams");
     }
 
     exams = await response.json();
     exams.sort((a, b) => Number(!!a.outdated) - Number(!!b.outdated));
+    console.log(exams)
     renderExams();
   } catch (error) {
     console.error("Failed to load exams:", error);
@@ -172,7 +172,7 @@ function createExamCard(exam) {
   card.querySelector(".exam-icon").textContent = tab?.icon ?? "description";
   card.querySelector(".exam-name").textContent = exam.title;
   card.querySelector(".exam-subject").textContent = exam.subject;
-  card.setAttribute("time", exam.id.split("-")[1])
+  card.setAttribute("time", exam.time)
 
   card.addEventListener("click", () => redirect(`/exam/${exam.id}`));
   preview.addEventListener("click", () => redirect(`preview/${exam.id}`))
