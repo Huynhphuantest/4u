@@ -1,0 +1,2411 @@
+{
+  "id": "misc-001",
+  "subject": "Rung Chuông Vàng",
+  "title": "",
+  "outdated": false,
+  "time": 2,
+  "blocks": [],
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "question": "Chủ tịch Hồ Chí Minh sinh ngày, tháng, năm nào?",
+      "options": [
+        "19/5/1890",
+        "19/5/1892",
+        "05/6/1890",
+        "02/9/1890"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "question": "Tên khai sinh của Chủ tịch Hồ Chí Minh là gì?",
+      "options": [
+        "Nguyễn Tất Thành",
+        "Nguyễn Sinh Cung",
+        "Nguyễn Ái Quốc",
+        "Văn Ba"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "question": "Quê nội của Chủ tịch Hồ Chí Minh ở làng nào thuộc tỉnh Nghệ An?",
+      "options": [
+        "Làng Hoàng Trù",
+        "Làng Quỳnh Đôi",
+        "Làng Kim Liên",
+        "Làng Yên Hồ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "question": "Trước khi ra đi tìm đường cứu nước, Nguyễn Tất Thành từng dạy học ở trường nào?",
+      "options": [
+        "Trường Quốc học Huế",
+        "Trường Tiểu học Đông Ba",
+        "Trường Pháp – Việt Vinh",
+        "Trường Dục Thanh (Phan Thiết)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "question": "Nguyễn Tất Thành rời Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?",
+      "options": [
+        "05/6/1911",
+        "19/5/1911",
+        "06/5/1911",
+        "02/9/1911"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "question": "Con tàu đưa Nguyễn Tất Thành rời Bến Nhà Rồng năm 1911 có tên là gì?",
+      "options": [
+        "Amiral Courbet",
+        "Amiral Latouche-Tréville",
+        "La Marseillaise",
+        "Paul Lecat"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple_choice",
+      "question": "Trên tàu rời Bến Nhà Rồng năm 1911, Nguyễn Tất Thành lấy tên là gì?",
+      "options": [
+        "Nguyễn Ái Quốc",
+        "Lý Thụy",
+        "Văn Ba",
+        "Tống Văn Sơ"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 8,
+      "type": "multiple_choice",
+      "question": "Nguyễn Ái Quốc gửi 'Bản yêu sách của nhân dân An Nam' đến Hội nghị Véc-xây năm nào?",
+      "options": [
+        "1917",
+        "1920",
+        "1921",
+        "1919"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 9,
+      "type": "multiple_choice",
+      "question": "Nguyễn Ái Quốc đọc Luận cương về vấn đề dân tộc và thuộc địa của Lê-nin vào thời gian nào?",
+      "options": [
+        "Tháng 7/1920",
+        "Tháng 12/1920",
+        "Tháng 6/1919",
+        "Tháng 5/1921"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 10,
+      "type": "multiple_choice",
+      "question": "Tại Đại hội Tua (12/1920), Nguyễn Ái Quốc đã tham gia sáng lập tổ chức nào?",
+      "options": [
+        "Hội Liên hiệp thuộc địa",
+        "Đảng Cộng sản Pháp",
+        "Quốc tế Cộng sản",
+        "Đảng Xã hội Pháp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice",
+      "question": "Tờ báo do Nguyễn Ái Quốc sáng lập tại Pháp năm 1922 nhằm đoàn kết nhân dân thuộc địa là gì?",
+      "options": [
+        "Báo Thanh Niên",
+        "Báo Nhân Đạo",
+        "Báo Người cùng khổ (Le Paria)",
+        "Báo Việt Nam Độc lập"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 12,
+      "type": "multiple_choice",
+      "question": "Trong 'Bản án chế độ thực dân Pháp', Nguyễn Ái Quốc ví chủ nghĩa tư bản với hình ảnh nào?",
+      "options": [
+        "Con bạch tuộc",
+        "Con sói xám",
+        "Con rắn độc",
+        "Con đỉa hai vòi"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 13,
+      "type": "multiple_choice",
+      "question": "Nguyễn Ái Quốc sáng lập Hội Việt Nam Cách mạng Thanh niên vào thời gian nào?",
+      "options": [
+        "Tháng 6/1925",
+        "Tháng 12/1920",
+        "Tháng 2/1930",
+        "Tháng 3/1931"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 14,
+      "type": "multiple_choice",
+      "question": "Cơ quan ngôn luận của Hội Việt Nam Cách mạng Thanh niên ra số đầu ngày 21/6/1925 là báo nào?",
+      "options": [
+        "Báo Người cùng khổ",
+        "Báo Thanh Niên",
+        "Báo Búa Liềm",
+        "Báo Cờ Giải Phóng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 15,
+      "type": "multiple_choice",
+      "question": "Tác phẩm tập hợp bài giảng huấn luyện cán bộ của Nguyễn Ái Quốc xuất bản năm 1927 là gì?",
+      "options": [
+        "Nhật ký trong tù",
+        "Sửa đổi lối làm việc",
+        "Đường Kách mệnh",
+        "Bản án chế độ thực dân Pháp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 16,
+      "type": "multiple_choice",
+      "question": "Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam vào thời gian nào?",
+      "options": [
+        "Tháng 3/1931",
+        "Tháng 5/1941",
+        "Tháng 10/1930",
+        "Đầu năm 1930 (03/02/1930)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 17,
+      "type": "multiple_choice",
+      "question": "Nguyễn Ái Quốc trở về Tổ quốc trực tiếp lãnh đạo cách mạng Việt Nam vào ngày nào?",
+      "options": [
+        "28/01/1941",
+        "19/5/1941",
+        "03/02/1941",
+        "02/9/1941"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 18,
+      "type": "multiple_choice",
+      "question": "Khu di tích Pác Bó (có suối Lê-nin, núi Các Mác do Bác Hồ đặt tên) thuộc tỉnh nào?",
+      "options": [
+        "Tuyên Quang",
+        "Cao Bằng",
+        "Lạng Sơn",
+        "Thái Nguyên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 19,
+      "type": "multiple_choice",
+      "question": "Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh) do Nguyễn Ái Quốc sáng lập vào ngày nào?",
+      "options": [
+        "28/01/1941",
+        "22/12/1944",
+        "19/5/1941",
+        "19/8/1945"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 20,
+      "type": "multiple_choice",
+      "question": "Tập thơ 'Nhật ký trong tù' được Hồ Chí Minh sáng tác trong khoảng thời gian nào?",
+      "options": [
+        "1930 – 1931",
+        "1945 – 1946",
+        "1940 – 1941",
+        "1942 – 1943"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 21,
+      "type": "multiple_choice",
+      "question": "Điền từ vào lời kêu gọi năm 1945: 'Toàn quốc đồng bào hãy đứng dậy ... mà tự giải phóng cho ta'?",
+      "options": [
+        "đem sức ta",
+        "đồng lòng đoàn kết",
+        "nắm chặt tay nhau",
+        "bền gan chiến đấu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 22,
+      "type": "multiple_choice",
+      "question": "Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam DCCH tại đâu?",
+      "options": [
+        "Quảng trường Cách mạng Tháng 8",
+        "Quảng trường Ba Đình (Hà Nội)",
+        "Bến Nhà Rồng (Sài Gòn)",
+        "Đình Tân Trào (Tuyên Quang)"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 23,
+      "type": "multiple_choice",
+      "question": "Điền vào Tuyên ngôn Độc lập: 'Toàn thể dân tộc Việt Nam quyết đem ... để giữ vững quyền tự do, độc lập ấy'?",
+      "options": [
+        "toàn bộ sức mạnh đoàn kết và lòng yêu nước nồng nàn",
+        "tất cả trí tuệ, tài năng và sức lực toàn dân tộc",
+        "tất cả tinh thần và lực lượng, tính mạng và của cải",
+        "toàn bộ tinh thần chiến đấu và ý chí quật cường"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 24,
+      "type": "multiple_choice",
+      "question": "Điền từ đúng vào câu nói của Bác Hồ (1945): 'Một dân tộc dốt là một dân tộc ...'?",
+      "options": [
+        "nghèo",
+        "lạc hậu",
+        "chậm tiến",
+        "yếu"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 25,
+      "type": "multiple_choice",
+      "question": "Trong Thư gửi học sinh nhân ngày khai trường đầu tiên (9/1945), Bác nhắc đến 'công học tập' của ai?",
+      "options": [
+        "của các em",
+        "của thầy cô",
+        "của toàn dân",
+        "của cha mẹ"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 26,
+      "type": "multiple_choice",
+      "question": "Điền từ đúng vào câu nói của Bác Hồ năm 1946: 'Văn hóa ... cho quốc dân đi'?",
+      "options": [
+        "mở đường",
+        "soi đường",
+        "dẫn lối",
+        "thắp sáng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 27,
+      "type": "multiple_choice",
+      "question": "Tác phẩm 'Sửa đổi lối làm việc' (1947) được Chủ tịch Hồ Chí Minh viết với bút danh nào?",
+      "options": [
+        "Trần Lực",
+        "Chiến Sĩ",
+        "X.Y.Z",
+        "T.L."
+      ],
+      "answer": 2
+    },
+    {
+      "id": 28,
+      "type": "multiple_choice",
+      "question": "Chủ tịch Hồ Chí Minh ra 'Lời kêu gọi thi đua ái quốc' vào ngày, tháng, năm nào?",
+      "options": [
+        "19/5/1948",
+        "02/9/1948",
+        "19/12/1946",
+        "11/6/1948"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 29,
+      "type": "multiple_choice",
+      "question": "Bốn phẩm chất đạo đức cách mạng cơ bản theo tác phẩm năm 1949 của Bác Hồ là gì?",
+      "options": [
+        "Cần, Kiệm, Liêm, Chính",
+        "Nhân, Lễ, Nghĩa, Trí",
+        "Trung, Hiếu, Tiết, Nghĩa",
+        "Công, Dung, Ngôn, Hạnh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 30,
+      "type": "multiple_choice",
+      "question": "Điền từ vào lời Bác dạy (1958): 'Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải ...'?",
+      "options": [
+        "dựng nước",
+        "trồng người",
+        "giữ nước",
+        "học tập"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 31,
+      "type": "multiple_choice",
+      "question": "Chủ tịch Hồ Chí Minh phát động phong trào 'Tết trồng cây' lần đầu tiên vào cuối năm nào?",
+      "options": [
+        "1954",
+        "1957",
+        "1959",
+        "1965"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 32,
+      "type": "multiple_choice",
+      "question": "Câu nói 'Các Vua Hùng đã có công dựng nước, Bác cháu ta phải cùng nhau giữ lấy nước' Bác nói ở đâu?",
+      "options": [
+        "Khu di tích Tân Trào",
+        "Hang Pác Bó",
+        "Quảng trường Ba Đình",
+        "Đền Hùng (Phú Thọ)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 33,
+      "type": "multiple_choice",
+      "question": "Bài thơ Bác Hồ tặng lực lượng Thanh niên xung phong năm 1951 mở đầu bằng câu nào?",
+      "options": [
+        "Không có việc gì khó",
+        "Đoàn kết, đoàn kết, đại đoàn kết",
+        "Dễ trăm lần không dân cũng chịu",
+        "Học tập tốt, lao động tốt"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 34,
+      "type": "multiple_choice",
+      "question": "Câu nói 'Không có gì quý hơn độc lập, tự do' được Chủ tịch Hồ Chí Minh khẳng định vào năm nào?",
+      "options": [
+        "1954",
+        "1966",
+        "1945",
+        "1969"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 35,
+      "type": "multiple_choice",
+      "question": "Trong 5 điều Bác Hồ dạy thiếu niên, nhi đồng, điều thứ năm là gì?",
+      "options": [
+        "Yêu Tổ quốc, yêu đồng bào",
+        "Đoàn kết tốt, kỷ luật tốt",
+        "Khiêm tốn, thật thà, dũng cảm",
+        "Giữ gìn vệ sinh thật tốt"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 36,
+      "type": "multiple_choice",
+      "question": "Chủ tịch Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?",
+      "options": [
+        "1960",
+        "1964",
+        "1968",
+        "1965"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 37,
+      "type": "multiple_choice",
+      "question": "Bản Di chúc của Chủ tịch Hồ Chí Minh được công bố chính thức lần đầu tiên vào năm nào?",
+      "options": [
+        "1969",
+        "1965",
+        "1968",
+        "1975"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 38,
+      "type": "multiple_choice",
+      "question": "Trong Di chúc, Bác Hồ khẳng định truyền thống nào 'cực kỳ quý báu của Đảng và của dân ta'?",
+      "options": [
+        "Yêu nước",
+        "Đoàn kết",
+        "Nhân ái",
+        "Hiếu học"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 39,
+      "type": "multiple_choice",
+      "question": "Trong Di chúc, Bác Hồ căn dặn Đảng phải chăm lo giáo dục điều gì cho đoàn viên, thanh niên?",
+      "options": [
+        "Kỹ năng nghề nghiệp",
+        "Tri thức ngoại ngữ",
+        "Đạo đức cách mạng",
+        "Nghệ thuật quân sự"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 40,
+      "type": "multiple_choice",
+      "question": "Cụm từ trong Di chúc Bác Hồ về đào tạo thế hệ trẻ thừa kế xây dựng CNXH là gì?",
+      "options": [
+        "Vừa 'tài' vừa 'đức'",
+        "Vừa 'học' vừa 'hành'",
+        "Vừa 'tiên phong' vừa 'gương mẫu'",
+        "Vừa 'hồng' vừa 'chuyên'"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 41,
+      "type": "multiple_choice",
+      "question": "Trong Di chúc, Bác Hồ xác định 'công việc đầu tiên' sau khi kháng chiến thắng lợi là gì?",
+      "options": [
+        "Công việc đối với con người",
+        "Khôi phục giao thông vận tải",
+        "Mở rộng quan hệ ngoại giao",
+        "Xây dựng công nghiệp nặng"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 42,
+      "type": "multiple_choice",
+      "question": "Trong Di chúc, điều mong muốn cuối cùng của Bác là xây dựng một nước Việt Nam như thế nào?",
+      "options": [
+        "Hùng cường, hiện đại, hội nhập, phát triển",
+        "Hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh",
+        "Tự do, bình đẳng, bác ái và phồn vinh",
+        "Văn minh, hiện đại, nghĩa tình và hạnh phúc"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 43,
+      "type": "multiple_choice",
+      "question": "Chủ tịch Hồ Chí Minh đã đi xa vào ngày, tháng, năm nào?",
+      "options": [
+        "03/9/1969",
+        "19/5/1969",
+        "02/9/1969",
+        "09/9/1969"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 44,
+      "type": "multiple_choice",
+      "question": "Bức thư cuối cùng Chủ tịch Hồ Chí Minh gửi ngành Giáo dục được viết vào ngày nào?",
+      "options": [
+        "05/9/1968",
+        "20/11/1968",
+        "19/5/1969",
+        "15/10/1968"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 45,
+      "type": "multiple_choice",
+      "question": "UNESCO thông qua Nghị quyết vinh danh Hồ Chí Minh là Anh hùng giải phóng dân tộc, Nhà văn hóa kiệt xuất năm nào?",
+      "options": [
+        "1987",
+        "1975",
+        "1995",
+        "2000"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 46,
+      "type": "multiple_choice",
+      "question": "Lăng Chủ tịch Hồ Chí Minh được khánh thành vào ngày, tháng, năm nào?",
+      "options": [
+        "02/9/1973",
+        "29/8/1975",
+        "19/5/1975",
+        "30/4/1975"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 47,
+      "type": "multiple_choice",
+      "question": "Chủ trương xây dựng 'Không gian văn hóa Hồ Chí Minh' là dấu ấn sáng tạo nổi bật của địa phương nào?",
+      "options": [
+        "Thủ đô Hà Nội",
+        "Tỉnh Nghệ An",
+        "Thành phố Hồ Chí Minh",
+        "Thành phố Huế"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 48,
+      "type": "multiple_choice",
+      "question": "Chỉ thị số 07-CT/TW ngày 13/7/2026 của Bộ Chính trị về việc đẩy mạnh học tập, thực hành nội dung nào?",
+      "options": [
+        "Luật Giáo dục phổ thông mới",
+        "Phong trào xây dựng nông thôn mới",
+        "Phòng chống biến đổi khí hậu",
+        "Tư tưởng, đạo đức, phương pháp, phong cách Hồ Chí Minh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 49,
+      "type": "multiple_choice",
+      "question": "So với Chỉ thị 05-CT/TW trước đây, Chỉ thị 07-CT/TW (13/7/2026) bổ sung thêm yếu tố nào về Hồ Chí Minh?",
+      "options": [
+        "Phương pháp Hồ Chí Minh",
+        "Nghệ thuật Hồ Chí Minh",
+        "Lý luận Hồ Chí Minh",
+        "Tác phong Hồ Chí Minh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 50,
+      "type": "multiple_choice",
+      "question": "Theo tư tưởng Hồ Chí Minh, yếu tố nào là 'cái gốc' của người cách mạng?",
+      "options": [
+        "Trình độ học vấn",
+        "Đạo đức cách mạng",
+        "Năng lực quản lý",
+        "Kinh nghiệm thực tiễn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 51,
+      "type": "multiple_choice",
+      "question": "Ngày 09/01/2027 kỷ niệm bao nhiêu năm Ngày truyền thống học sinh, sinh viên Việt Nam?",
+      "options": [
+        "75 năm",
+        "76 năm",
+        "77 năm",
+        "78 năm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 52,
+      "type": "multiple_choice",
+      "question": "Cuộc biểu tình lịch sử của hơn 2.000 học sinh, sinh viên ngày 09/01/1950 diễn ra tại đâu?",
+      "options": [
+        "Hà Nội",
+        "Huế",
+        "Hải Phòng",
+        "Sài Gòn – Chợ Lớn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 53,
+      "type": "multiple_choice",
+      "question": "Người học sinh Trường Petrus Ký (nay là THPT chuyên Lê Hồng Phong) hy sinh ngày 09/01/1950 là ai?",
+      "options": [
+        "Trần Văn Ơn",
+        "Lý Tự Trọng",
+        "Nguyễn Văn Trỗi",
+        "Võ Thị Sáu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 54,
+      "type": "multiple_choice",
+      "question": "Anh hùng liệt sĩ Trần Văn Ơn sinh năm 1931 tại tỉnh nào trước đây (nay thuộc tỉnh Vĩnh Long)?",
+      "options": [
+        "Tiền Giang",
+        "Bến Tre",
+        "Long An",
+        "Trà Vinh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 55,
+      "type": "multiple_choice",
+      "question": "Trường Petrus Ký – nơi anh Trần Văn Ơn từng theo học – ngày nay mang tên trường nào tại TP.HCM?",
+      "options": [
+        "THPT Nguyễn Thị Minh Khai",
+        "THPT Gia Định",
+        "THPT chuyên Lê Hồng Phong",
+        "THPT Lê Quý Đôn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 56,
+      "type": "multiple_choice",
+      "question": "Đám tang anh Trần Văn Ơn ngày 12/01/1950 tại Sài Gòn thu hút khoảng bao nhiêu người dự?",
+      "options": [
+        "Khoảng 5.000 người",
+        "Khoảng 10.000 người",
+        "Khoảng 20.000 người",
+        "Hàng chục vạn (hơn 300.000) người"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 57,
+      "type": "multiple_choice",
+      "question": "Đại hội Liên đoàn Thanh niên Việt Nam lần I (2/1950) chọn ngày nào làm Ngày truyền thống HSSV?",
+      "options": [
+        "Ngày 09/01",
+        "Ngày 12/01",
+        "Ngày 26/03",
+        "Ngày 15/10"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 58,
+      "type": "multiple_choice",
+      "question": "Đại hội toàn quốc Hội Sinh viên Việt Nam lần V (1993) quyết định lấy 09/01 đồng thời là ngày gì?",
+      "options": [
+        "Ngày Thanh niên Việt Nam",
+        "Ngày truyền thống Hội Sinh viên Việt Nam",
+        "Ngày Nhà giáo Việt Nam",
+        "Ngày Học sinh 3 tốt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 59,
+      "type": "multiple_choice",
+      "question": "Hội trại truyền thống học sinh, sinh viên 9/1 năm 2027 của Ngành GD&ĐT TP.HCM là lần thứ mấy?",
+      "options": [
+        "Lần thứ XVII",
+        "Lần thứ XVIII",
+        "Lần thứ XIX",
+        "Lần thứ XX"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 60,
+      "type": "multiple_choice",
+      "question": "Điền vào chủ đề Hội trại 9/1 (2027): 'Học sinh Thành phố làm theo lời Bác – ... – Tiếp nối tương lai'?",
+      "options": [
+        "Vững bước hội nhập",
+        "Khát vọng vươn xa",
+        "Sáng tạo tương lai",
+        "Tự hào truyền thống"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 61,
+      "type": "multiple_choice",
+      "question": "Bài hát Trại ca chính thức của Hội trại truyền thống 9/1 lần thứ XIX – Năm 2027 là gì?",
+      "options": [
+        "Khát vọng từ ngọn lửa thiêng",
+        "Thanh niên làm theo lời Bác",
+        "Lên đàng",
+        "Nối vòng tay lớn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 62,
+      "type": "multiple_choice",
+      "question": "Ai là tác giả nhạc và lời bài hát Trại ca 'Khát vọng từ ngọn lửa thiêng'?",
+      "options": [
+        "Nhạc sĩ Phạm Tuyên",
+        "Nhạc sĩ Bùi Anh Tôn",
+        "Nhạc sĩ Hoàng Hòa",
+        "Nhạc sĩ Lưu Hữu Phước"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 63,
+      "type": "multiple_choice",
+      "question": "Hội trại truyền thống 9/1 lần thứ XIX (2027) của Cụm Chuyên môn 11 được tổ chức tại trường nào?",
+      "options": [
+        "Trường THPT Tân Túc",
+        "Trường THPT Bình Chánh",
+        "Trường THPT Vĩnh Lộc B",
+        "Trường THPT Bình Khánh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 64,
+      "type": "multiple_choice",
+      "question": "Cụm Chuyên môn 11 – THPT tham gia Hội trại truyền thống 9/1 năm 2027 gồm bao nhiêu đơn vị?",
+      "options": [
+        "12 đơn vị",
+        "14 đơn vị",
+        "15 đơn vị",
+        "16 đơn vị"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 65,
+      "type": "multiple_choice",
+      "question": "Tại Hội trại 9/1 lần thứ XIX (2027) của Cụm 11, Trường THPT Bình Khánh mang tên tiểu trại nào?",
+      "options": [
+        "Tiểu trại Lê Bá Ước",
+        "Tiểu trại Trần Văn Ơn",
+        "Tiểu trại Võ Thị Sáu",
+        "Tiểu trại Nguyễn Thị Định"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 66,
+      "type": "multiple_choice",
+      "question": "Trong Hội trại 9/1 năm 2027 của Cụm 11, đơn vị đăng cai THPT Vĩnh Lộc B mang tên tiểu trại nào?",
+      "options": [
+        "Tiểu trại Nguyễn Văn Trỗi",
+        "Tiểu trại Nguyễn Thị Bình",
+        "Tiểu trại Lý Tự Trọng",
+        "Tiểu trại Võ Nguyên Giáp"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 67,
+      "type": "multiple_choice",
+      "question": "Chủ đề Hội thi Nhảy múa tập thể tại Hội trại 9/1 lần thứ XIX (2027) Cụm Chuyên môn 11 là gì?",
+      "options": [
+        "Khát vọng tuổi trẻ",
+        "Sắc màu học đường",
+        "Vũ điệu thanh xuân",
+        "Nhịp bước tiên phong"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 68,
+      "type": "multiple_choice",
+      "question": "Hội thi 'Rung chuông vàng' Hội trại 9/1 năm 2027 Cụm 11 quy định mỗi tiểu trại cử bao nhiêu đội thi?",
+      "options": [
+        "01 đội (03 thí sinh)",
+        "03 đội (09 thí sinh)",
+        "04 đội (12 thí sinh)",
+        "02 đội (06 thí sinh)"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 69,
+      "type": "multiple_choice",
+      "question": "Danh hiệu do Trung ương Đoàn trao tặng học sinh THPT tiêu biểu về đạo đức, học tập, thể lực là gì?",
+      "options": [
+        "Học sinh 3 tốt",
+        "Sinh viên 5 tốt",
+        "Cháu ngoan Bác Hồ",
+        "Học sinh 3 rèn luyện"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 70,
+      "type": "multiple_choice",
+      "question": "Ba tiêu chuẩn của danh hiệu 'Học sinh 3 tốt' cấp Trung ương là gì?",
+      "options": [
+        "Học giỏi – Ngoan hiền – Khỏe mạnh",
+        "Đạo đức tốt – Học tập tốt – Thể lực tốt",
+        "Kỷ luật tốt – Học tập tốt – Kỹ năng tốt",
+        "Đạo đức tốt – Sáng tạo tốt – Tình nguyện tốt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 71,
+      "type": "multiple_choice",
+      "question": "Danh hiệu 'Học sinh 3 rèn luyện' của Trung ương Đoàn dành cho đối tượng học sinh nào?",
+      "options": [
+        "Học sinh tiểu học",
+        "Học sinh trung học cơ sở",
+        "Học sinh các cơ sở giáo dục nghề nghiệp (trung cấp)",
+        "Sinh viên đại học chính quy"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 72,
+      "type": "multiple_choice",
+      "question": "Năm tiêu chuẩn 'Sinh viên 5 tốt' gồm Đạo đức tốt, Học tập tốt, Thể lực tốt, Tình nguyện tốt và gì?",
+      "options": [
+        "Kỹ năng tốt",
+        "Sáng tạo tốt",
+        "Kỷ luật tốt",
+        "Hội nhập tốt"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 73,
+      "type": "multiple_choice",
+      "question": "Chiến dịch tình nguyện hè dành riêng cho học sinh THPT và giáo viên trẻ TP.HCM có tên là gì?",
+      "options": [
+        "Chiến dịch Hoa Phượng Đỏ",
+        "Chiến dịch Mùa Hè Xanh",
+        "Chiến dịch Kỳ Nghỉ Hồng",
+        "Chiến dịch Hành Quân Xanh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 74,
+      "type": "multiple_choice",
+      "question": "Chiến dịch tình nguyện hè chủ lực dành cho sinh viên các trường đại học, cao đẳng là chiến dịch nào?",
+      "options": [
+        "Chiến dịch Hoa Phượng Đỏ",
+        "Chiến dịch Mùa Hè Xanh",
+        "Chiến dịch Kỳ Nghỉ Hồng",
+        "Chiến dịch Hành Quân Xanh"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 75,
+      "type": "multiple_choice",
+      "question": "Nữ nhà ngoại giao nổi tiếng gắn với Hiệp định Paris 1973 (tên tiểu trại THPT Vĩnh Lộc",
+      "options": [
+        "là ai?",
+        "Nguyễn Thị Định",
+        "Nguyễn Thị Minh Khai",
+        "Nguyễn Thị Bình",
+        "Võ Thị Sáu"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 76,
+      "type": "multiple_choice",
+      "question": "Nữ Anh hùng liệt sĩ bác sĩ chiến trường với cuốn nhật ký nổi tiếng (tiểu trại PT NK TDTT Bình Chánh) là ai?",
+      "options": [
+        "Võ Thị Sáu",
+        "Nguyễn Thị Út",
+        "Lê Thị Hồng Gấm",
+        "Đặng Thùy Trâm"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 77,
+      "type": "multiple_choice",
+      "question": "Người anh hùng câu nói 'Nhằm thẳng quân thù, bắn!' (tên tiểu trại THPT Tân Túc) là ai?",
+      "options": [
+        "Nguyễn Viết Xuân",
+        "Bế Văn Đàn",
+        "Phan Đình Giót",
+        "Tô Vĩnh Diện"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 78,
+      "type": "multiple_choice",
+      "question": "Nữ tướng đầu tiên của Quân đội nhân dân Việt Nam (tên tiểu trại THPT Cần Thạnh) là ai?",
+      "options": [
+        "Nguyễn Thị Bình",
+        "Nguyễn Thị Định",
+        "Nguyễn Thị Chiên",
+        "Võ Thị Thắng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 79,
+      "type": "multiple_choice",
+      "question": "Anh hùng LLVTND Lê Bá Ước (tên tiểu trại THPT Bình Khánh) gắn liền với chiến công của lực lượng nào?",
+      "options": [
+        "Biệt động Sài Gòn",
+        "Thanh niên xung phong",
+        "Đặc công Rừng Sác (Đoàn 10)",
+        "Bộ đội Pháo binh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 80,
+      "type": "multiple_choice",
+      "question": "Trại sinh tiêu biểu dự Hội trại 9/1 được Sở GD&ĐT TP.HCM tuyên dương danh hiệu gì?",
+      "options": [
+        "Cháu ngoan Bác Hồ",
+        "Sinh viên 5 tốt",
+        "Chiến sĩ Hoa Phượng Đỏ",
+        "Học sinh tiêu biểu học tập và làm theo lời Bác"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 81,
+      "type": "multiple_choice",
+      "question": "Ngày 26/03/2027 kỷ niệm bao nhiêu năm Ngày thành lập Đoàn TNCS Hồ Chí Minh?",
+      "options": [
+        "96 năm",
+        "94 năm",
+        "95 năm",
+        "97 năm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 82,
+      "type": "multiple_choice",
+      "question": "Tên gọi đầu tiên của tổ chức Đoàn khi thành lập vào tháng 3/1931 là gì?",
+      "options": [
+        "Đoàn Thanh niên Cứu quốc Việt Nam",
+        "Đoàn Thanh niên Cộng sản Đông Dương",
+        "Đoàn Thanh niên Dân chủ Đông Dương",
+        "Đoàn Thanh niên Lao động Việt Nam"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 83,
+      "type": "multiple_choice",
+      "question": "Tổ chức Đoàn chính thức mang tên 'Đoàn Thanh niên Cộng sản Hồ Chí Minh' từ thời gian nào?",
+      "options": [
+        "Tháng 3/1931",
+        "Tháng 10/1955",
+        "Tháng 12/1976",
+        "Tháng 01/1970"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 84,
+      "type": "multiple_choice",
+      "question": "Đại hội Đoàn toàn quốc lần thứ III (1961) quyết định lấy ngày nào làm Ngày thành lập Đoàn?",
+      "options": [
+        "Ngày 03/02/1930",
+        "Ngày 15/05/1941",
+        "Ngày 15/10/1956",
+        "Ngày 26/03/1931"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 85,
+      "type": "multiple_choice",
+      "question": "Ai là người đoàn viên thanh niên cộng sản đầu tiên của Việt Nam?",
+      "options": [
+        "Lý Tự Trọng",
+        "Kim Đồng",
+        "Nguyễn Đức Cảnh",
+        "Võ Thị Sáu"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 86,
+      "type": "multiple_choice",
+      "question": "Câu nói 'Con đường của thanh niên chỉ là con đường cách mạng, không thể có con đường nào khác' là của ai?",
+      "options": [
+        "Trần Phú",
+        "Lý Tự Trọng",
+        "Nguyễn Văn Cừ",
+        "Trần Văn Ơn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 87,
+      "type": "multiple_choice",
+      "question": "Bài hát chính thức (Đoàn ca) của Đoàn TNCS Hồ Chí Minh là ca khúc nào?",
+      "options": [
+        "Tiến lên đoàn viên",
+        "Tuổi trẻ thế hệ Bác Hồ",
+        "Thanh niên làm theo lời Bác",
+        "Lên đàng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 88,
+      "type": "multiple_choice",
+      "question": "Tác giả bài hát 'Thanh niên làm theo lời Bác' (Đoàn ca) là nhạc sĩ nào?",
+      "options": [
+        "Nhạc sĩ Hoàng Hà",
+        "Nhạc sĩ Phạm Tuyên",
+        "Nhạc sĩ Lưu Hữu Phước",
+        "Nhạc sĩ Hoàng Hòa"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 89,
+      "type": "multiple_choice",
+      "question": "Ai là họa sĩ thiết kế mẫu Huy hiệu Đoàn TNCS Hồ Chí Minh?",
+      "options": [
+        "Họa sĩ Huỳnh Văn Thuận",
+        "Họa sĩ Tô Ngọc Vân",
+        "Họa sĩ Diệp Minh Châu",
+        "Họa sĩ Bùi Xuân Phái"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 90,
+      "type": "multiple_choice",
+      "question": "Hình ảnh trung tâm nổi bật trên Huy hiệu Đoàn TNCS Hồ Chí Minh là gì?",
+      "options": [
+        "Ngọn đuốc rực cháy",
+        "Bàn tay cầm cờ Tổ quốc tiến lên",
+        "Bông sen vàng năm cánh",
+        "Quyển sách mở và bông lúa"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 91,
+      "type": "multiple_choice",
+      "question": "Tháng Thanh niên hằng năm tại Việt Nam được tổ chức vào tháng nào?",
+      "options": [
+        "Tháng 1",
+        "Tháng 5",
+        "Tháng 3",
+        "Tháng 9"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 92,
+      "type": "multiple_choice",
+      "question": "Theo Luật Thanh niên năm 2020, thanh niên Việt Nam là công dân Việt Nam trong độ tuổi nào?",
+      "options": [
+        "Từ đủ 15 đến 30 tuổi",
+        "Từ đủ 16 đến 35 tuổi",
+        "Từ đủ 18 đến 30 tuổi",
+        "Từ đủ 16 đến 30 tuổi"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 93,
+      "type": "multiple_choice",
+      "question": "Cơ quan lãnh đạo cao nhất của Đoàn TNCS Hồ Chí Minh là cơ quan nào?",
+      "options": [
+        "Đại hội đại biểu toàn quốc của Đoàn",
+        "Ban Chấp hành Trung ương Đoàn",
+        "Ban Bí thư Trung ương Đoàn",
+        "Hội nghị cán bộ Đoàn toàn quốc"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 94,
+      "type": "multiple_choice",
+      "question": "Tổ chức cơ sở của Đoàn TNCS Hồ Chí Minh gồm những đơn vị nào?",
+      "options": [
+        "Chi đoàn và Phân đoàn",
+        "Đoàn cơ sở và Chi đoàn cơ sở",
+        "Đoàn cấp xã và Đoàn trường học",
+        "Liên chi đoàn và Chi đoàn"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 95,
+      "type": "multiple_choice",
+      "question": "Nguyên tắc tổ chức và hoạt động cơ bản của Đoàn TNCS Hồ Chí Minh là gì?",
+      "options": [
+        "Tự nguyện và đồng thuận",
+        "Phân quyền tuyệt đối",
+        "Tập trung dân chủ",
+        "Tự quản cơ sở"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 96,
+      "type": "multiple_choice",
+      "question": "Cơ quan ngôn luận của Trung ương Đoàn TNCS Hồ Chí Minh là tờ báo nào?",
+      "options": [
+        "Báo Tuổi Trẻ",
+        "Báo Thanh Niên",
+        "Báo Nhi Đồng",
+        "Báo Tiền Phong"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 97,
+      "type": "multiple_choice",
+      "question": "Báo Tuổi Trẻ là cơ quan ngôn luận của tổ chức Đoàn nào?",
+      "options": [
+        "Thành Đoàn TP. Hồ Chí Minh",
+        "Trung ương Đoàn TNCS Hồ Chí Minh",
+        "Hội Liên hiệp Thanh niên Việt Nam",
+        "Hội Sinh viên Việt Nam"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 98,
+      "type": "multiple_choice",
+      "question": "Đội Thiếu niên Tiền phong Hồ Chí Minh được thành lập vào ngày, tháng, năm nào?",
+      "options": [
+        "26/03/1931",
+        "15/05/1941",
+        "19/05/1941",
+        "01/06/1941"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 99,
+      "type": "multiple_choice",
+      "question": "Đội trưởng đầu tiên của Đội Nhi đồng Cứu quốc (tiền thân Đội TNTP Hồ Chí Minh) là ai?",
+      "options": [
+        "Lý Tự Trọng",
+        "Vừ A Dính",
+        "Kim Đồng (Nông Văn Dền)",
+        "Nguyễn Bá Ngọc"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 100,
+      "type": "multiple_choice",
+      "question": "Hội Liên hiệp Thanh niên Việt Nam lấy ngày nào hằng năm làm Ngày truyền thống của Hội?",
+      "options": [
+        "Ngày 09/01",
+        "Ngày 26/03",
+        "Ngày 19/05",
+        "Ngày 15/10"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 101,
+      "type": "multiple_choice",
+      "question": "Bài hát chính thức của Hội Liên hiệp Thanh niên Việt Nam là ca khúc nào?",
+      "options": [
+        "Lên đàng",
+        "Thanh niên làm theo lời Bác",
+        "Khát vọng tuổi trẻ",
+        "Tiến bước dưới cờ Đoàn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 102,
+      "type": "multiple_choice",
+      "question": "Giải thưởng cao quý của Trung ương Đoàn trao cho cán bộ Đoàn cơ sở tiêu biểu toàn quốc là gì?",
+      "options": [
+        "Giải thưởng Kim Đồng",
+        "Giải thưởng Lý Tự Trọng",
+        "Giải thưởng Quả Cầu Vàng",
+        "Giải thưởng Lương Định Của"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 103,
+      "type": "multiple_choice",
+      "question": "Giải thưởng khoa học công nghệ dành cho thanh niên Việt Nam xuất sắc (dưới 35 tuổi) của TW Đoàn là gì?",
+      "options": [
+        "Giải thưởng Sao Đỏ",
+        "Giải thưởng Lương Định Của",
+        "Giải thưởng Quả Cầu Vàng",
+        "Giải thưởng Sao Tháng Giêng"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 104,
+      "type": "multiple_choice",
+      "question": "Giải thưởng dành cho sinh viên, cán bộ Hội Sinh viên Việt Nam xuất sắc mang tên gì?",
+      "options": [
+        "Giải thưởng Lý Tự Trọng",
+        "Giải thưởng Kim Đồng",
+        "Giải thưởng Quả Cầu Vàng",
+        "Giải thưởng Sao Tháng Giêng"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 105,
+      "type": "multiple_choice",
+      "question": "Giải thưởng của Thành Đoàn TP.HCM vinh danh cán bộ, công chức, viên chức trẻ tiêu biểu mang tên gì?",
+      "options": [
+        "Cán bộ, công chức, viên chức trẻ, giỏi, thân thiện",
+        "Giải thưởng Nguyễn Văn Trỗi",
+        "Giải thưởng Hồ Hảo Hớn",
+        "Giải thưởng Trần Văn Ơn"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 106,
+      "type": "multiple_choice",
+      "question": "Giải thưởng cao quý của Thành Đoàn TP.HCM trao cho các mô hình, giải pháp công tác Đoàn xuất sắc là gì?",
+      "options": [
+        "Giải thưởng Quả Cầu Vàng",
+        "Giải thưởng Hồ Hảo Hớn",
+        "Giải thưởng Sao Đỏ",
+        "Giải thưởng Lương Định Của"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 107,
+      "type": "multiple_choice",
+      "question": "Trong 4 chiến dịch tình nguyện hè của TP.HCM, chiến dịch nào dành cho thanh niên công nhân, công chức trẻ?",
+      "options": [
+        "Chiến dịch Mùa Hè Xanh",
+        "Chiến dịch Hoa Phượng Đỏ",
+        "Chiến dịch Kỳ Nghỉ Hồng",
+        "Chiến dịch Hành Quân Xanh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 108,
+      "type": "multiple_choice",
+      "question": "Trong 4 chiến dịch tình nguyện hè của TP.HCM, chiến dịch nào dành cho thanh niên lực lượng vũ trang?",
+      "options": [
+        "Chiến dịch Mùa Hè Xanh",
+        "Chiến dịch Hoa Phượng Đỏ",
+        "Chiến dịch Kỳ Nghỉ Hồng",
+        "Chiến dịch Hành Quân Xanh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 109,
+      "type": "multiple_choice",
+      "question": "Chương trình hỗ trợ thí sinh và người nhà trong kỳ thi tốt nghiệp THPT, tuyển sinh lớp 10 của Đoàn tên gì?",
+      "options": [
+        "Tiếp sức mùa thi",
+        "Tiếp sức đến trường",
+        "Cùng bạn đến trường",
+        "Áo xanh đồng hành"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 110,
+      "type": "multiple_choice",
+      "question": "Phong trào 'Ba sẵn sàng' trong kháng chiến chống Mỹ được phát động đầu tiên từ tuổi trẻ địa phương nào?",
+      "options": [
+        "TP. Hồ Chí Minh",
+        "Thủ đô Hà Nội",
+        "Tỉnh Nghệ An",
+        "TP. Hải Phòng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 111,
+      "type": "multiple_choice",
+      "question": "Phong trào 'Năm xung phong' của tuổi trẻ miền Nam trong kháng chiến chống Mỹ ra đời năm nào?",
+      "options": [
+        "1960",
+        "1964",
+        "1965",
+        "1968"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 112,
+      "type": "multiple_choice",
+      "question": "Nữ Anh hùng lực lượng vũ trang Võ Thị Sáu quê ở tỉnh nào trước khi sáp nhập vào TP.HCM năm 2025?",
+      "options": [
+        "Tỉnh Đồng Nai",
+        "Tỉnh Bình Dương",
+        "Tỉnh Tây Ninh",
+        "Tỉnh Bà Rịa – Vũng Tàu"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 113,
+      "type": "multiple_choice",
+      "question": "Anh hùng liệt sĩ Nguyễn Văn Trỗi hy sinh ngày 15/10/1964 tại nhà lao nào ở Sài Gòn?",
+      "options": [
+        "Khám Chí Hòa",
+        "Nhà tù Côn Đảo",
+        "Khám Lớn Sài Gòn",
+        "Nhà lao Gia Định"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 114,
+      "type": "multiple_choice",
+      "question": "Ba phong trào hành động của Đoàn gồm Thanh niên tình nguyện, Tuổi trẻ sáng tạo và gì?",
+      "options": [
+        "Tuổi trẻ khởi nghiệp",
+        "Tuổi trẻ xung kích bảo vệ Tổ quốc",
+        "Tuổi trẻ hội nhập quốc tế",
+        "Tuổi trẻ chuyển đổi số"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 115,
+      "type": "multiple_choice",
+      "question": "Ba chương trình đồng hành với thanh niên gồm: học tập, khởi nghiệp lập nghiệp và gì?",
+      "options": [
+        "Du lịch trải nghiệm",
+        "Giao lưu quốc tế",
+        "Rèn luyện kỹ năng cuộc sống, nâng cao thể chất, tinh thần",
+        "Kinh doanh trực tuyến"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 116,
+      "type": "multiple_choice",
+      "question": "Ứng dụng di động chính thức do Trung ương Đoàn xây dựng quản lý đoàn viên và phong trào là gì?",
+      "options": [
+        "Công dân số",
+        "VNeID",
+        "Sổ tay Đảng viên",
+        "Thanh niên Việt Nam"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 117,
+      "type": "multiple_choice",
+      "question": "Hoạt động thường xuyên của đoàn viên vào cuối tuần nhằm bảo vệ môi trường, xóa điểm đen rác thải gọi là gì?",
+      "options": [
+        "Ngày Chủ nhật xanh",
+        "Ngày Thứ Hai không rác",
+        "Ngày Rừng xanh",
+        "Ngày Môi trường học đường"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 118,
+      "type": "multiple_choice",
+      "question": "Trong nghi thức Đoàn, khi chào cờ Đoàn TNCS Hồ Chí Minh, đoàn viên thực hiện động tác nào?",
+      "options": [
+        "Giơ tay chào kiểu Đội viên",
+        "Đứng nghiêm, mắt hướng về Quốc kỳ và cờ Đoàn",
+        "Đặt tay phải lên ngực trái",
+        "Nắm chặt tay giơ ngang vai"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 119,
+      "type": "multiple_choice",
+      "question": "Chương trình học tập lý luận chính trị cơ bản dành cho đoàn viên gồm mấy bài học?",
+      "options": [
+        "02 bài học",
+        "03 bài học",
+        "04 bài học",
+        "06 bài học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 120,
+      "type": "multiple_choice",
+      "question": "Trào lưu tình nguyện hằng ngày do Thành Đoàn TP.HCM lan tỏa mạnh mẽ năm 2026 trên mạng xã hội là gì?",
+      "options": [
+        "Mỗi ngày một trang sách",
+        "Chụp ảnh xanh",
+        "Tuổi trẻ khởi nghiệp",
+        "Ngày làm việc tốt và Sống xanh"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 121,
+      "type": "multiple_choice",
+      "question": "Chiến thắng Điện Biên Phủ 'lừng lẫy năm châu, chấn động địa cầu' diễn ra vào ngày, tháng, năm nào?",
+      "options": [
+        "07/5/1954",
+        "19/5/1954",
+        "20/7/1954",
+        "10/10/1954"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 122,
+      "type": "multiple_choice",
+      "question": "Chiến dịch mở màn cho cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 là chiến dịch nào?",
+      "options": [
+        "Chiến dịch Huế – Đà Nẵng",
+        "Chiến dịch Tây Nguyên",
+        "Chiến dịch Hồ Chí Minh",
+        "Chiến dịch Đường 14 – Phước Long"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 123,
+      "type": "multiple_choice",
+      "question": "Phương châm tác chiến nổi tiếng trong Chiến dịch Hồ Chí Minh lịch sử (4/1975) là gì?",
+      "options": [
+        "Đánh chắc, tiến chắc",
+        "Đánh nhanh, thắng nhanh",
+        "Thần tốc, táo bạo, bất ngờ, chắc thắng",
+        "Tích cực, chủ động, cơ động, linh hoạt"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 124,
+      "type": "multiple_choice",
+      "question": "Người chiến sĩ cắm lá cờ giải phóng đầu tiên trên nóc Dinh Độc Lập trưa 30/4/1975 là ai?",
+      "options": [
+        "Vũ Đăng Toàn",
+        "Ngô Sỹ Nguyên",
+        "Nguyễn Văn Tập",
+        "Bùi Quang Thận"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 125,
+      "type": "multiple_choice",
+      "question": "Hai chiếc xe tăng mang số hiệu nào đã húc đổ cổng Dinh Độc Lập trưa 30/4/1975?",
+      "options": [
+        "Xe tăng 390 và 843",
+        "Xe tăng 380 và 844",
+        "Xe tăng 390 và 845",
+        "Xe tăng 395 và 843"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 126,
+      "type": "multiple_choice",
+      "question": "Thành phố Sài Gòn – Gia Định chính thức được Quốc hội đổi tên thành TP. Hồ Chí Minh vào ngày nào?",
+      "options": [
+        "30/4/1975",
+        "02/7/1976",
+        "02/9/1975",
+        "19/5/1976"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 127,
+      "type": "multiple_choice",
+      "question": "Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội thông qua năm nào?",
+      "options": [
+        "1945",
+        "1950",
+        "1946",
+        "1959"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 128,
+      "type": "multiple_choice",
+      "question": "Ngày Pháp luật nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức vào ngày nào hằng năm?",
+      "options": [
+        "Ngày 02/9",
+        "Ngày 10/10",
+        "Ngày 06/01",
+        "Ngày 09/11"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 129,
+      "type": "multiple_choice",
+      "question": "Câu nói nổi tiếng 'Còn cái lai quần cũng đánh' là của nữ Anh hùng lực lượng vũ trang nào?",
+      "options": [
+        "Nguyễn Thị Út (Út Tịch)",
+        "Nguyễn Thị Định",
+        "Nguyễn Thị Minh Khai",
+        "Lê Thị Hồng Gấm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 130,
+      "type": "multiple_choice",
+      "question": "Biệt danh 'Đất thép thành đồng' được tuyên dương cho vùng đất lịch sử nào của TP. Hồ Chí Minh?",
+      "options": [
+        "Cần Giờ",
+        "Củ Chi",
+        "Bình Chánh",
+        "Nhà Bè"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 131,
+      "type": "multiple_choice",
+      "question": "Khu Dự trữ Sinh quyển Thế giới đầu tiên tại Việt Nam được UNESCO công nhận năm 2000 nằm ở đâu?",
+      "options": [
+        "Vườn quốc gia Cát Tiên",
+        "Vườn quốc gia Cúc Phương",
+        "Rừng ngập mặn Cần Giờ (TP.HCM)",
+        "Vườn quốc gia Tràm Chim"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 132,
+      "type": "multiple_choice",
+      "question": "Chiến khu Rừng Sác tại Cần Giờ là căn cứ địa anh hùng của đơn vị đặc công nổi tiếng nào?",
+      "options": [
+        "Trung đoàn Gia Định",
+        "Biệt động Sài Gòn",
+        "Tiểu đoàn Quyết Thắng",
+        "Đoàn 10 Đặc công Rừng Sác"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 133,
+      "type": "multiple_choice",
+      "question": "Khu di tích lịch sử Ngã Ba Giồng nổi tiếng với cuộc Khởi nghĩa Nam Kỳ (1940) nằm ở khu vực nào TP.HCM?",
+      "options": [
+        "Hóc Môn",
+        "Cần Giờ",
+        "Củ Chi",
+        "Nhà Bè"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 134,
+      "type": "multiple_choice",
+      "question": "Khu di tích lịch sử Láng Le – Bàu Cò (trận càn năm 1948) gắn với truyền thống anh hùng của vùng nào TP.HCM?",
+      "options": [
+        "Củ Chi",
+        "Bình Chánh",
+        "Cần Giờ",
+        "Thủ Đức"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 135,
+      "type": "multiple_choice",
+      "question": "Di tích lịch sử cấp quốc gia 'Bến Nhà Rồng' nay là trụ sở của bảo tàng nào tại TP. Hồ Chí Minh?",
+      "options": [
+        "Bảo tàng Lịch sử TP.HCM",
+        "Bảo tàng Chứng tích Chiến tranh",
+        "Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM",
+        "Bảo tàng Thành phố Hồ Chí Minh"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 136,
+      "type": "multiple_choice",
+      "question": "Nghệ thuật âm nhạc truyền thống nào của Nam Bộ được UNESCO ghi danh Di sản văn hóa phi vật thể năm 2013?",
+      "options": [
+        "Nhã nhạc cung đình Huế",
+        "Quan họ Bắc Ninh",
+        "Ca trù",
+        "Đờn ca tài tử Nam Bộ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 137,
+      "type": "multiple_choice",
+      "question": "Ba tiêu chí cốt lõi của mô hình xây dựng 'Trường học hạnh phúc' là gì?",
+      "options": [
+        "Yêu thương – An toàn – Tôn trọng",
+        "Kỷ cương – Sáng tạo – Hội nhập",
+        "Trí tuệ – Thể lực – Thẩm mỹ",
+        "Hiện đại – Năng động – Hiệu quả"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 138,
+      "type": "multiple_choice",
+      "question": "Theo Bộ tiêu chí 'Trường học hạnh phúc' của TP.HCM, yếu tố nào được đặt ở vị trí trung tâm?",
+      "options": [
+        "Thành tích điểm số",
+        "Người học (học sinh)",
+        "Cơ sở vật chất",
+        "Số lượng giải thưởng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 139,
+      "type": "multiple_choice",
+      "question": "Hành vi quay clip, đăng tải hình ảnh chế giễu bạn học lên mạng xã hội thuộc loại vi phạm nào?",
+      "options": [
+        "Vi phạm quy định đồng phục",
+        "Tranh luận học thuật",
+        "Bạo lực học đường trên không gian mạng",
+        "Giao lưu kết bạn trực tuyến"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 140,
+      "type": "multiple_choice",
+      "question": "Khi chứng kiến bạn học có dấu hiệu bị bắt nạt, cách ứng xử đúng đắn nhất của học sinh là gì?",
+      "options": [
+        "Quay video đăng lên mạng xã hội",
+        "Im lặng bỏ đi để tránh liên lụy",
+        "Cổ vũ cho hai bên tự giải quyết",
+        "Can ngăn an toàn và báo ngay thầy cô, nhà trường"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 141,
+      "type": "multiple_choice",
+      "question": "Khi gặp thông tin giật gân, chưa kiểm chứng trên mạng xã hội, học sinh cần ứng xử như thế nào?",
+      "options": [
+        "Kiểm chứng từ nguồn chính thống trước khi tin hoặc chia sẻ",
+        "Chia sẻ ngay để cảnh báo rộng rãi cho bạn bè",
+        "Bình luận công kích người đăng tải thông tin",
+        "Sao chép và đăng lại lên nhiều hội nhóm khác"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 142,
+      "type": "multiple_choice",
+      "question": "Mật khẩu tài khoản cá nhân trực tuyến được xem là mạnh khi đáp ứng yêu cầu nào sau đây?",
+      "options": [
+        "Chỉ dùng ngày tháng năm sinh cho dễ nhớ",
+        "Đủ dài, kết hợp chữ hoa, chữ thường, số và ký tự đặc biệt",
+        "Đặt trùng tên đăng nhập và chia sẻ cho bạn thân",
+        "Sử dụng cùng một mật khẩu ngắn cho mọi tài khoản"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 143,
+      "type": "multiple_choice",
+      "question": "Chiêu thức lừa đảo qua mạng bằng cách giả mạo cơ quan công an, thầy cô gọi video dùng AI gọi là gì?",
+      "options": [
+        "Spam email",
+        "Quảng cáo trực tuyến",
+        "Lừa đảo Deepfake",
+        "Cập nhật phần mềm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 144,
+      "type": "multiple_choice",
+      "question": "Khi sử dụng công cụ Trí tuệ nhân tạo (AI) trong học tập, nguyên tắc trung thực học thuật yêu cầu điều gì?",
+      "options": [
+        "Sao chép nguyên văn bài làm của AI để nộp",
+        "Nhờ AI làm thay toàn bộ bài kiểm tra",
+        "Che giấu việc tham khảo dữ liệu từ AI",
+        "Dùng AI hỗ trợ gợi ý, tự kiểm chứng và chịu trách nhiệm nội dung"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 145,
+      "type": "multiple_choice",
+      "question": "Ngày Chuyển đổi số quốc gia của Việt Nam được tổ chức vào ngày nào hằng năm?",
+      "options": [
+        "Ngày 10/10",
+        "Ngày 09/01",
+        "Ngày 19/5",
+        "Ngày 20/11"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 146,
+      "type": "multiple_choice",
+      "question": "Ứng dụng định danh điện tử quốc gia do Bộ Công an phát triển tại Việt Nam có tên là gì?",
+      "options": [
+        "PC-Covid",
+        "VNeID",
+        "eTax Mobile",
+        "VssID"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 147,
+      "type": "multiple_choice",
+      "question": "Theo Luật Trật tự, an toàn giao thông đường bộ (từ 01/01/2025), học sinh đủ 16 tuổi được lái loại xe nào?",
+      "options": [
+        "Xe mô tô trên 125 cm³",
+        "Xe ô tô con dưới 9 chỗ",
+        "Xe gắn máy có dung tích xi-lanh dưới 50 cm³",
+        "Xe mô tô phân khối lớn"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 148,
+      "type": "multiple_choice",
+      "question": "Khi điều khiển xe đạp điện hoặc xe máy điện tham gia giao thông, học sinh bắt buộc phải làm gì?",
+      "options": [
+        "Chỉ đội mũ bảo hiểm khi trời mưa",
+        "Được chở tối đa 3 người trên xe",
+        "Không cần bật đèn vào ban đêm",
+        "Đội mũ bảo hiểm cài quai đúng quy cách"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 149,
+      "type": "multiple_choice",
+      "question": "Theo Nghị quyết 173/2024/QH15 (từ năm 2025), sản phẩm nào bị cấm sản xuất, kinh doanh và sử dụng?",
+      "options": [
+        "Thuốc lá điện tử và thuốc lá nung nóng",
+        "Nước giải khát có ga",
+        "Cà phê hòa tan",
+        "Thực phẩm đóng hộp"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 150,
+      "type": "multiple_choice",
+      "question": "Nguyên tắc '3R' trong quản lý rác thải nhựa và bảo vệ môi trường gồm 03 hành động nào?",
+      "options": [
+        "Phân loại – Đốt bỏ – Chôn lấp",
+        "Tiết giảm – Tái sử dụng – Tái chế",
+        "Thu gom – Lưu trữ – Vận chuyển",
+        "Hạn chế – Cấm dùng – Thay thế"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 151,
+      "type": "multiple_choice",
+      "question": "Tại Hội nghị COP26, Việt Nam cam kết đạt mức phát thải ròng bằng '0' (Net Zero) vào năm nào?",
+      "options": [
+        "Năm 2030",
+        "Năm 2040",
+        "Năm 2050",
+        "Năm 2060"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 152,
+      "type": "multiple_choice",
+      "question": "Chiến dịch toàn cầu tắt đèn và thiết bị điện không cần thiết trong 60 phút cuối tháng 3 gọi là gì?",
+      "options": [
+        "Ngày Trái Đất",
+        "Ngày Đại dương Thế giới",
+        "Ngày Nước sạch",
+        "Giờ Trái Đất"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 153,
+      "type": "multiple_choice",
+      "question": "Ngày Môi trường Thế giới do Liên Hợp Quốc phát động hằng năm là ngày nào?",
+      "options": [
+        "Ngày 05/6",
+        "Ngày 22/4",
+        "Ngày 26/3",
+        "Ngày 15/10"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 154,
+      "type": "multiple_choice",
+      "question": "Theo Luật Bảo vệ môi trường 2020, rác thải sinh hoạt hộ gia đình bắt buộc phân loại thành mấy nhóm chính?",
+      "options": [
+        "02 nhóm",
+        "03 nhóm",
+        "04 nhóm",
+        "05 nhóm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 155,
+      "type": "multiple_choice",
+      "question": "Loại rác nào sau đây thuộc nhóm chất thải nguy hại cần thu gom riêng, không bỏ chung thùng rác thường?",
+      "options": [
+        "Vỏ trái cây",
+        "Giấy vở cũ",
+        "Pin cũ và bóng đèn huỳnh quang hỏng",
+        "Chai nhựa sạch"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 156,
+      "type": "multiple_choice",
+      "question": "Hành động nào của học sinh giúp giảm trực tiếp rác thải nhựa dùng một lần trong Hội trại 9/1?",
+      "options": [
+        "Dùng nhiều ly nhựa và ống hút nhựa",
+        "Đốt rác thải nhựa tại bãi cỏ",
+        "Xả chai nhựa bừa bãi quanh khu trại",
+        "Mang bình nước cá nhân sử dụng nhiều lần"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 157,
+      "type": "multiple_choice",
+      "question": "Đường dây nóng Quốc gia bảo vệ trẻ em hoạt động miễn phí 24/7 tại Việt Nam có số điện thoại là gì?",
+      "options": [
+        "111",
+        "113",
+        "114",
+        "115"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 158,
+      "type": "multiple_choice",
+      "question": "Số điện thoại khẩn cấp gọi lực lượng Cảnh sát Phòng cháy, chữa cháy và Cứu nạn, cứu hộ là số nào?",
+      "options": [
+        "113",
+        "114",
+        "115",
+        "111"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 159,
+      "type": "multiple_choice",
+      "question": "Khi xảy ra cháy có nhiều khói độc trong phòng kín, kỹ năng thoát nạn đúng là gì?",
+      "options": [
+        "Chạy thẳng đứng thật nhanh và hít thở sâu",
+        "Dùng thang máy di chuyển xuống tầng trệt",
+        "Cúi thấp người hoặc bò sát sàn, dùng khăn ướt che mũi miệng",
+        "Ẩn nấp trong tủ kín không báo hiệu"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 160,
+      "type": "multiple_choice",
+      "question": "Chủ đề Chiến dịch truyền thông xây dựng lối sống xanh năm 2026 của Thành Đoàn TP.HCM là gì?",
+      "options": [
+        "Thành phố xanh – Tương lai sáng",
+        "Tuổi trẻ vì môi trường",
+        "Không rác thải nhựa",
+        "Hành động nhỏ – Thay đổi lớn"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 161,
+      "type": "multiple_choice",
+      "question": "Đại hội đại biểu toàn quốc lần thứ XIV của Đảng Cộng sản Việt Nam diễn ra vào thời gian nào?",
+      "options": [
+        "Tháng 01/2026 (19–25/01/2026)",
+        "Tháng 01/2025",
+        "Tháng 05/2026",
+        "Tháng 10/2025"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 162,
+      "type": "multiple_choice",
+      "question": "Ngày bầu cử đại biểu Quốc hội khóa XVI và đại biểu HĐND các cấp nhiệm kỳ 2026 – 2031 là ngày nào?",
+      "options": [
+        "Ngày 22/05/2026",
+        "Ngày 15/03/2026",
+        "Ngày 06/01/2026",
+        "Ngày 19/05/2026"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 163,
+      "type": "multiple_choice",
+      "question": "Ngày 06/01/2026 kỷ niệm bao nhiêu năm Ngày Tổng tuyển cử đầu tiên bầu Quốc hội Việt Nam?",
+      "options": [
+        "75 năm",
+        "78 năm",
+        "80 năm",
+        "85 năm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 164,
+      "type": "multiple_choice",
+      "question": "Ngày 30/04/2025 đánh dấu mốc kỷ niệm bao nhiêu năm Ngày Giải phóng miền Nam, thống nhất đất nước?",
+      "options": [
+        "45 năm",
+        "48 năm",
+        "55 năm",
+        "50 năm"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 165,
+      "type": "multiple_choice",
+      "question": "Ngày 02/09/2025 kỷ niệm bao nhiêu năm Cách mạng Tháng Tám thành công và Quốc khánh nước ta?",
+      "options": [
+        "80 năm",
+        "75 năm",
+        "78 năm",
+        "85 năm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 166,
+      "type": "multiple_choice",
+      "question": "Ngày 02/07/2026 kỷ niệm bao nhiêu năm TP. Sài Gòn – Gia Định chính thức mang tên Chủ tịch Hồ Chí Minh?",
+      "options": [
+        "45 năm",
+        "50 năm",
+        "55 năm",
+        "40 năm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 167,
+      "type": "multiple_choice",
+      "question": "Ngày 05/06/2026 kỷ niệm bao nhiêu năm Ngày Bác Hồ ra đi tìm đường cứu nước?",
+      "options": [
+        "105 năm",
+        "110 năm",
+        "115 năm",
+        "120 năm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 168,
+      "type": "multiple_choice",
+      "question": "Ngày 28/01/2026 kỷ niệm bao nhiêu năm Ngày Bác Hồ trở về nước trực tiếp lãnh đạo cách mạng?",
+      "options": [
+        "75 năm",
+        "80 năm",
+        "90 năm",
+        "85 năm"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 169,
+      "type": "multiple_choice",
+      "question": "Ngày 15/05/2026 kỷ niệm bao nhiêu năm Ngày thành lập Đội Thiếu niên Tiền phong Hồ Chí Minh?",
+      "options": [
+        "85 năm",
+        "80 năm",
+        "82 năm",
+        "90 năm"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 170,
+      "type": "multiple_choice",
+      "question": "Ngày 15/10/2026 kỷ niệm bao nhiêu năm Ngày truyền thống Hội Liên hiệp Thanh niên Việt Nam?",
+      "options": [
+        "65 năm",
+        "70 năm",
+        "75 năm",
+        "80 năm"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 171,
+      "type": "multiple_choice",
+      "question": "Sau đợt sắp xếp đơn vị hành chính cấp tỉnh năm 2025, Việt Nam có bao nhiêu tỉnh, thành phố trực thuộc TW?",
+      "options": [
+        "63 tỉnh, thành phố",
+        "45 tỉnh, thành phố",
+        "34 tỉnh, thành phố",
+        "38 tỉnh, thành phố"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 172,
+      "type": "multiple_choice",
+      "question": "Từ năm 2025, Thành phố Hồ Chí Minh mới được hình thành trên cơ sở hợp nhất 03 địa phương nào?",
+      "options": [
+        "TP.HCM, Đồng Nai và Tây Ninh",
+        "TP.HCM, Long An và Tiền Giang",
+        "TP.HCM, Bình Dương và Đồng Nai",
+        "TP.HCM, Bình Dương và Bà Rịa – Vũng Tàu"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 173,
+      "type": "multiple_choice",
+      "question": "Mô hình chính quyền địa phương mới triển khai toàn quốc từ năm 2025 gồm mấy cấp hành chính?",
+      "options": [
+        "02 cấp (cấp tỉnh và cấp xã)",
+        "03 cấp (tỉnh, huyện, xã)",
+        "04 cấp hành chính",
+        "01 cấp duy nhất"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 174,
+      "type": "multiple_choice",
+      "question": "Trong 6 thành phố trực thuộc Trung ương sau sắp xếp năm 2025, 02 thành phố nào giữ nguyên không sáp nhập?",
+      "options": [
+        "TP.HCM và Hải Phòng",
+        "Hà Nội và Huế",
+        "Đà Nẵng và Cần Thơ",
+        "Hà Nội và TP.HCM"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 175,
+      "type": "multiple_choice",
+      "question": "Đại hội đại biểu Đảng bộ TP. Hồ Chí Minh lần thứ I (sau hợp nhất), nhiệm kỳ 2025 – 2030 diễn ra tháng nào?",
+      "options": [
+        "Tháng 06/2025",
+        "Tháng 08/2025",
+        "Tháng 10/2025",
+        "Tháng 01/2026"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 176,
+      "type": "multiple_choice",
+      "question": "Cơ cấu Chính phủ Việt Nam sau cuộc sắp xếp, tinh gọn bộ máy năm 2025 gồm bao nhiêu bộ và cơ quan ngang bộ?",
+      "options": [
+        "18 bộ và 4 cơ quan ngang bộ",
+        "16 bộ và 4 cơ quan ngang bộ",
+        "12 bộ và 3 cơ quan ngang bộ",
+        "14 bộ và 3 cơ quan ngang bộ"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 177,
+      "type": "multiple_choice",
+      "question": "Nghị quyết số 57-NQ/TW (22/12/2024) của Bộ Chính trị về đột phá phát triển lĩnh vực trọng tâm nào?",
+      "options": [
+        "Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số",
+        "Phát triển kinh tế tư nhân",
+        "Cải cách thủ tục hành chính",
+        "Phát triển nông nghiệp xanh"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 178,
+      "type": "multiple_choice",
+      "question": "Theo Nghị quyết 57-NQ/TW, mục tiêu đến năm 2030 quy mô kinh tế số Việt Nam đạt tối thiểu bao nhiêu % GDP?",
+      "options": [
+        "Tối thiểu 15% GDP",
+        "Tối thiểu 30% GDP",
+        "Tối thiểu 50% GDP",
+        "Tối thiểu 70% GDP"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 179,
+      "type": "multiple_choice",
+      "question": "Nghị quyết số 68-NQ/TW ngày 04/5/2025 của Bộ Chính trị tập trung vào lĩnh vực nào?",
+      "options": [
+        "Đột phá phát triển giáo dục và đào tạo",
+        "Hội nhập quốc tế trong tình hình mới",
+        "Phát triển kinh tế tư nhân",
+        "Phát triển văn hóa Việt Nam"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 180,
+      "type": "multiple_choice",
+      "question": "Nghị quyết số 59-NQ/TW năm 2025 của Bộ Chính trị đề ra định hướng chiến lược về lĩnh vực nào?",
+      "options": [
+        "Đổi mới xây dựng pháp luật",
+        "Phát triển kinh tế Nhà nước",
+        "Bảo vệ môi trường biển",
+        "Hội nhập quốc tế trong tình hình mới"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 181,
+      "type": "multiple_choice",
+      "question": "Nghị quyết số 66-NQ/TW năm 2025 của Bộ Chính trị tập trung đổi mới lĩnh vực nào?",
+      "options": [
+        "Công tác xây dựng và thi hành pháp luật",
+        "Phát triển y tế cơ sở",
+        "Phát triển du lịch quốc gia",
+        "Cải cách giáo dục đại học"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 182,
+      "type": "multiple_choice",
+      "question": "Nghị quyết số 71-NQ/TW ngày 22/8/2025 của Bộ Chính trị về đột phá phát triển lĩnh vực nào?",
+      "options": [
+        "Năng lượng quốc gia",
+        "Giáo dục và đào tạo",
+        "Kinh tế biển",
+        "Giao thông đường sắt"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 183,
+      "type": "multiple_choice",
+      "question": "Theo Nghị quyết 71-NQ/TW (22/8/2025), đến 2030 phấn đấu ít nhất bao nhiêu % trường phổ thông đạt chuẩn quốc gia?",
+      "options": [
+        "Ít nhất 50%",
+        "Ít nhất 65%",
+        "Ít nhất 80%",
+        "Ít nhất 95%"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 184,
+      "type": "multiple_choice",
+      "question": "Nghị quyết số 80-NQ/TW ngày 07/01/2026 của Bộ Chính trị ban hành về lĩnh vực trọng tâm nào?",
+      "options": [
+        "Phát triển kinh tế Nhà nước",
+        "Phát triển giao thông đô thị",
+        "Phát triển nông nghiệp công nghệ cao",
+        "Phát triển văn hóa Việt Nam"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 185,
+      "type": "multiple_choice",
+      "question": "Luật Nhà giáo số 73/2025/QH15 được Quốc hội thông qua năm 2025 bắt đầu có hiệu lực từ ngày nào?",
+      "options": [
+        "Ngày 01/01/2026",
+        "Ngày 05/09/2025",
+        "Ngày 20/11/2025",
+        "Ngày 01/07/2026"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 186,
+      "type": "multiple_choice",
+      "question": "Theo Nghị quyết 217/2025/QH15, chính sách miễn học phí học sinh phổ thông công lập áp dụng từ năm học nào?",
+      "options": [
+        "Năm học 2024 – 2025",
+        "Năm học 2025 – 2026",
+        "Năm học 2026 – 2027",
+        "Năm học 2027 – 2028"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 187,
+      "type": "multiple_choice",
+      "question": "Theo Luật Nhà giáo 2025, lương nhà giáo trong cơ sở giáo dục công lập được xếp ở mức nào?",
+      "options": [
+        "Mức trung bình hành chính sự nghiệp",
+        "Bằng lương công chức hành chính",
+        "Xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp",
+        "Áp dụng riêng cho bậc đại học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 188,
+      "type": "multiple_choice",
+      "question": "Tuyến đường sắt đô thị Metro số 1 TP.HCM (Bến Thành – Suối Tiên) chính thức vận hành thương mại từ ngày nào?",
+      "options": [
+        "02/09/2024",
+        "30/04/2025",
+        "01/01/2025",
+        "22/12/2024"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 189,
+      "type": "multiple_choice",
+      "question": "Tuyến Metro số 1 TP. Hồ Chí Minh (Bến Thành – Suối Tiên) có tổng cộng bao nhiêu nhà ga?",
+      "options": [
+        "14 nhà ga (3 ngầm, 11 trên cao)",
+        "10 nhà ga (2 ngầm, 8 trên cao)",
+        "12 nhà ga (4 ngầm, 8 trên cao)",
+        "16 nhà ga (3 ngầm, 13 trên cao)"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 190,
+      "type": "multiple_choice",
+      "question": "Tháng 10/2025, Thủ đô Hà Nội là nơi tổ chức Lễ mở ký điều ước quốc tế quan trọng nào của Liên Hợp Quốc?",
+      "options": [
+        "Công ước về Biến đổi khí hậu",
+        "Công ước Liên Hợp Quốc về chống tội phạm mạng",
+        "Công ước về Luật Biển",
+        "Công ước về Quyền trẻ em"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 191,
+      "type": "multiple_choice",
+      "question": "Phong trào phổ cập kỹ năng số cho toàn dân do tuổi trẻ cả nước xung kích triển khai từ năm 2025 mang tên gì?",
+      "options": [
+        "Bình dân học vụ mới",
+        "Tuổi trẻ học công nghệ",
+        "Bình dân học vụ số",
+        "Mỗi công dân một tài khoản"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 192,
+      "type": "multiple_choice",
+      "question": "Năm 2025, quy mô nền kinh tế (GDP) của Việt Nam lần đầu tiên vượt qua cột mốc lịch sử nào?",
+      "options": [
+        "Vượt mốc 300 tỷ USD",
+        "Vượt mốc 400 tỷ USD",
+        "Vượt mốc 450 tỷ USD",
+        "Vượt mốc 500 tỷ USD"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 193,
+      "type": "multiple_choice",
+      "question": "Tuyến cáp quang biển quốc tế đầu tiên do doanh nghiệp Việt làm chủ (khởi công 11/2026) nối 3 nước nào?",
+      "options": [
+        "Việt Nam – Thái Lan – Singapore",
+        "Việt Nam – Nhật Bản – Hàn Quốc",
+        "Việt Nam – Lào – Campuchia",
+        "Việt Nam – Trung Quốc – Malaysia"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 194,
+      "type": "multiple_choice",
+      "question": "Doanh nghiệp viễn thông nào của Việt Nam chủ trì khởi xướng tuyến cáp quang biển quốc tế VTS (11/2026)?",
+      "options": [
+        "VNPT",
+        "Viettel",
+        "FPT Telecom",
+        "MobiFone"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 195,
+      "type": "multiple_choice",
+      "question": "Năm 2026, UBND TP.HCM ban hành chương trình KHCN giai đoạn 2026 – 2030 tập trung cho hai mũi nhọn nào?",
+      "options": [
+        "Dệt may và da giày",
+        "Nông nghiệp và thủy sản",
+        "Trí tuệ nhân tạo (AI) và bán dẫn",
+        "Khai khoáng và luyện kim"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 196,
+      "type": "multiple_choice",
+      "question": "Danh hiệu cao quý do Thành Đoàn TP.HCM tuyên dương vào đầu năm mới nhằm vinh danh thanh niên xuất sắc là gì?",
+      "options": [
+        "Gương mặt trẻ Việt Nam tiêu biểu",
+        "Thanh niên tiên tiến làm theo lời Bác",
+        "Sinh viên 5 tốt TP.HCM",
+        "Công dân trẻ tiêu biểu TP.HCM"
+      ],
+      "answer": 3
+    },
+    {
+      "id": 197,
+      "type": "multiple_choice",
+      "question": "Tại Giải vô địch bóng đá Đông Nam Á (ASEAN Cup) 2026, Đội tuyển Việt Nam thắng đội nào ở chung kết để vô địch?",
+      "options": [
+        "Thái Lan",
+        "Indonesia",
+        "Malaysia",
+        "Singapore"
+      ],
+      "answer": 0
+    },
+    {
+      "id": 198,
+      "type": "multiple_choice",
+      "question": "Tầm nhìn đến năm 2045 của Nghị quyết Đại hội Đảng bộ TP.HCM lần thứ I phấn đấu đưa TP.HCM vào nhóm nào?",
+      "options": [
+        "Nhóm 200 đô thị phát triển châu Á",
+        "Nhóm 100 thành phố tốt nhất thế giới",
+        "Nhóm 150 trung tâm thương mại toàn cầu",
+        "Nhóm 50 thành phố công nghiệp nặng"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 199,
+      "type": "multiple_choice",
+      "question": "Năm 2026, Việt Nam triển khai Đề án thu hút, trọng dụng nhà khoa học trẻ Việt Nam xuất sắc toàn cầu giai đoạn nào?",
+      "options": [
+        "Giai đoạn 2025 – 2030",
+        "Giai đoạn 2026 – 2030",
+        "Giai đoạn 2027 – 2035",
+        "Giai đoạn 2030 – 2045"
+      ],
+      "answer": 2
+    },
+    {
+      "id": 200,
+      "type": "multiple_choice",
+      "question": "Cuộc thi sáng tạo công nghệ dành cho học sinh phổ thông toàn quốc do Trung ương Đoàn tổ chức hằng năm tên là gì?",
+      "options": [
+        "Đường lên đỉnh Olympia",
+        "Học sinh với ý tưởng khởi nghiệp",
+        "Sáng tạo Robocon",
+        "Hội thi Tin học trẻ toàn quốc"
+      ],
+      "answer": 3
+    }
+  ]
+}

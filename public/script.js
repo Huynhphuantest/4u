@@ -9,7 +9,8 @@ const TABS = [
   { id: "bio", icon: "microbiology", name: "Sinh Học" },
   { id: "gdkt", icon: "balance", name: "GDKT-PL" },
   { id: "chem", icon: "experiment", name: "Hóa Học" },
-  { id: "phys", icon: "emoji_objects", name: "Vật Lý" }
+  { id: "phys", icon: "emoji_objects", name: "Vật Lý" },
+  { id: "misc", icon: "more_horiz", name: "Khác" }
 ];
 const TAB_ELEMENTS = [];
 

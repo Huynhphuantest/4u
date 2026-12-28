@@ -1,486 +1,670 @@
-[
-Marker: PART I: USE OF ENGLISH 
-1.	Rapid ______ in major Vietnamese cities has created thousands of jobs, yet it also puts heavy pressure on public transport and water supplies.
-A. qualification	B. supervision	C. urbanisation	D. globalisation
-2.	Working as a paediatric nurse is emotionally demanding, but helping sick children recover makes the job deeply ______.
-A. rewarding	B. unpaid	C. casual	D. repetitive
-3.	Despite facing extreme hardship during the war, the young doctor ______ his entire life to treating wounded soldiers in field hospitals.
-A. adopted	B. admired	C. bonded	D. devoted
-4.	Finding ______ housing near the city centre has become increasingly difficult for young graduates earning entry-level salaries.
-A. colonial	B. affordable	C. rural	D. unreliable
-5.	Many recent graduates avoid traditional ______ office jobs because they prefer flexible schedules and remote work options.
-A. nine-to-five	B. on-the-job	C. high-rise	D. single-use
-6.	To ease traffic congestion during rush hour, the municipal government plans to invest heavily in modernising public ______.
-A. vacancies	B. footsteps	C. infrastructure	D. salaries
-7.	International students often experience ______ during their first few months abroad when local customs differ sharply from their own.
-A. carbon footprint	B. tug of war	C. rush hour	D. culture shock
-8.	Besides a competitive monthly salary, the tech firm offers attractive ______ such as health insurance, gym memberships, and annual travel vouchers.
-A. shifts	B. perks	C. wages	D. slums
-9.	Every year, thousands of rural residents migrate to megacities in order to ______ better employment opportunities and higher living standards.
-A. seek	B. expand	C. supervise	D. decompose
-10.	Because I have evening classes three days a week, I had to turn down the store manager's offer to work night ______.
-A. bonuses	B. applications	C. shifts	D. references
-11.	Remember to ______ plastic food containers thoroughly before placing them in the recycling bin so they do not contaminate paper waste.
-A. drop out of	B. keep up with	C. put up with	D. rinse out
-12.	Over the last two decades, dozens of ______ apartment blocks have replaced old two-storey houses along the riverbank.
-A. unpaid	B. high-rise	C. flexible	D. leftover
-13.	Factory workers who agree to work ______ during peak export months are paid 150 percent of their regular hourly rate.
-A. overtime	B. vacancy	C. commute	D. footstep
-14.	Living in a densely populated neighbourhood means residents frequently have to ______ construction noise and crowded pavements.
-A. carry out	B. take after	C. put up with	D. look down on
-15.	Our company currently has two ______ in the marketing department for creative candidates fluent in English.
-A. proportions	B. qualifications	C. residences	D. vacancies
-16.	Steve Jobs ______ university after just one semester, yet he went on to co-found one of the world's most influential technology companies.
-A. passed away	B. dropped out of	C. worked out	D. sorted out
-17.	Fresh graduates do not need prior experience for this trainee role because the hotel provides comprehensive ______ training.
-A. nine-to-five	B. high-rise	C. on-the-job	D. single-use
-18.	A ______ public bus network with punctual departures is essential to persuade city commuters to leave their private motorbikes at home.
-A. reliable	B. casual	C. stressful	D. visionary
-19.	In a fast-moving digital economy, employees must attend regular workshops to ______ rapid changes in workplace software.
-A. interfere with	B. get on with	C. run out of	D. keep up with
-20.	Cultural ______ enriches urban neighbourhoods by bringing together diverse festivals, languages, and culinary traditions.
-A. unemployment	B. diversity	C. landfill	D. concern
-21.	The ______ of people living in urban areas worldwide is projected to surpass 68 percent by 2050.
-A. proportion	B. bonus	C. origin	D. salary
-22.	Minh decided to follow in his mother's ______ and pursue a career in civil engineering after graduating from high school.
-A. vacancies	B. shifts	C. footsteps	D. perks
-23.	Part-time work during university can provide valuable income, provided that it does not ______ your academic performance.
-A. look after	B. interfere with	C. apply for	D. rely on
-24.	Unplanned urban sprawl often leads to the growth of overcrowded ______ on the outskirts of megacities, where basic sanitation is lacking.
-A. containers	B. festivities	C. skyscrapers	D. slums
-25.	Choosing public transit and turning leftover vegetables into garden ______ are practical ways to shrink your household's carbon footprint.
-A. compost	B. cuisine	C. wage	D. housing
-26.	When applying for an internship, remember to include only work experience and certificates that are ______ to the position.
-A. colonial	B. affordable	C. relevant	D. gradual
-27.	Commuters heading into District 1 often spend more than an hour stuck in a severe ______ during the morning rush hour.
-A. leisure activity	B. application letter	C. bamboo dancing	D. traffic jam
-28.	Because Ms. Hoa is responsible for ______ a team of fifteen customer-service representatives, she needs strong communication and leadership skills.
-A. commuting	B. supervising	C. modernising	D. emigrating
-29.	Many supermarkets have replaced disposable plastic bags with ______ cloth totes to reduce waste ending up in landfills.
-A. demanding	B. challenging	C. reusable	D. stressful
-30.	City planners are expressing growing ______ about air quality as the number of private vehicles continues to climb every year.
-A. concern	B. trend	C. bond	D. perk
-1.	Over the past decade, the skyline of Thu Duc City ______ beyond recognition with new metro lines and residential towers.
-A. changed	B. has changed	C. was changing	D. changes
-2.	______ the software engineering role offers a generous salary, many applicants hesitate because of the frequent late-night deadlines.
-A. Because	B. Therefore	C. Moreover	D. Although
-3.	The more crowded the inner city becomes, ______ housing prices rise for young working families.
-A. the higher	B. the highest	C. higher	D. more high
-4.	While the young inventor ______ an affordable water filter in his garage, a local investor offered to fund his research.
-A. tested	B. has tested	C. was testing	D. tests
-5.	You should proofread your application letter carefully ______ you do not leave a poor impression on the hiring manager.
-A. whereas	B. in spite of	C. because of	D. so that
-6.	This is the first time our provincial capital ______ an elevated urban railway system to ease rush-hour congestion.
-A. built	B. has built	C. builds	D. was building
-7.	Remote work saves commuters hours of travel every week; ______, some employees struggle to separate their personal life from work.
-A. however	B. therefore	C. moreover	D. consequently
-8.	Traditional Vietnamese cuisine, such as pho and banh mi, has gained remarkable popularity across ______ United States and Europe.
-A. a	B. an	C. the	D. Ø (no article)
-9.	As more rural workers move to industrial zones, traffic congestion in suburban areas is getting ______.
-A. bad and bad	B. worse and worse	C. worst and worst	D. more and more bad
-10.	Neither the team leader ______ the junior interns expected the product launch to attract so many international clients.
-A. or	B. and	C. but	D. nor
-11.	The local government ______ three new public parks since the urban greening master plan was approved in 2022.
-A. has opened	B. opened	C. opens	D. had opened
-12.	To achieve true green living, city dwellers must care deeply ______ how their daily shopping habits affect the environment.
-A. with	B. on	C. about	D. at
-13.	Minh worked as a part-time barista throughout his first year of college ______ gain customer-service experience.
-A. so that	B. because	C. even though	D. in order to
-14.	The ______ you prepare for a job interview, the more confident you will sound when answering tricky questions.
-A. most thoroughly	B. more thoroughly	C. thoroughly	D. as thoroughly
-15.	Not only ______ a competitive monthly wage, but the company also provides paid leave for professional training courses.
-A. does the job offer	B. the job offers	C. offers the job	D. did the job offered
-16.	The city council banned single-use plastic cups at all public festivals, ______ has dramatically reduced street litter.
-A. that	B. what	C. who	D. which
-17.	______ have so many young professionals relocated to coastal satellite cities in search of a quieter lifestyle.
-A. Recently	B. Never before	C. Since last year	D. For five years
-18.	Lan enjoys working collaboratively in a lively open-plan office, ______ her twin sister prefers quiet, independent tasks at home.
-A. because	B. therefore	C. whereas	D. so
-19.	Urban living is becoming ______ expensive for low-income families due to rising rents and utility bills.
-A. more and more	B. most and most	C. much and much	D. the more and more
-20.	______ his lack of formal management experience, Khoa was promoted to shift supervisor thanks to his reliability and strong work ethic.
-A. Although	B. Because	C. Whereas	D. Despite
-21.	Every spring, ______ cultural exchange festival is held in the square to celebrate the heritage of ethnic groups living in the city.
-A. the	B. an	C. a	D. Ø (no article)
-22.	How many affordable housing units ______ in this district since the municipal redevelopment programme began?
-A. were completed	B. have been completed
-C. are completed	D. completed
-23.	We will not finalize the internship shortlist ______ all candidates have completed their online aptitude tests.
-A. until	B. since	C. although	D. whereas
-24.	The faster a megacity expands without proper planning, ______ its drainage and waste management systems become.
-A. more overloaded	B. most overloaded
-C. overloaded	D. the more overloaded
-25.	When the famous philanthropist ______ at the charity gala last Friday, hundreds of guests stood up to applaud her speech.
-A. was arriving	B. arrived	C. has arrived	D. arrives
-26.	Ms. Linh speaks three foreign languages fluently; ______, she has five years of experience managing international hospitality teams.
-A. nevertheless	B. otherwise	C. furthermore	D. however
-27.	That is the most modern pedestrian bridge that our city ______ over the past thirty years.
-A. has ever constructed	B. ever constructed
-C. was constructing	D. constructs
-28.	You should arrive at least ten minutes early for the interview, ______ you might miss the chance to introduce yourself calmly.
-A. although	B. moreover	C. because	D. otherwise
-29.	Many rural migrants rely heavily ______ affordable public buses to commute from suburban dormitories to downtown factories.
-A. in	B. on	C. with	D. at
-30.	______ the urban metro line opens next month, daily commuting times from the eastern suburbs will drop by nearly half.
-A. Even though	B. Unless	C. As soon as	D. Whereas
-]
-[
-Marker: PART II: SENTENCE & PARAGRAPH ARRANGEMENT
-1.	a.	Nam: Definitely! Since the new metro line opened, my daily commute has dropped from an hour to just twenty minutes.
-b.	Hoa: Have you noticed how much faster traffic moves along the eastern boulevard these days?
-c.	Hoa: That's fantastic—maybe I'll leave my motorbike at home and try taking the train tomorrow.
-A. a – b – c	B. b – a – c	C. c – b – a	D. b – c – a
-2.	a.	Tuan: I'm updating my CV and practising interview answers because I'm applying for a summer internship at a logistics firm.
-b.	Mai: Good luck! Make sure you highlight your teamwork skills from last year's school charity fair.
-c.	Mai: You've been glued to your laptop all afternoon, Tuan. What are you working on?
-A. a – c – b	B. b – a – c	C. c – b – a	D. c – a – b
-3.	a.	Linh: I started sorting out kitchen waste for compost and carrying a reusable bottle everywhere I go.
-b.	Minh: Hey Linh, our Youth Union just launched a "Green Living Week." What small habit are you trying first?
-c.	Minh: Great idea! Small changes like those really add up when the whole school joins in.
-A. b – a – c	B. a – b – c	C. b – c – a	D. c – a – b
-4.	a.	Vy: That sounds tough. Why don't you ask your manager for weekend shifts only so it won't interfere with your studies?
-b.	Khoa: I just got a part-time job as a café server, and the hourly wage is quite good.
-c.	Vy: Congratulations, Khoa! How are you balancing the job with our Grade 12 exam preparation?
-d.	Khoa: Good suggestion—I'll talk to her tomorrow morning before next month's roster is finalized.
-e.	Khoa: Honestly, it's been exhausting because working four weekday evenings leaves me very little time to revise.
-A. b – e – c – a – d	B. c – b – e – a – d	C. b – c – e – a – d	D. b – c – a – e – d
-5.	a.	An: True, the new hospitals and shopping malls are super convenient, though I really miss the quiet green rice fields we used to cycle past.
-b.	Binh: Have you walked around our old neighbourhood near the river recently, An?
-c.	Binh: I agree—urbanisation brings better facilities, so the real challenge is keeping enough parks and green spaces for residents.
-d.	Binh: I went there yesterday and couldn't believe it—nearly all the small lanes have been replaced by high-rise apartment blocks!
-e.	An: Not since last summer. Has much changed over there?
-A. b – a – d – e – c	B. b – e – d – a – c	C. e – b – d – a – c	D. b – e – a – d – c
-6.	a.	Chi: I'm leaning towards the food stalls—tasting Japanese takoyaki and Korean tteokbokki while learning about their origins sounds amazing!
-b.	Phong: Wait until you see the bamboo dancing workshop right next to them; foreign exchange students are joining us this year.
-c.	Phong: Are you going to the International Cultural Day at our school this Saturday, Chi?
-d.	Chi: Count me in! Events like this really help us appreciate cultural diversity without even leaving the city.
-e.	Chi: Of course! I'm still deciding whether to visit the traditional costume exhibition or the international food stalls first.
-A. c – a – e – b – d	B. e – c – a – b – d	C. c – e – b – a – d	D. c – e – a – b – d
-7.	Dear Hiring Manager,
-a.	In addition to strong English communication skills, I gained practical experience welcoming guests and organizing schedules while volunteering at our school's annual Career Fair.
-b.	I am writing to apply for the part-time Weekend Receptionist position advertised on your hotel's official website on November 20th.
-c.	Thank you for considering my application, and I look forward to the opportunity to discuss how I can contribute to your front-desk team.
-d.	Because I am a reliable, well-organised final-year student with flexible weekend availability, I am confident I can handle busy check-in periods calmly.
-e.	I have attached my CV along with a reference letter from my homeroom teacher for your review.
-Yours faithfully,
-Nguyen Minh Anh
-A. b – a – d – e – c	B. b – d – a – e – c	C. a – b – d – e – c	D. b – a – e – d – c
-8.	Dear Sarah,
-a.	The most exciting change is the brand-new pedestrian square along the riverbank, where families now gather every evening for live acoustic music.
-b.	I'm writing to catch up and tell you how dramatically my hometown has transformed since you visited three years ago!
-c.	On the downside, rapid urbanisation has pushed up apartment rents, and the main avenue gets painfully congested during rush hour.
-d.	Still, the city council has recently expanded the electric bus network, which gives me hope that getting around will soon become cleaner and easier.
-e.	Next time you fly back to Viet Nam, you must stay for a whole week so I can show you all the new cafés and museums!
-Warm wishes,
-Huy
-A. b – c – a – d – e	B. a – b – c – d – e	C. b – a – c – d – e	D. b – a – d – c – e
-9.	Dear Interns,
-a.	Please bring your student ID card and a notebook, as our HR team will guide you through workplace safety rules and flexible shift registration.
-b.	Welcome to Sunrise Media Group, and congratulations on being selected for our Winter Career Readiness Internship!
-c.	Following the morning orientation, each intern will meet their assigned mentor to review key goals and on-the-job training milestones for the next eight weeks.
-d.	Your first day begins at 8:30 a.m. this Monday, December 14th, in Conference Room B on the fifth floor.
-e.	If you have any questions about commuting routes or dress code before Monday, please reply directly to this email.
-f.	At noon, we will host a casual welcome lunch in the staff lounge so you can network with colleagues from different departments.
-Best regards,
-Tran Thu Ha – HR Coordinator
-A. b – a – d – c – f – e	B. d – b – a – c – f – e	C. b – d – c – a – f – e	D. b – d – a – c – f – e
-10.	a.	Consequently, commuters lose hours every week in gridlocked traffic, while exhaust fumes steadily worsen urban air quality.
-b.	Rapid population growth has turned many Southeast Asian capitals into bustling economic engines, yet it has also strained outdated road networks.
-c.	To break this cycle, urban planners must pair reliable public rail systems with safe cycling lanes and shaded walkways.
-d.	As millions of new residents settle in outer suburbs without convenient metro connections, private car and motorbike ownership continues to surge.
-e.	Only when public transport becomes faster and more comfortable than driving will citizens willingly change their daily travel habits.
-A. b – a – d – c – e	B. b – d – a – c – e	C. d – b – a – c – e	D. b – d – c – a – e
-11.	a.	For example, repetitive data-entry roles are gradually shrinking, whereas careers in renewable energy, cybersecurity, and healthcare are expanding rapidly.
-b.	Artificial intelligence and automation are reshaping the global job market faster than any previous industrial shift.
-c.	In short, career readiness today depends far more on adaptability and lifelong learning than on memorizing static facts.
-d.	Because job descriptions evolve every few years, young workers can no longer expect a single university degree to cover an entire forty-year career.
-e.	Instead, they must combine technical proficiency with uniquely human strengths such as critical thinking, empathy, and creative problem-solving.
-A. b – a – d – e – c	B. b – d – a – e – c	C. a – b – d – e – c	D. b – a – e – d – c
-12.	a.	Rather than letting this early rejection discourage her, she spent two years refining her designs and studying sustainable local materials.
-b.	Today, Nguyen Thi Lan is widely admired as one of Viet Nam's most innovative young eco-architects, yet her path to success was far from smooth.
-c.	Her inspiring story proves that resilience and dedication often matter just as much as natural talent.
-d.	After graduating from university, she submitted her first affordable bamboo-housing proposal to five firms, only to be turned down by every one of them.
-e.	Her perseverance finally paid off when an international green-building competition awarded her prototype first prize, attracting investors nationwide.
-A. b – a – d – e – c	B. d – b – a – e – c	C. b – d – a – e – c	D. b – d – e – a – c
-13.	a.	First, vertical forests and rooftop gardens absorb rainwater, lower surrounding temperatures, and filter harmful dust particles from the air.
-b.	As megacities expand and concrete replaces natural landscapes, urban heat islands have become a serious threat to residents' health.
-c.	Moreover, converting unused plots into pocket parks gives crowded neighbourhoods accessible places to exercise and socialize.
-d.	To combat this problem, architects around the world are integrating greenery directly into modern city design.
-e.	Singapore, for instance, requires new high-rise developments to replace any greenery lost on the ground with landscaped sky terraces.
-f.	Such nature-based solutions demonstrate that urban density and environmental well-being do not have to be opposites.
-A. b – a – d – c – e – f	B. b – d – a – c – e – f	C. d – b – a – c – e – f	D. b – d – c – a – e – f
-14.	a.	On the one hand, working from home eliminates exhausting daily commutes and allows employees to tailor their schedules around family responsibilities.
-b.	Over the past five years, hybrid and remote working arrangements have moved from rare corporate perks to mainstream expectations.
-c.	However, without physical boundaries between the office and the living room, many remote staff report working unpaid overtime late into the evening.
-d.	Therefore, forward-thinking companies are adopting clear "right-to-disconnect" policies alongside regular in-person team days.
-e.	Furthermore, new hires often find it harder to absorb company culture and build mentoring relationships solely through video calls.
-f.	Striking this healthy balance ensures that workplace flexibility boosts productivity without leading to burnout.
-A. b – c – a – e – d – f	B. a – b – c – e – d – f	C. b – a – e – c – d – f	D. b – a – c – e – d – f
-15.	a.	For centuries, traditional Vietnamese markets relied on banana leaves, lotus leaves, and woven bamboo baskets to wrap fresh produce.
-b.	Fortunately, a growing wave of eco-conscious young entrepreneurs is reviving these biodegradable traditions for modern urban shoppers.
-c.	By blending cultural heritage with green living, communities can protect both their local identity and the natural environment.
-d.	Over the last few decades, however, cheap single-use plastic bags quickly displaced these natural materials in both rural stalls and city supermarkets.
-e.	Today, several supermarket chains in Ho Chi Minh City and Ha Noi proudly wrap herbs and vegetables in banana leaves once again.
-f.	While the switch may seem modest, it prevents millions of plastic bags from entering municipal landfills every year.
-A. a – d – b – e – f – c	B. a – b – d – e – f – c	C. d – a – b – e – f – c	D. a – d – e – b – f – c
-]
-[
-Marker: part 1 img
-1.	A. flexible schedule job	B. job flexible schedule
-C. flexible part-time job	D. part-time job flexible
-2.	A. detailed event programmes	B. event detailed programmes
-C. programmes detailed event	D. detailed programmes event
-3.	A. at	B. on	C. for	D. in
-4.	A. supervising	B. on-the-job	C. nine-to-five	D. unpaid
-5.	A. included	B. which including	C. consisting of	D. consisted of
-6.	A. to take	B. taking	C. take	D. taken
-]
-[
-Marker: part 2 img
-1.	A. holding	B. held	C. which holds	D. is held
-2.	A. transport public reliable networks	B. reliable networks public transport
-C. public reliable transport networks	D. reliable public transport networks
-3.	A. more vital	B. most vital	C. vital	D. more vitally
-4.	A. attracted	B. was attracting	C. has attracted	D. attracts
-5.	A. carry	B. carrying	C. carried	D. to carry
-6.	A. rural	B. colonial	C. stressful	D. liveable
-]
-[
-Marker: part 3 img
-1.	A. with	B. on	C. at	D. into
-2.	A. Although	B. Because	C. Whether	D. Unless
-3.	A. drop out	B. stand out	C. run out	D. sort out
-4.	A. designing	B. which design	C. to design	D. designed
-5.	A. to register	B. registering	C. register	D. registered
-6.	A. rewarding journey career	B. journey rewarding career
-C. rewarding career journey	D. career journey rewarding
-]
-[
-Marker: part 4 img
-1.	A. Because of	B. In spite of	C. Instead of	D. In addition to
-2.	A. that	B. which	C. what	D. who
-3.	A. launched	B. was launching	C. has launched	D. launches
-4.	A. The more	B. The most	C. More	D. As
-5.	A. on	B. at	C. for	D. into
-6.	A. supervise	B. claim	C. decompose	D. emigrate
-]
-[
-Marker: part 5 img
-1.	A. urban	B. multicultural	C. unpaid	D. demanding
-2.	A. bamboo dancing	B. rush hour	C. carbon footprint	D. shift work
-3.	A. honoured	B. which honour	C. to honour	D. honouring
-4.	A. Because	B. Therefore	C. Although	D. Unless
-5.	A. but	B. so	C. or	D. nor
-6.	A. sort	B. rinse	C. expand	D. bring
-]
-[
-Marker: part 6 img
-1.	A. on	B. at	C. in	D. with
-2.	A. containers eco-friendly reusable	B. reusable eco-friendly containers
-C. eco-friendly containers reusable	D. containers reusable eco-friendly
-3.	A. compost	B. landfill	C. vacancy	D. salary
-4.	A. set up	B. have set up	C. sets up	D. were setting up
-5.	A. that	B. what	C. which	D. who
-6.	A. urban sprawl	B. green living	C. culture shock	D. shift work
-]
-[
-Marker: part 7 img
-1.	A.	rural areas have completely stopped producing food for urban markets
-B.	this proportion is expected to climb steadily over the next thirty years
-C.	fewer people are interested in working in modern industrial zones
-D.	most megacities have decided to ban new residential apartment buildings
-2.	A.	Consequently, urban residents rarely need to travel far for medical care
-B.	In contrast, rural villages usually have more skyscrapers than capital cities
-C.	Therefore, construction companies refuse to build new roads or bridges
-D.	Public facilities often fail to expand quickly enough to keep pace with incoming residents
-3.	A.	property prices and monthly rents climb far beyond the reach of ordinary families
-B.	affordable apartments automatically become available in every downtown district
-C.	most young graduates choose to buy luxury villas near the city centre
-D.	municipal governments stop collecting taxes from real-estate developers
-4.	A.	Built in the early twentieth century, historic buildings attract foreign tourists
-B.	Designed primarily for pedestrians, ancient town centres rarely allow large buses
-C.	Moving millions of workers smoothly between home and work every day requires massive transit investment
-D.	Having worked overtime all week, many employees prefer to rest on Sundays
-5.	A.	which ignoring environmental rules to build wider highways for private cars
-B.	that combine long-term urban planning with clean public transport and green spaces
-C.	where traffic jams and air pollution have forced factories to shut down permanently
-D.	whose residents are forbidden from using electric buses or shared bicycles
-]
-[
-Marker: part 8 img
-1.	A.	forcing nearly every office employee to work overnight shifts on weekends
-B.	have banned traditional companies from hiring full-time university graduates
-C.	have fundamentally redefined where, when, and how professional work gets done
-D.	completely eliminated the need for teamwork and communication skills
-2.	A.	Eliminating the daily commute saves both money and valuable energy
-B.	Working in a crowded factory requires wearing protective helmets at all times
-C.	Applying for an unpaid internship takes longer than applying for a full-time job
-D.	Most office buildings now offer free gym memberships to senior managers
-3.	A.	although they must pay higher utility bills for larger downtown offices
-B.	because they prefer hiring candidates who live within five minutes of headquarters
-C.	whereas employees must commute longer distances every Monday morning
-D.	no longer restricted to hiring applicants living within a single city
-4.	A.	Every remote worker automatically earns double the salary of an office colleague
-B.	Maintaining strong team spirit and clear boundaries requires deliberate effort
-C.	Modern video-conferencing apps make face-to-face meetings completely unnecessary
-D.	Employers never need to supervise or evaluate the performance of home-based staff
-5.	A.	Unless workers refuse to install messaging apps on their personal smartphones
-B.	Although hybrid schedules prevent employees from ever meeting their supervisors
-C.	By pairing structured in-person collaboration with quiet remote focus days
-D.	Because nine-to-five factory shifts remain the only productive way to operate
-]
-[
-Marker: i dont fucking know
-1.
-A.	these positions are mostly unpaid volunteer tasks done during summer holidays
-B.	traditional coal mines have stopped recruiting engineers and safety inspectors
-C.	green-collar workers never need to learn technical or digital skills
-D.	these careers focus directly on reducing emissions, saving energy, and protecting urban ecosystems
-2.	A.	As a result, thousands of older city parks are being replaced by shopping centres
-B.	This wave of investment is creating tens of thousands of new vacancies across metropolitan areas
-C.	Nevertheless, very few young graduates show any interest in renewable energy
-D.	Therefore, municipal authorities have stopped funding public transportation upgrades
-3.	A.	Only candidates with doctoral degrees in climate science can apply for sustainability roles
-B.	Most green companies refuse to hire workers without ten years of office experience
-C.	Skilled technicians and tradespeople play an equally vital role in building sustainable cities
-D.	Automated robots have already replaced every technician in the solar-energy industry
-4.	A.	Many eco-construction firms report struggling to find qualified workers to fill open positions
-B.	Almost every high school already offers mandatory degrees in solar-grid engineering
-C.	Unemployment rates have dropped to zero in every fast-growing megacity worldwide
-D.	Employers generally prefer applicants who have no interest in environmental issues
-5.	A.	ignoring renewable energy in favour of cheaper single-use plastic products
-B.	discouraging students from enrolling in vocational and engineering programmes
-C.	restricting green-collar employment exclusively to remote rural provinces
-D.	investing in green education and practical workforce training today
-]
-[
-Marker: part 9 img
-1.	A.	many answers to modern environmental problems already exist within traditional culture
-B.	cultural traditions should be abandoned completely to make room for global trends
-C.	single-use plastics are always more eco-friendly than natural plant-based wrappers
-D.	ancient communities produced far more landfill waste than modern megacities do
-2.	A.	Rural families imported expensive plastic containers from overseas every week
-B.	Globalisation forced traditional markets to close down in the nineteenth century
-C.	Almost nothing in a traditional household was treated as disposable trash
-D.	Young villagers rarely helped their parents with farming or gardening tasks
-3.	A.	Most of them have dropped out of environmental projects to pursue fast fashion
-B.	Blending traditional natural materials with modern manufacturing, they are creating practical green alternatives
-C.	Refusing to use any modern machinery, they only sell products inside their own villages
-D.	They argue that consumers should stop visiting cultural festivals to save electricity
-4.	A.	because they are far more harmful to marine wildlife than plastic bags
-B.	although international tourists refuse to buy locally crafted goods
-C.	whereas traditional artisans have lost all interest in natural materials
-D.	but they also create stable livelihoods for rural artisans and farming families
-5.	A.	By celebrating and modernising the sustainable wisdom passed down by earlier generations
-B.	Unless governments ban international cuisines and foreign cultural exchanges
-C.	Even though young entrepreneurs have no interest in protecting natural resources
-D.	Because modern cities have completely forgotten their historical origins
-]
-[
-Marker: part 10 img
-1.	Which of the following advantages of megacities is NOT mentioned in paragraph 1?
-A. Leading universities	B. Specialized hospitals
-C. Free public transport	D. Diverse job markets
-2.	The word "prohibitive" in paragraph 2 is OPPOSITE in meaning to ______.
-A. affordable	B. excessive	C. stressful	D. unreliable
-3.	The word "they" in paragraph 2 refers to ______.
-A. commercial districts	B. average wages
-C. studio apartments	D. essential workers
-4.	The word "equitable" in paragraph 4 could be best replaced by ______.
-A. luxurious	B. fair	C. rapid	D. overcrowded
-5.	Which of the following best paraphrases the underlined sentence in paragraph 3?
-A.	Some progressive cities have passed regulations obliging private developers to set aside part of each new apartment project as affordable housing.
-B.	Private real-estate firms in forward-thinking cities are allowed to build luxury towers without offering any affordable units.
-C.	Inclusionary zoning laws forbid private developers from constructing new residential towers near downtown areas.
-D.	Several cities have hired private companies to demolish older towers and replace them exclusively with commercial offices.
-6.	Which of the following is TRUE according to the passage?
-A.	Average urban wages in booming megacities generally rise faster than downtown property prices.
-B.	Vienna and Singapore isolate low-income housing estates far away from metro stations and public parks.
-C.	Modular prefabricated construction can cut down the time required to build apartments significantly.
-D.	Converting empty office buildings into apartments has worsened housing shortages in downtown districts.
-7.	In which paragraph does the writer explain how rising downtown rents force essential workers into long daily commutes?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-8.	In which paragraph does the writer highlight modern construction techniques and repurposing old buildings to lower housing costs?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-]
-[
-Marker: part 11 img
-1.	Which of the following components of a "portfolio career" is NOT mentioned in paragraph 1?
-A. Part-time employment	B. Lifetime factory shifts
-C. Freelance consulting	D. Digital content creation
-2.	The word "monotonous" in paragraph 2 is OPPOSITE in meaning to ______.
-A. repetitive	B. exhausting	C. rigid	D. varied
-3.	The word "their" in paragraph 3 refers to ______.
-A. independent professionals'	B. salaried employees'
-C. bank loans'	D. corporate hierarchies'
-4.	The word "bridging" in paragraph 4 could be best replaced by ______.
-A. widening	B. ignoring	C. closing	D. supervising
-5.	Which of the following best paraphrases the underlined sentence in paragraph 3?
-A.	Flexible work automatically eliminates financial anxiety even for workers who lack self-discipline.
-B.	Salaried employees experience far more constant anxiety than freelancers who plan their finances carefully.
-C.	Strong self-discipline prevents freelancers from enjoying the freedom of flexible working schedules.
-D.	If independent workers fail to manage themselves and their money wisely, flexible work can become a source of ongoing stress.
-6.	Which of the following is TRUE according to the passage?
-A.	Freelancers typically enjoy paid sick leave and guaranteed bonuses funded by their clients.
-B.	Economic shifts and a desire for greater autonomy have encouraged many young workers to diversify their careers.
-C.	Traditional nine-to-five jobs have completely disappeared from the modern global economy.
-D.	Governments have refused to consider social-security protections for independent workers.
-7.	In which paragraph does the writer outline the financial risks and missing benefits associated with freelance and portfolio work?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-8.	In which paragraph does the writer contrast the traditional lifelong career ladder with today's multi-stream "portfolio careers"?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-]
-[
-Marker: part 12 img
-1.	Which of the following is NOT mentioned in paragraph 1 as a factor behind the growth of on-demand delivery platforms?
-A. Free government-funded motorbikes	B. Rapid urbanisation
-C. Longer working hours of city residents	D. Growing demand for convenience
-2.	The word "accessible" in paragraph 2 is OPPOSITE in meaning to ______.
-A. convenient	B. affordable	C. unattainable	D. flexible
-3.	The word "they" in paragraph 3 refers to ______.
-A. busy city residents	B. gig riders	C. countdown timers	D. tropical downpours
-4.	The word "humane" in paragraph 4 could be best replaced by ______.
-A. exhausting	B. casual	C. outdated	D. compassionate
-5.	Which of the following best paraphrases the underlined sentence in paragraph 3?
-A.	Delivery riders rarely face traffic hazards because they only work short shifts on quiet suburban roads.
-B.	Busy traffic and polluted streets motivate delivery riders to work shorter hours for higher monthly salaries.
-C.	Spending long shifts navigating polluted, jammed roads puts delivery riders at high risk of exhaustion and traffic accidents.
-D.	Physical fatigue among urban commuters has forced delivery platforms to ban riding during peak rush hours.
-6.	Which of the following is TRUE according to the passage?
-A.	Gig platforms allow university students and migrants to earn income quickly with flexible schedules.
-B.	Delivery riders receive a guaranteed fixed monthly salary regardless of how many orders they complete.
-C.	Algorithm-based rating systems never penalize drivers when unexpected traffic jams cause delays.
-D.	Tech companies have completely eliminated shaded rest stations for outdoor delivery staff.
-7.	In which paragraph does the writer describe practical measures cities and platforms are taking to improve gig workers' safety and welfare?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-8.	In which paragraph does the writer explain why app-based gig work attracts migrants and university students?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-]
-[
-Marker: part 13 img
-1.	Which of the following symbols of uniformity caused by globalisation is NOT mentioned in paragraph 1?
-A. International coffee chains	B. Fast-fashion stores
-C. Plastic-wrapped snacks	D. High-rise glass skyscrapers
-2.	The word "thriving" in paragraph 4 is OPPOSITE in meaning to ______.
-A. flourishing	B. declining	C. sustainable	D. diverse
-3.	The word "it" in paragraph 4 refers to ______.
-A. a high-tech laboratory	B. collective wisdom
-C. tackling global climate challenges	D. multicultural empathy
-4.	The word "synergies" in paragraph 3 could be best replaced by ______.
-A. productive combinations	B. sharp conflicts
-C. serious shortages	D. outdated traditions
-5.	Which of the following best paraphrases the underlined sentence in paragraph 3?
-A.	Artisans have abandoned natural raw materials completely in order to speed up factory production.
-B.	Although artisans use modern machines to work faster, they still rely on natural ingredients to protect nearby waterways and land.
-C.	Modern machinery prevents traditional craft villages from using natural indigo dyes near local rivers.
-D.	Local rivers and soil are harmed whenever artisans combine natural materials with traditional hand-weaving techniques.
-6.	Which of the following is TRUE according to the passage?
-A.	Globalisation has completely stopped communities from sharing traditional ecological knowledge.
-B.	Wangari Maathai launched the Green Belt Movement to promote fast-fashion stores across Kenya.
-C.	Residents of Kamikatsu refuse to sort household rubbish because of traditional Japanese customs.
-D.	The Green Belt Movement combined tree-planting with economic empowerment for rural women.
-7.	In which paragraph does the writer challenge the common criticism that globalisation merely creates cultural uniformity?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-8.	In which paragraph does the writer give Asian examples of traditional philosophies and crafts supporting sustainability?
-A. Paragraph 1	B. Paragraph 2	C. Paragraph 3	D. Paragraph 4
-]
+Câu 1. Chủ tịch Hồ Chí Minh sinh ngày, tháng, năm nào?
+A. 19/5/1890        B. 19/5/1892	
+C. 05/6/1890        D. 02/9/1890
+Câu 2. Tên khai sinh của Chủ tịch Hồ Chí Minh là gì?
+A. Nguyễn Tất Thành        B. Nguyễn Sinh Cung
+C. Nguyễn Ái Quốc        D. Văn Ba
+Câu 3. Quê nội của Chủ tịch Hồ Chí Minh ở làng nào thuộc tỉnh Nghệ An?
+A. Làng Hoàng Trù        B. Làng Quỳnh Đôi
+C. Làng Kim Liên        D. Làng Yên Hồ
+Câu 4. Trước khi ra đi tìm đường cứu nước, Nguyễn Tất Thành từng dạy học ở trường nào?
+A. Trường Quốc học Huế        B. Trường Tiểu học Đông Ba
+C. Trường Pháp – Việt Vinh        D. Trường Dục Thanh (Phan Thiết)
+Câu 5. Nguyễn Tất Thành rời Bến Nhà Rồng ra đi tìm đường cứu nước vào ngày nào?
+A. 05/6/1911        B. 19/5/1911
+C. 06/5/1911        D. 02/9/1911
+Câu 6. Con tàu đưa Nguyễn Tất Thành rời Bến Nhà Rồng năm 1911 có tên là gì?
+A. Amiral Courbet        B. Amiral Latouche-Tréville
+C. La Marseillaise        D. Paul Lecat
+Câu 7. Trên tàu rời Bến Nhà Rồng năm 1911, Nguyễn Tất Thành lấy tên là gì?
+A. Nguyễn Ái Quốc        B. Lý Thụy
+C. Văn Ba        D. Tống Văn Sơ
+Câu 8. Nguyễn Ái Quốc gửi 'Bản yêu sách của nhân dân An Nam' đến Hội nghị Véc-xây năm nào?
+A. 1917        B. 1920
+C. 1921        D. 1919
+Câu 9. Nguyễn Ái Quốc đọc Luận cương về vấn đề dân tộc và thuộc địa của Lê-nin vào thời gian nào?
+A. Tháng 7/1920        B. Tháng 12/1920
+C. Tháng 6/1919        D. Tháng 5/1921
+Câu 10. Tại Đại hội Tua (12/1920), Nguyễn Ái Quốc đã tham gia sáng lập tổ chức nào?
+A. Hội Liên hiệp thuộc địa        B. Đảng Cộng sản Pháp
+C. Quốc tế Cộng sản        D. Đảng Xã hội Pháp
+Câu 11. Tờ báo do Nguyễn Ái Quốc sáng lập tại Pháp năm 1922 nhằm đoàn kết nhân dân thuộc địa là gì?
+A. Báo Thanh Niên        B. Báo Nhân Đạo
+C. Báo Người cùng khổ (Le Paria)        D. Báo Việt Nam Độc lập
+Câu 12. Trong 'Bản án chế độ thực dân Pháp', Nguyễn Ái Quốc ví chủ nghĩa tư bản với hình ảnh nào?
+A. Con bạch tuộc        B. Con sói xám
+C. Con rắn độc        D. Con đỉa hai vòi
+Câu 13. Nguyễn Ái Quốc sáng lập Hội Việt Nam Cách mạng Thanh niên vào thời gian nào?
+A. Tháng 6/1925        B. Tháng 12/1920
+C. Tháng 2/1930        D. Tháng 3/1931
+Câu 14. Cơ quan ngôn luận của Hội Việt Nam Cách mạng Thanh niên ra số đầu ngày 21/6/1925 là báo nào?
+A. Báo Người cùng khổ        B. Báo Thanh Niên
+C. Báo Búa Liềm        D. Báo Cờ Giải Phóng
+Câu 15. Tác phẩm tập hợp bài giảng huấn luyện cán bộ của Nguyễn Ái Quốc xuất bản năm 1927 là gì?
+A. Nhật ký trong tù        B. Sửa đổi lối làm việc
+C. Đường Kách mệnh        D. Bản án chế độ thực dân Pháp
+Câu 16. Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất thành lập Đảng Cộng sản Việt Nam vào thời gian nào?
+A. Tháng 3/1931        B. Tháng 5/1941
+C. Tháng 10/1930        D. Đầu năm 1930 (03/02/1930)
+Câu 17. Nguyễn Ái Quốc trở về Tổ quốc trực tiếp lãnh đạo cách mạng Việt Nam vào ngày nào?
+A. 28/01/1941        B. 19/5/1941
+C. 03/02/1941        D. 02/9/1941
+Câu 18. Khu di tích Pác Bó (có suối Lê-nin, núi Các Mác do Bác Hồ đặt tên) thuộc tỉnh nào?
+A. Tuyên Quang        B. Cao Bằng
+C. Lạng Sơn        D. Thái Nguyên
+Câu 19. Mặt trận Việt Nam Độc lập Đồng minh (Việt Minh) do Nguyễn Ái Quốc sáng lập vào ngày nào?
+A. 28/01/1941        B. 22/12/1944
+C. 19/5/1941        D. 19/8/1945
+Câu 20. Tập thơ 'Nhật ký trong tù' được Hồ Chí Minh sáng tác trong khoảng thời gian nào?
+A. 1930 – 1931        B. 1945 – 1946
+C. 1940 – 1941        D. 1942 – 1943
+Câu 21. Điền từ vào lời kêu gọi năm 1945: 'Toàn quốc đồng bào hãy đứng dậy ... mà tự giải phóng cho ta'?
+A. đem sức ta        B. đồng lòng đoàn kết
+C. nắm chặt tay nhau        D. bền gan chiến đấu
+Câu 22. Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn Độc lập khai sinh nước Việt Nam DCCH tại đâu?
+A. Quảng trường Cách mạng Tháng 8        B. Quảng trường Ba Đình (Hà Nội)
+C. Bến Nhà Rồng (Sài Gòn)        D. Đình Tân Trào (Tuyên Quang)
+Câu 23. Điền vào Tuyên ngôn Độc lập: 'Toàn thể dân tộc Việt Nam quyết đem ... để giữ vững quyền tự do, độc lập ấy'?
+A. toàn bộ sức mạnh đoàn kết và lòng yêu nước nồng nàn
+B. tất cả trí tuệ, tài năng và sức lực toàn dân tộc
+C. tất cả tinh thần và lực lượng, tính mạng và của cải
+D. toàn bộ tinh thần chiến đấu và ý chí quật cường
+Câu 24. Điền từ đúng vào câu nói của Bác Hồ (1945): 'Một dân tộc dốt là một dân tộc ...'?
+A. nghèo        B. lạc hậu
+C. chậm tiến        D. yếu
+Câu 25. Trong Thư gửi học sinh nhân ngày khai trường đầu tiên (9/1945), Bác nhắc đến 'công học tập' của ai?
+A. của các em        B. của thầy cô
+C. của toàn dân        D. của cha mẹ
+Câu 26. Điền từ đúng vào câu nói của Bác Hồ năm 1946: 'Văn hóa ... cho quốc dân đi'?
+A. mở đường        B. soi đường
+C. dẫn lối        D. thắp sáng
+Câu 27. Tác phẩm 'Sửa đổi lối làm việc' (1947) được Chủ tịch Hồ Chí Minh viết với bút danh nào?
+A. Trần Lực        B. Chiến Sĩ
+C. X.Y.Z        D. T.L.
+Câu 28. Chủ tịch Hồ Chí Minh ra 'Lời kêu gọi thi đua ái quốc' vào ngày, tháng, năm nào?
+A. 19/5/1948        B. 02/9/1948
+C. 19/12/1946        D. 11/6/1948
+Câu 29. Bốn phẩm chất đạo đức cách mạng cơ bản theo tác phẩm năm 1949 của Bác Hồ là gì?
+A. Cần, Kiệm, Liêm, Chính        B. Nhân, Lễ, Nghĩa, Trí
+C. Trung, Hiếu, Tiết, Nghĩa        D. Công, Dung, Ngôn, Hạnh
+Câu 30. Điền từ vào lời Bác dạy (1958): 'Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải ...'?
+A. dựng nước        B. trồng người
+C. giữ nước        D. học tập
+Câu 31. Chủ tịch Hồ Chí Minh phát động phong trào 'Tết trồng cây' lần đầu tiên vào cuối năm nào?
+A. 1954        B. 1957
+C. 1959        D. 1965
+Câu 32. Câu nói 'Các Vua Hùng đã có công dựng nước, Bác cháu ta phải cùng nhau giữ lấy nước' Bác nói ở đâu?
+A. Khu di tích Tân Trào        B. Hang Pác Bó
+C. Quảng trường Ba Đình        D. Đền Hùng (Phú Thọ)
+Câu 33. Bài thơ Bác Hồ tặng lực lượng Thanh niên xung phong năm 1951 mở đầu bằng câu nào?
+A. Không có việc gì khó        B. Đoàn kết, đoàn kết, đại đoàn kết
+C. Dễ trăm lần không dân cũng chịu        D. Học tập tốt, lao động tốt
+Câu 34. Câu nói 'Không có gì quý hơn độc lập, tự do' được Chủ tịch Hồ Chí Minh khẳng định vào năm nào?
+A. 1954        B. 1966
+C. 1945        D. 1969
+Câu 35. Trong 5 điều Bác Hồ dạy thiếu niên, nhi đồng, điều thứ năm là gì?
+A. Yêu Tổ quốc, yêu đồng bào        B. Đoàn kết tốt, kỷ luật tốt
+C. Khiêm tốn, thật thà, dũng cảm        D. Giữ gìn vệ sinh thật tốt
+Câu 36. Chủ tịch Hồ Chí Minh bắt đầu viết bản Di chúc lịch sử vào năm nào?
+A. 1960        B. 1964
+C. 1968        D. 1965
+Câu 37. Bản Di chúc của Chủ tịch Hồ Chí Minh được công bố chính thức lần đầu tiên vào năm nào?
+A. 1969        B. 1965
+C. 1968        D. 1975
+Câu 38. Trong Di chúc, Bác Hồ khẳng định truyền thống nào 'cực kỳ quý báu của Đảng và của dân ta'?
+A. Yêu nước        B. Đoàn kết
+C. Nhân ái        D. Hiếu học
+Câu 39. Trong Di chúc, Bác Hồ căn dặn Đảng phải chăm lo giáo dục điều gì cho đoàn viên, thanh niên?
+A. Kỹ năng nghề nghiệp        B. Tri thức ngoại ngữ
+C. Đạo đức cách mạng        D. Nghệ thuật quân sự
+Câu 40. Cụm từ trong Di chúc Bác Hồ về đào tạo thế hệ trẻ thừa kế xây dựng CNXH là gì?
+A. Vừa 'tài' vừa 'đức'        B. Vừa 'học' vừa 'hành'
+C. Vừa 'tiên phong' vừa 'gương mẫu'        D. Vừa 'hồng' vừa 'chuyên'
+Câu 41. Trong Di chúc, Bác Hồ xác định 'công việc đầu tiên' sau khi kháng chiến thắng lợi là gì?
+A. Công việc đối với con người        B. Khôi phục giao thông vận tải
+C. Mở rộng quan hệ ngoại giao        D. Xây dựng công nghiệp nặng
+Câu 42. Trong Di chúc, điều mong muốn cuối cùng của Bác là xây dựng một nước Việt Nam như thế nào?
+A. Hùng cường, hiện đại, hội nhập, phát triển
+B. Hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh
+C. Tự do, bình đẳng, bác ái và phồn vinh
+D. Văn minh, hiện đại, nghĩa tình và hạnh phúc
+Câu 43. Chủ tịch Hồ Chí Minh đã đi xa vào ngày, tháng, năm nào?
+A. 03/9/1969        B. 19/5/1969
+C. 02/9/1969        D. 09/9/1969
+Câu 44. Bức thư cuối cùng Chủ tịch Hồ Chí Minh gửi ngành Giáo dục được viết vào ngày nào?
+A. 05/9/1968        B. 20/11/1968
+C. 19/5/1969        D. 15/10/1968
+Câu 45. UNESCO thông qua Nghị quyết vinh danh Hồ Chí Minh là Anh hùng giải phóng dân tộc, Nhà văn hóa kiệt xuất năm nào?
+A. 1987        B. 1975
+C. 1995        D. 2000
+Câu 46. Lăng Chủ tịch Hồ Chí Minh được khánh thành vào ngày, tháng, năm nào?
+A. 02/9/1973        B. 29/8/1975
+C. 19/5/1975        D. 30/4/1975
+Câu 47. Chủ trương xây dựng 'Không gian văn hóa Hồ Chí Minh' là dấu ấn sáng tạo nổi bật của địa phương nào?
+A. Thủ đô Hà Nội        B. Tỉnh Nghệ An
+C. Thành phố Hồ Chí Minh        D. Thành phố Huế
+Câu 48. Chỉ thị số 07-CT/TW ngày 13/7/2026 của Bộ Chính trị về việc đẩy mạnh học tập, thực hành nội dung nào?
+A. Luật Giáo dục phổ thông mới
+B. Phong trào xây dựng nông thôn mới
+C. Phòng chống biến đổi khí hậu
+D. Tư tưởng, đạo đức, phương pháp, phong cách Hồ Chí Minh
+Câu 49. So với Chỉ thị 05-CT/TW trước đây, Chỉ thị 07-CT/TW (13/7/2026) bổ sung thêm yếu tố nào về Hồ Chí Minh?
+A. Phương pháp Hồ Chí Minh        B. Nghệ thuật Hồ Chí Minh
+C. Lý luận Hồ Chí Minh        D. Tác phong Hồ Chí Minh
+Câu 50. Theo tư tưởng Hồ Chí Minh, yếu tố nào là 'cái gốc' của người cách mạng?
+A. Trình độ học vấn        B. Đạo đức cách mạng
+C. Năng lực quản lý        D. Kinh nghiệm thực tiễn
+Câu 51. Ngày 09/01/2027 kỷ niệm bao nhiêu năm Ngày truyền thống học sinh, sinh viên Việt Nam?
+A. 75 năm        B. 76 năm
+C. 77 năm        D. 78 năm
+Câu 52. Cuộc biểu tình lịch sử của hơn 2.000 học sinh, sinh viên ngày 09/01/1950 diễn ra tại đâu?
+A. Hà Nội        B. Huế
+C. Hải Phòng        D. Sài Gòn – Chợ Lớn
+Câu 53. Người học sinh Trường Petrus Ký (nay là THPT chuyên Lê Hồng Phong) hy sinh ngày 09/01/1950 là ai?
+A. Trần Văn Ơn        B. Lý Tự Trọng
+C. Nguyễn Văn Trỗi        D. Võ Thị Sáu
+Câu 54. Anh hùng liệt sĩ Trần Văn Ơn sinh năm 1931 tại tỉnh nào trước đây (nay thuộc tỉnh Vĩnh Long)?
+A. Tiền Giang        B. Bến Tre
+C. Long An        D. Trà Vinh
+Câu 55. Trường Petrus Ký – nơi anh Trần Văn Ơn từng theo học – ngày nay mang tên trường nào tại TP.HCM?
+A. THPT Nguyễn Thị Minh Khai        B. THPT Gia Định
+C. THPT chuyên Lê Hồng Phong        D. THPT Lê Quý Đôn
+Câu 56. Đám tang anh Trần Văn Ơn ngày 12/01/1950 tại Sài Gòn thu hút khoảng bao nhiêu người dự?
+A. Khoảng 5.000 người        B. Khoảng 10.000 người
+C. Khoảng 20.000 người        D. Hàng chục vạn (hơn 300.000) người
+Câu 57. Đại hội Liên đoàn Thanh niên Việt Nam lần I (2/1950) chọn ngày nào làm Ngày truyền thống HSSV?
+A. Ngày 09/01        B. Ngày 12/01
+C. Ngày 26/03        D. Ngày 15/10
+Câu 58. Đại hội toàn quốc Hội Sinh viên Việt Nam lần V (1993) quyết định lấy 09/01 đồng thời là ngày gì?
+A. Ngày Thanh niên Việt Nam
+B. Ngày truyền thống Hội Sinh viên Việt Nam
+C. Ngày Nhà giáo Việt Nam
+D. Ngày Học sinh 3 tốt
+Câu 59. Hội trại truyền thống học sinh, sinh viên 9/1 năm 2027 của Ngành GD&ĐT TP.HCM là lần thứ mấy?
+A. Lần thứ XVII        B. Lần thứ XVIII
+C. Lần thứ XIX        D. Lần thứ XX
+Câu 60. Điền vào chủ đề Hội trại 9/1 (2027): 'Học sinh Thành phố làm theo lời Bác – ... – Tiếp nối tương lai'?
+A. Vững bước hội nhập        B. Khát vọng vươn xa
+C. Sáng tạo tương lai        D. Tự hào truyền thống
+Câu 61. Bài hát Trại ca chính thức của Hội trại truyền thống 9/1 lần thứ XIX – Năm 2027 là gì?
+A. Khát vọng từ ngọn lửa thiêng        B. Thanh niên làm theo lời Bác
+C. Lên đàng        D. Nối vòng tay lớn
+Câu 62. Ai là tác giả nhạc và lời bài hát Trại ca 'Khát vọng từ ngọn lửa thiêng'?
+A. Nhạc sĩ Phạm Tuyên        B. Nhạc sĩ Bùi Anh Tôn
+C. Nhạc sĩ Hoàng Hòa        D. Nhạc sĩ Lưu Hữu Phước
+Câu 63. Hội trại truyền thống 9/1 lần thứ XIX (2027) của Cụm Chuyên môn 11 được tổ chức tại trường nào?
+A. Trường THPT Tân Túc        B. Trường THPT Bình Chánh
+C. Trường THPT Vĩnh Lộc B        D. Trường THPT Bình Khánh
+Câu 64. Cụm Chuyên môn 11 – THPT tham gia Hội trại truyền thống 9/1 năm 2027 gồm bao nhiêu đơn vị?
+A. 12 đơn vị        B. 14 đơn vị
+C. 15 đơn vị        D. 16 đơn vị
+Câu 65. Tại Hội trại 9/1 lần thứ XIX (2027) của Cụm 11, Trường THPT Bình Khánh mang tên tiểu trại nào?
+A. Tiểu trại Lê Bá Ước        B. Tiểu trại Trần Văn Ơn
+C. Tiểu trại Võ Thị Sáu        D. Tiểu trại Nguyễn Thị Định
+Câu 66. Trong Hội trại 9/1 năm 2027 của Cụm 11, đơn vị đăng cai THPT Vĩnh Lộc B mang tên tiểu trại nào?
+A. Tiểu trại Nguyễn Văn Trỗi        B. Tiểu trại Nguyễn Thị Bình
+C. Tiểu trại Lý Tự Trọng        D. Tiểu trại Võ Nguyên Giáp
+Câu 67. Chủ đề Hội thi Nhảy múa tập thể tại Hội trại 9/1 lần thứ XIX (2027) Cụm Chuyên môn 11 là gì?
+A. Khát vọng tuổi trẻ        B. Sắc màu học đường
+C. Vũ điệu thanh xuân        D. Nhịp bước tiên phong
+Câu 68. Hội thi 'Rung chuông vàng' Hội trại 9/1 năm 2027 Cụm 11 quy định mỗi tiểu trại cử bao nhiêu đội thi?
+A. 01 đội (03 thí sinh)        B. 03 đội (09 thí sinh)
+C. 04 đội (12 thí sinh)        D. 02 đội (06 thí sinh)
+Câu 69. Danh hiệu do Trung ương Đoàn trao tặng học sinh THPT tiêu biểu về đạo đức, học tập, thể lực là gì?
+A. Học sinh 3 tốt        B. Sinh viên 5 tốt
+C. Cháu ngoan Bác Hồ        D. Học sinh 3 rèn luyện
+Câu 70. Ba tiêu chuẩn của danh hiệu 'Học sinh 3 tốt' cấp Trung ương là gì?
+A. Học giỏi – Ngoan hiền – Khỏe mạnh
+B. Đạo đức tốt – Học tập tốt – Thể lực tốt
+C. Kỷ luật tốt – Học tập tốt – Kỹ năng tốt
+D. Đạo đức tốt – Sáng tạo tốt – Tình nguyện tốt
+Câu 71. Danh hiệu 'Học sinh 3 rèn luyện' của Trung ương Đoàn dành cho đối tượng học sinh nào?
+A. Học sinh tiểu học
+B. Học sinh trung học cơ sở
+C. Học sinh các cơ sở giáo dục nghề nghiệp (trung cấp)
+D. Sinh viên đại học chính quy
+Câu 72. Năm tiêu chuẩn 'Sinh viên 5 tốt' gồm Đạo đức tốt, Học tập tốt, Thể lực tốt, Tình nguyện tốt và gì?
+A. Kỹ năng tốt        B. Sáng tạo tốt
+C. Kỷ luật tốt        D. Hội nhập tốt
+Câu 73. Chiến dịch tình nguyện hè dành riêng cho học sinh THPT và giáo viên trẻ TP.HCM có tên là gì?
+A. Chiến dịch Hoa Phượng Đỏ        B. Chiến dịch Mùa Hè Xanh
+C. Chiến dịch Kỳ Nghỉ Hồng        D. Chiến dịch Hành Quân Xanh
+Câu 74. Chiến dịch tình nguyện hè chủ lực dành cho sinh viên các trường đại học, cao đẳng là chiến dịch nào?
+A. Chiến dịch Hoa Phượng Đỏ        B. Chiến dịch Mùa Hè Xanh
+C. Chiến dịch Kỳ Nghỉ Hồng        D. Chiến dịch Hành Quân Xanh
+Câu 75. Nữ nhà ngoại giao nổi tiếng gắn với Hiệp định Paris 1973 (tên tiểu trại THPT Vĩnh Lộc B) là ai?
+A. Nguyễn Thị Định        B. Nguyễn Thị Minh Khai
+C. Nguyễn Thị Bình        D. Võ Thị Sáu
+Câu 76. Nữ Anh hùng liệt sĩ bác sĩ chiến trường với cuốn nhật ký nổi tiếng (tiểu trại PT NK TDTT Bình Chánh) là ai?
+A. Võ Thị Sáu        B. Nguyễn Thị Út
+C. Lê Thị Hồng Gấm        D. Đặng Thùy Trâm
+Câu 77. Người anh hùng câu nói 'Nhằm thẳng quân thù, bắn!' (tên tiểu trại THPT Tân Túc) là ai?
+A. Nguyễn Viết Xuân        B. Bế Văn Đàn
+C. Phan Đình Giót        D. Tô Vĩnh Diện
+Câu 78. Nữ tướng đầu tiên của Quân đội nhân dân Việt Nam (tên tiểu trại THPT Cần Thạnh) là ai?
+A. Nguyễn Thị Bình        B. Nguyễn Thị Định
+C. Nguyễn Thị Chiên        D. Võ Thị Thắng
+Câu 79. Anh hùng LLVTND Lê Bá Ước (tên tiểu trại THPT Bình Khánh) gắn liền với chiến công của lực lượng nào?
+A. Biệt động Sài Gòn        B. Thanh niên xung phong
+C. Đặc công Rừng Sác (Đoàn 10)        D. Bộ đội Pháo binh
+Câu 80. Trại sinh tiêu biểu dự Hội trại 9/1 được Sở GD&ĐT TP.HCM tuyên dương danh hiệu gì?
+A. Cháu ngoan Bác Hồ
+B. Sinh viên 5 tốt
+C. Chiến sĩ Hoa Phượng Đỏ
+D. Học sinh tiêu biểu học tập và làm theo lời Bác
+Câu 81. Ngày 26/03/2027 kỷ niệm bao nhiêu năm Ngày thành lập Đoàn TNCS Hồ Chí Minh?
+A. 96 năm        B. 94 năm
+C. 95 năm        D. 97 năm
+Câu 82. Tên gọi đầu tiên của tổ chức Đoàn khi thành lập vào tháng 3/1931 là gì?
+A. Đoàn Thanh niên Cứu quốc Việt Nam
+B. Đoàn Thanh niên Cộng sản Đông Dương
+C. Đoàn Thanh niên Dân chủ Đông Dương
+D. Đoàn Thanh niên Lao động Việt Nam
+Câu 83. Tổ chức Đoàn chính thức mang tên 'Đoàn Thanh niên Cộng sản Hồ Chí Minh' từ thời gian nào?
+A. Tháng 3/1931        B. Tháng 10/1955
+C. Tháng 12/1976        D. Tháng 01/1970
+Câu 84. Đại hội Đoàn toàn quốc lần thứ III (1961) quyết định lấy ngày nào làm Ngày thành lập Đoàn?
+A. Ngày 03/02/1930        B. Ngày 15/05/1941
+C. Ngày 15/10/1956        D. Ngày 26/03/1931
+Câu 85. Ai là người đoàn viên thanh niên cộng sản đầu tiên của Việt Nam?
+A. Lý Tự Trọng        B. Kim Đồng
+C. Nguyễn Đức Cảnh        D. Võ Thị Sáu
+Câu 86. Câu nói 'Con đường của thanh niên chỉ là con đường cách mạng, không thể có con đường nào khác' là của ai?
+A. Trần Phú        B. Lý Tự Trọng
+C. Nguyễn Văn Cừ        D. Trần Văn Ơn
+Câu 87. Bài hát chính thức (Đoàn ca) của Đoàn TNCS Hồ Chí Minh là ca khúc nào?
+A. Tiến lên đoàn viên        B. Tuổi trẻ thế hệ Bác Hồ
+C. Thanh niên làm theo lời Bác        D. Lên đàng
+Câu 88. Tác giả bài hát 'Thanh niên làm theo lời Bác' (Đoàn ca) là nhạc sĩ nào?
+A. Nhạc sĩ Hoàng Hà        B. Nhạc sĩ Phạm Tuyên
+C. Nhạc sĩ Lưu Hữu Phước        D. Nhạc sĩ Hoàng Hòa
+Câu 89. Ai là họa sĩ thiết kế mẫu Huy hiệu Đoàn TNCS Hồ Chí Minh?
+A. Họa sĩ Huỳnh Văn Thuận        B. Họa sĩ Tô Ngọc Vân
+C. Họa sĩ Diệp Minh Châu        D. Họa sĩ Bùi Xuân Phái
+Câu 90. Hình ảnh trung tâm nổi bật trên Huy hiệu Đoàn TNCS Hồ Chí Minh là gì?
+A. Ngọn đuốc rực cháy        B. Bàn tay cầm cờ Tổ quốc tiến lên
+C. Bông sen vàng năm cánh        D. Quyển sách mở và bông lúa
+Câu 91. Tháng Thanh niên hằng năm tại Việt Nam được tổ chức vào tháng nào?
+A. Tháng 1        B. Tháng 5
+C. Tháng 3        D. Tháng 9
+Câu 92. Theo Luật Thanh niên năm 2020, thanh niên Việt Nam là công dân Việt Nam trong độ tuổi nào?
+A. Từ đủ 15 đến 30 tuổi        B. Từ đủ 16 đến 35 tuổi
+C. Từ đủ 18 đến 30 tuổi        D. Từ đủ 16 đến 30 tuổi
+Câu 93. Cơ quan lãnh đạo cao nhất của Đoàn TNCS Hồ Chí Minh là cơ quan nào?
+A. Đại hội đại biểu toàn quốc của Đoàn
+B. Ban Chấp hành Trung ương Đoàn
+C. Ban Bí thư Trung ương Đoàn
+D. Hội nghị cán bộ Đoàn toàn quốc
+Câu 94. Tổ chức cơ sở của Đoàn TNCS Hồ Chí Minh gồm những đơn vị nào?
+A. Chi đoàn và Phân đoàn        B. Đoàn cơ sở và Chi đoàn cơ sở
+C. Đoàn cấp xã và Đoàn trường học        D. Liên chi đoàn và Chi đoàn
+Câu 95. Nguyên tắc tổ chức và hoạt động cơ bản của Đoàn TNCS Hồ Chí Minh là gì?
+A. Tự nguyện và đồng thuận        B. Phân quyền tuyệt đối
+C. Tập trung dân chủ        D. Tự quản cơ sở
+Câu 96. Cơ quan ngôn luận của Trung ương Đoàn TNCS Hồ Chí Minh là tờ báo nào?
+A. Báo Tuổi Trẻ        B. Báo Thanh Niên
+C. Báo Nhi Đồng        D. Báo Tiền Phong
+Câu 97. Báo Tuổi Trẻ là cơ quan ngôn luận của tổ chức Đoàn nào?
+A. Thành Đoàn TP. Hồ Chí Minh        B. Trung ương Đoàn TNCS Hồ Chí Minh
+C. Hội Liên hiệp Thanh niên Việt Nam        D. Hội Sinh viên Việt Nam
+Câu 98. Đội Thiếu niên Tiền phong Hồ Chí Minh được thành lập vào ngày, tháng, năm nào?
+A. 26/03/1931        B. 15/05/1941
+C. 19/05/1941        D. 01/06/1941
+Câu 99. Đội trưởng đầu tiên của Đội Nhi đồng Cứu quốc (tiền thân Đội TNTP Hồ Chí Minh) là ai?
+A. Lý Tự Trọng        B. Vừ A Dính
+C. Kim Đồng (Nông Văn Dền)        D. Nguyễn Bá Ngọc
+Câu 100. Hội Liên hiệp Thanh niên Việt Nam lấy ngày nào hằng năm làm Ngày truyền thống của Hội?
+A. Ngày 09/01        B. Ngày 26/03
+C. Ngày 19/05        D. Ngày 15/10
+Câu 101. Bài hát chính thức của Hội Liên hiệp Thanh niên Việt Nam là ca khúc nào?
+A. Lên đàng        B. Thanh niên làm theo lời Bác
+C. Khát vọng tuổi trẻ        D. Tiến bước dưới cờ Đoàn
+Câu 102. Giải thưởng cao quý của Trung ương Đoàn trao cho cán bộ Đoàn cơ sở tiêu biểu toàn quốc là gì?
+A. Giải thưởng Kim Đồng        B. Giải thưởng Lý Tự Trọng
+C. Giải thưởng Quả Cầu Vàng        D. Giải thưởng Lương Định Của
+Câu 103. Giải thưởng khoa học công nghệ dành cho thanh niên Việt Nam xuất sắc (dưới 35 tuổi) của TW Đoàn là gì?
+A. Giải thưởng Sao Đỏ        B. Giải thưởng Lương Định Của
+C. Giải thưởng Quả Cầu Vàng        D. Giải thưởng Sao Tháng Giêng
+Câu 104. Giải thưởng dành cho sinh viên, cán bộ Hội Sinh viên Việt Nam xuất sắc mang tên gì?
+A. Giải thưởng Lý Tự Trọng        B. Giải thưởng Kim Đồng
+C. Giải thưởng Quả Cầu Vàng        D. Giải thưởng Sao Tháng Giêng
+Câu 105. Giải thưởng của Thành Đoàn TP.HCM vinh danh cán bộ, công chức, viên chức trẻ tiêu biểu mang tên gì?
+A. Cán bộ, công chức, viên chức trẻ, giỏi, thân thiện
+B. Giải thưởng Nguyễn Văn Trỗi
+C. Giải thưởng Hồ Hảo Hớn
+D. Giải thưởng Trần Văn Ơn
+Câu 106. Giải thưởng cao quý của Thành Đoàn TP.HCM trao cho các mô hình, giải pháp công tác Đoàn xuất sắc là gì?
+A. Giải thưởng Quả Cầu Vàng        B. Giải thưởng Hồ Hảo Hớn
+C. Giải thưởng Sao Đỏ        D. Giải thưởng Lương Định Của
+Câu 107. Trong 4 chiến dịch tình nguyện hè của TP.HCM, chiến dịch nào dành cho thanh niên công nhân, công chức trẻ?
+A. Chiến dịch Mùa Hè Xanh        B. Chiến dịch Hoa Phượng Đỏ
+C. Chiến dịch Kỳ Nghỉ Hồng        D. Chiến dịch Hành Quân Xanh
+Câu 108. Trong 4 chiến dịch tình nguyện hè của TP.HCM, chiến dịch nào dành cho thanh niên lực lượng vũ trang?
+A. Chiến dịch Mùa Hè Xanh        B. Chiến dịch Hoa Phượng Đỏ
+C. Chiến dịch Kỳ Nghỉ Hồng        D. Chiến dịch Hành Quân Xanh
+Câu 109. Chương trình hỗ trợ thí sinh và người nhà trong kỳ thi tốt nghiệp THPT, tuyển sinh lớp 10 của Đoàn tên gì?
+A. Tiếp sức mùa thi        B. Tiếp sức đến trường
+C. Cùng bạn đến trường        D. Áo xanh đồng hành
+Câu 110. Phong trào 'Ba sẵn sàng' trong kháng chiến chống Mỹ được phát động đầu tiên từ tuổi trẻ địa phương nào?
+A. TP. Hồ Chí Minh        B. Thủ đô Hà Nội
+C. Tỉnh Nghệ An        D. TP. Hải Phòng
+Câu 111. Phong trào 'Năm xung phong' của tuổi trẻ miền Nam trong kháng chiến chống Mỹ ra đời năm nào?
+A. 1960        B. 1964
+C. 1965        D. 1968
+Câu 112. Nữ Anh hùng lực lượng vũ trang Võ Thị Sáu quê ở tỉnh nào trước khi sáp nhập vào TP.HCM năm 2025?
+A. Tỉnh Đồng Nai        B. Tỉnh Bình Dương
+C. Tỉnh Tây Ninh        D. Tỉnh Bà Rịa – Vũng Tàu
+Câu 113. Anh hùng liệt sĩ Nguyễn Văn Trỗi hy sinh ngày 15/10/1964 tại nhà lao nào ở Sài Gòn?
+A. Khám Chí Hòa        B. Nhà tù Côn Đảo
+C. Khám Lớn Sài Gòn        D. Nhà lao Gia Định
+Câu 114. Ba phong trào hành động của Đoàn gồm Thanh niên tình nguyện, Tuổi trẻ sáng tạo và gì?
+A. Tuổi trẻ khởi nghiệp        B. Tuổi trẻ xung kích bảo vệ Tổ quốc
+C. Tuổi trẻ hội nhập quốc tế        D. Tuổi trẻ chuyển đổi số
+Câu 115. Ba chương trình đồng hành với thanh niên gồm: học tập, khởi nghiệp lập nghiệp và gì?
+A. Du lịch trải nghiệm
+B. Giao lưu quốc tế
+C. Rèn luyện kỹ năng cuộc sống, nâng cao thể chất, tinh thần
+D. Kinh doanh trực tuyến
+Câu 116. Ứng dụng di động chính thức do Trung ương Đoàn xây dựng quản lý đoàn viên và phong trào là gì?
+A. Công dân số        B. VNeID
+C. Sổ tay Đảng viên        D. Thanh niên Việt Nam
+Câu 117. Hoạt động thường xuyên của đoàn viên vào cuối tuần nhằm bảo vệ môi trường, xóa điểm đen rác thải gọi là gì?
+A. Ngày Chủ nhật xanh        B. Ngày Thứ Hai không rác
+C. Ngày Rừng xanh        D. Ngày Môi trường học đường
+Câu 118. Trong nghi thức Đoàn, khi chào cờ Đoàn TNCS Hồ Chí Minh, đoàn viên thực hiện động tác nào?
+A. Giơ tay chào kiểu Đội viên
+B. Đứng nghiêm, mắt hướng về Quốc kỳ và cờ Đoàn
+C. Đặt tay phải lên ngực trái
+D. Nắm chặt tay giơ ngang vai
+Câu 119. Chương trình học tập lý luận chính trị cơ bản dành cho đoàn viên gồm mấy bài học?
+A. 02 bài học        B. 03 bài học
+C. 04 bài học        D. 06 bài học
+Câu 120. Trào lưu tình nguyện hằng ngày do Thành Đoàn TP.HCM lan tỏa mạnh mẽ năm 2026 trên mạng xã hội là gì?
+A. Mỗi ngày một trang sách        B. Chụp ảnh xanh
+C. Tuổi trẻ khởi nghiệp        D. Ngày làm việc tốt và Sống xanh
+Câu 121. Chiến thắng Điện Biên Phủ 'lừng lẫy năm châu, chấn động địa cầu' diễn ra vào ngày, tháng, năm nào?
+A. 07/5/1954        B. 19/5/1954
+C. 20/7/1954        D. 10/10/1954
+Câu 122. Chiến dịch mở màn cho cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975 là chiến dịch nào?
+A. Chiến dịch Huế – Đà Nẵng        B. Chiến dịch Tây Nguyên
+C. Chiến dịch Hồ Chí Minh        D. Chiến dịch Đường 14 – Phước Long
+Câu 123. Phương châm tác chiến nổi tiếng trong Chiến dịch Hồ Chí Minh lịch sử (4/1975) là gì?
+A. Đánh chắc, tiến chắc
+B. Đánh nhanh, thắng nhanh
+C. Thần tốc, táo bạo, bất ngờ, chắc thắng
+D. Tích cực, chủ động, cơ động, linh hoạt
+Câu 124. Người chiến sĩ cắm lá cờ giải phóng đầu tiên trên nóc Dinh Độc Lập trưa 30/4/1975 là ai?
+A. Vũ Đăng Toàn        B. Ngô Sỹ Nguyên
+C. Nguyễn Văn Tập        D. Bùi Quang Thận
+Câu 125. Hai chiếc xe tăng mang số hiệu nào đã húc đổ cổng Dinh Độc Lập trưa 30/4/1975?
+A. Xe tăng 390 và 843        B. Xe tăng 380 và 844
+C. Xe tăng 390 và 845        D. Xe tăng 395 và 843
+Câu 126. Thành phố Sài Gòn – Gia Định chính thức được Quốc hội đổi tên thành TP. Hồ Chí Minh vào ngày nào?
+A. 30/4/1975        B. 02/7/1976
+C. 02/9/1975        D. 19/5/1976
+Câu 127. Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội thông qua năm nào?
+A. 1945        B. 1950
+C. 1946        D. 1959
+Câu 128. Ngày Pháp luật nước Cộng hòa xã hội chủ nghĩa Việt Nam được tổ chức vào ngày nào hằng năm?
+A. Ngày 02/9        B. Ngày 10/10
+C. Ngày 06/01        D. Ngày 09/11
+Câu 129. Câu nói nổi tiếng 'Còn cái lai quần cũng đánh' là của nữ Anh hùng lực lượng vũ trang nào?
+A. Nguyễn Thị Út (Út Tịch)        B. Nguyễn Thị Định
+C. Nguyễn Thị Minh Khai        D. Lê Thị Hồng Gấm
+Câu 130. Biệt danh 'Đất thép thành đồng' được tuyên dương cho vùng đất lịch sử nào của TP. Hồ Chí Minh?
+A. Cần Giờ        B. Củ Chi
+C. Bình Chánh        D. Nhà Bè
+Câu 131. Khu Dự trữ Sinh quyển Thế giới đầu tiên tại Việt Nam được UNESCO công nhận năm 2000 nằm ở đâu?
+A. Vườn quốc gia Cát Tiên        B. Vườn quốc gia Cúc Phương
+C. Rừng ngập mặn Cần Giờ (TP.HCM)        D. Vườn quốc gia Tràm Chim
+Câu 132. Chiến khu Rừng Sác tại Cần Giờ là căn cứ địa anh hùng của đơn vị đặc công nổi tiếng nào?
+A. Trung đoàn Gia Định        B. Biệt động Sài Gòn
+C. Tiểu đoàn Quyết Thắng        D. Đoàn 10 Đặc công Rừng Sác
+Câu 133. Khu di tích lịch sử Ngã Ba Giồng nổi tiếng với cuộc Khởi nghĩa Nam Kỳ (1940) nằm ở khu vực nào TP.HCM?
+A. Hóc Môn        B. Cần Giờ
+C. Củ Chi        D. Nhà Bè
+Câu 134. Khu di tích lịch sử Láng Le – Bàu Cò (trận càn năm 1948) gắn với truyền thống anh hùng của vùng nào TP.HCM?
+A. Củ Chi        B. Bình Chánh
+C. Cần Giờ        D. Thủ Đức
+Câu 135. Di tích lịch sử cấp quốc gia 'Bến Nhà Rồng' nay là trụ sở của bảo tàng nào tại TP. Hồ Chí Minh?
+A. Bảo tàng Lịch sử TP.HCM
+B. Bảo tàng Chứng tích Chiến tranh
+C. Bảo tàng Hồ Chí Minh – Chi nhánh TP.HCM
+D. Bảo tàng Thành phố Hồ Chí Minh
+Câu 136. Nghệ thuật âm nhạc truyền thống nào của Nam Bộ được UNESCO ghi danh Di sản văn hóa phi vật thể năm 2013?
+A. Nhã nhạc cung đình Huế        B. Quan họ Bắc Ninh
+C. Ca trù        D. Đờn ca tài tử Nam Bộ
+Câu 137. Ba tiêu chí cốt lõi của mô hình xây dựng 'Trường học hạnh phúc' là gì?
+A. Yêu thương – An toàn – Tôn trọng        B. Kỷ cương – Sáng tạo – Hội nhập
+C. Trí tuệ – Thể lực – Thẩm mỹ        D. Hiện đại – Năng động – Hiệu quả
+Câu 138. Theo Bộ tiêu chí 'Trường học hạnh phúc' của TP.HCM, yếu tố nào được đặt ở vị trí trung tâm?
+A. Thành tích điểm số        B. Người học (học sinh)
+C. Cơ sở vật chất        D. Số lượng giải thưởng
+Câu 139. Hành vi quay clip, đăng tải hình ảnh chế giễu bạn học lên mạng xã hội thuộc loại vi phạm nào?
+A. Vi phạm quy định đồng phục
+B. Tranh luận học thuật
+C. Bạo lực học đường trên không gian mạng
+D. Giao lưu kết bạn trực tuyến
+Câu 140. Khi chứng kiến bạn học có dấu hiệu bị bắt nạt, cách ứng xử đúng đắn nhất của học sinh là gì?
+A. Quay video đăng lên mạng xã hội
+B. Im lặng bỏ đi để tránh liên lụy
+C. Cổ vũ cho hai bên tự giải quyết
+D. Can ngăn an toàn và báo ngay thầy cô, nhà trường
+Câu 141. Khi gặp thông tin giật gân, chưa kiểm chứng trên mạng xã hội, học sinh cần ứng xử như thế nào?
+A. Kiểm chứng từ nguồn chính thống trước khi tin hoặc chia sẻ
+B. Chia sẻ ngay để cảnh báo rộng rãi cho bạn bè
+C. Bình luận công kích người đăng tải thông tin
+D. Sao chép và đăng lại lên nhiều hội nhóm khác
+Câu 142. Mật khẩu tài khoản cá nhân trực tuyến được xem là mạnh khi đáp ứng yêu cầu nào sau đây?
+A. Chỉ dùng ngày tháng năm sinh cho dễ nhớ
+B. Đủ dài, kết hợp chữ hoa, chữ thường, số và ký tự đặc biệt
+C. Đặt trùng tên đăng nhập và chia sẻ cho bạn thân
+D. Sử dụng cùng một mật khẩu ngắn cho mọi tài khoản
+Câu 143. Chiêu thức lừa đảo qua mạng bằng cách giả mạo cơ quan công an, thầy cô gọi video dùng AI gọi là gì?
+A. Spam email        B. Quảng cáo trực tuyến
+C. Lừa đảo Deepfake        D. Cập nhật phần mềm
+Câu 144. Khi sử dụng công cụ Trí tuệ nhân tạo (AI) trong học tập, nguyên tắc trung thực học thuật yêu cầu điều gì?
+A. Sao chép nguyên văn bài làm của AI để nộp
+B. Nhờ AI làm thay toàn bộ bài kiểm tra
+C. Che giấu việc tham khảo dữ liệu từ AI
+D. Dùng AI hỗ trợ gợi ý, tự kiểm chứng và chịu trách nhiệm nội dung
+Câu 145. Ngày Chuyển đổi số quốc gia của Việt Nam được tổ chức vào ngày nào hằng năm?
+A. Ngày 10/10        B. Ngày 09/01
+C. Ngày 19/5        D. Ngày 20/11
+Câu 146. Ứng dụng định danh điện tử quốc gia do Bộ Công an phát triển tại Việt Nam có tên là gì?
+A. PC-Covid        B. VNeID
+C. eTax Mobile        D. VssID
+Câu 147. Theo Luật Trật tự, an toàn giao thông đường bộ (từ 01/01/2025), học sinh đủ 16 tuổi được lái loại xe nào?
+A. Xe mô tô trên 125 cm³
+B. Xe ô tô con dưới 9 chỗ
+C. Xe gắn máy có dung tích xi-lanh dưới 50 cm³
+D. Xe mô tô phân khối lớn
+Câu 148. Khi điều khiển xe đạp điện hoặc xe máy điện tham gia giao thông, học sinh bắt buộc phải làm gì?
+A. Chỉ đội mũ bảo hiểm khi trời mưa
+B. Được chở tối đa 3 người trên xe
+C. Không cần bật đèn vào ban đêm
+D. Đội mũ bảo hiểm cài quai đúng quy cách
+Câu 149. Theo Nghị quyết 173/2024/QH15 (từ năm 2025), sản phẩm nào bị cấm sản xuất, kinh doanh và sử dụng?
+A. Thuốc lá điện tử và thuốc lá nung nóng
+B. Nước giải khát có ga
+C. Cà phê hòa tan
+D. Thực phẩm đóng hộp
+Câu 150. Nguyên tắc '3R' trong quản lý rác thải nhựa và bảo vệ môi trường gồm 03 hành động nào?
+A. Phân loại – Đốt bỏ – Chôn lấp        B. Tiết giảm – Tái sử dụng – Tái chế
+C. Thu gom – Lưu trữ – Vận chuyển        D. Hạn chế – Cấm dùng – Thay thế
+Câu 151. Tại Hội nghị COP26, Việt Nam cam kết đạt mức phát thải ròng bằng '0' (Net Zero) vào năm nào?
+A. Năm 2030        B. Năm 2040
+C. Năm 2050        D. Năm 2060
+Câu 152. Chiến dịch toàn cầu tắt đèn và thiết bị điện không cần thiết trong 60 phút cuối tháng 3 gọi là gì?
+A. Ngày Trái Đất        B. Ngày Đại dương Thế giới
+C. Ngày Nước sạch        D. Giờ Trái Đất
+Câu 153. Ngày Môi trường Thế giới do Liên Hợp Quốc phát động hằng năm là ngày nào?
+A. Ngày 05/6        B. Ngày 22/4
+C. Ngày 26/3        D. Ngày 15/10
+Câu 154. Theo Luật Bảo vệ môi trường 2020, rác thải sinh hoạt hộ gia đình bắt buộc phân loại thành mấy nhóm chính?
+A. 02 nhóm        B. 03 nhóm
+C. 04 nhóm        D. 05 nhóm
+Câu 155. Loại rác nào sau đây thuộc nhóm chất thải nguy hại cần thu gom riêng, không bỏ chung thùng rác thường?
+A. Vỏ trái cây
+B. Giấy vở cũ
+C. Pin cũ và bóng đèn huỳnh quang hỏng
+D. Chai nhựa sạch
+Câu 156. Hành động nào của học sinh giúp giảm trực tiếp rác thải nhựa dùng một lần trong Hội trại 9/1?
+A. Dùng nhiều ly nhựa và ống hút nhựa
+B. Đốt rác thải nhựa tại bãi cỏ
+C. Xả chai nhựa bừa bãi quanh khu trại
+D. Mang bình nước cá nhân sử dụng nhiều lần
+Câu 157. Đường dây nóng Quốc gia bảo vệ trẻ em hoạt động miễn phí 24/7 tại Việt Nam có số điện thoại là gì?
+A. 111        B. 113
+C. 114        D. 115
+Câu 158. Số điện thoại khẩn cấp gọi lực lượng Cảnh sát Phòng cháy, chữa cháy và Cứu nạn, cứu hộ là số nào?
+A. 113        B. 114
+C. 115        D. 111
+Câu 159. Khi xảy ra cháy có nhiều khói độc trong phòng kín, kỹ năng thoát nạn đúng là gì?
+A. Chạy thẳng đứng thật nhanh và hít thở sâu
+B. Dùng thang máy di chuyển xuống tầng trệt
+C. Cúi thấp người hoặc bò sát sàn, dùng khăn ướt che mũi miệng
+D. Ẩn nấp trong tủ kín không báo hiệu
+Câu 160. Chủ đề Chiến dịch truyền thông xây dựng lối sống xanh năm 2026 của Thành Đoàn TP.HCM là gì?
+A. Thành phố xanh – Tương lai sáng        B. Tuổi trẻ vì môi trường
+C. Không rác thải nhựa        D. Hành động nhỏ – Thay đổi lớn
+Câu 161. Đại hội đại biểu toàn quốc lần thứ XIV của Đảng Cộng sản Việt Nam diễn ra vào thời gian nào?
+A. Tháng 01/2026 (19–25/01/2026)        B. Tháng 01/2025
+C. Tháng 05/2026        D. Tháng 10/2025
+Câu 162. Ngày bầu cử đại biểu Quốc hội khóa XVI và đại biểu HĐND các cấp nhiệm kỳ 2026 – 2031 là ngày nào?
+A. Ngày 22/05/2026        B. Ngày 15/03/2026
+C. Ngày 06/01/2026        D. Ngày 19/05/2026
+Câu 163. Ngày 06/01/2026 kỷ niệm bao nhiêu năm Ngày Tổng tuyển cử đầu tiên bầu Quốc hội Việt Nam?
+A. 75 năm        B. 78 năm
+C. 80 năm        D. 85 năm
+Câu 164. Ngày 30/04/2025 đánh dấu mốc kỷ niệm bao nhiêu năm Ngày Giải phóng miền Nam, thống nhất đất nước?
+A. 45 năm        B. 48 năm
+C. 55 năm        D. 50 năm
+Câu 165. Ngày 02/09/2025 kỷ niệm bao nhiêu năm Cách mạng Tháng Tám thành công và Quốc khánh nước ta?
+A. 80 năm        B. 75 năm
+C. 78 năm        D. 85 năm
+Câu 166. Ngày 02/07/2026 kỷ niệm bao nhiêu năm TP. Sài Gòn – Gia Định chính thức mang tên Chủ tịch Hồ Chí Minh?
+A. 45 năm        B. 50 năm
+C. 55 năm        D. 40 năm
+Câu 167. Ngày 05/06/2026 kỷ niệm bao nhiêu năm Ngày Bác Hồ ra đi tìm đường cứu nước?
+A. 105 năm        B. 110 năm
+C. 115 năm        D. 120 năm
+Câu 168. Ngày 28/01/2026 kỷ niệm bao nhiêu năm Ngày Bác Hồ trở về nước trực tiếp lãnh đạo cách mạng?
+A. 75 năm        B. 80 năm
+C. 90 năm        D. 85 năm
+Câu 169. Ngày 15/05/2026 kỷ niệm bao nhiêu năm Ngày thành lập Đội Thiếu niên Tiền phong Hồ Chí Minh?
+A. 85 năm        B. 80 năm
+C. 82 năm        D. 90 năm
+Câu 170. Ngày 15/10/2026 kỷ niệm bao nhiêu năm Ngày truyền thống Hội Liên hiệp Thanh niên Việt Nam?
+A. 65 năm        B. 70 năm
+C. 75 năm        D. 80 năm
+Câu 171. Sau đợt sắp xếp đơn vị hành chính cấp tỉnh năm 2025, Việt Nam có bao nhiêu tỉnh, thành phố trực thuộc TW?
+A. 63 tỉnh, thành phố        B. 45 tỉnh, thành phố
+C. 34 tỉnh, thành phố        D. 38 tỉnh, thành phố
+Câu 172. Từ năm 2025, Thành phố Hồ Chí Minh mới được hình thành trên cơ sở hợp nhất 03 địa phương nào?
+A. TP.HCM, Đồng Nai và Tây Ninh
+B. TP.HCM, Long An và Tiền Giang
+C. TP.HCM, Bình Dương và Đồng Nai
+D. TP.HCM, Bình Dương và Bà Rịa – Vũng Tàu
+Câu 173. Mô hình chính quyền địa phương mới triển khai toàn quốc từ năm 2025 gồm mấy cấp hành chính?
+A. 02 cấp (cấp tỉnh và cấp xã)        B. 03 cấp (tỉnh, huyện, xã)
+C. 04 cấp hành chính        D. 01 cấp duy nhất
+Câu 174. Trong 6 thành phố trực thuộc Trung ương sau sắp xếp năm 2025, 02 thành phố nào giữ nguyên không sáp nhập?
+A. TP.HCM và Hải Phòng        B. Hà Nội và Huế
+C. Đà Nẵng và Cần Thơ        D. Hà Nội và TP.HCM
+Câu 175. Đại hội đại biểu Đảng bộ TP. Hồ Chí Minh lần thứ I (sau hợp nhất), nhiệm kỳ 2025 – 2030 diễn ra tháng nào?
+A. Tháng 06/2025        B. Tháng 08/2025
+C. Tháng 10/2025        D. Tháng 01/2026
+Câu 176. Cơ cấu Chính phủ Việt Nam sau cuộc sắp xếp, tinh gọn bộ máy năm 2025 gồm bao nhiêu bộ và cơ quan ngang bộ?
+A. 18 bộ và 4 cơ quan ngang bộ        B. 16 bộ và 4 cơ quan ngang bộ
+C. 12 bộ và 3 cơ quan ngang bộ        D. 14 bộ và 3 cơ quan ngang bộ
+Câu 177. Nghị quyết số 57-NQ/TW (22/12/2024) của Bộ Chính trị về đột phá phát triển lĩnh vực trọng tâm nào?
+A. Khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số
+B. Phát triển kinh tế tư nhân
+C. Cải cách thủ tục hành chính
+D. Phát triển nông nghiệp xanh
+Câu 178. Theo Nghị quyết 57-NQ/TW, mục tiêu đến năm 2030 quy mô kinh tế số Việt Nam đạt tối thiểu bao nhiêu % GDP?
+A. Tối thiểu 15% GDP        B. Tối thiểu 30% GDP
+C. Tối thiểu 50% GDP        D. Tối thiểu 70% GDP
+Câu 179. Nghị quyết số 68-NQ/TW ngày 04/5/2025 của Bộ Chính trị tập trung vào lĩnh vực nào?
+A. Đột phá phát triển giáo dục và đào tạo
+B. Hội nhập quốc tế trong tình hình mới
+C. Phát triển kinh tế tư nhân
+D. Phát triển văn hóa Việt Nam
+Câu 180. Nghị quyết số 59-NQ/TW năm 2025 của Bộ Chính trị đề ra định hướng chiến lược về lĩnh vực nào?
+A. Đổi mới xây dựng pháp luật
+B. Phát triển kinh tế Nhà nước
+C. Bảo vệ môi trường biển
+D. Hội nhập quốc tế trong tình hình mới
+Câu 181. Nghị quyết số 66-NQ/TW năm 2025 của Bộ Chính trị tập trung đổi mới lĩnh vực nào?
+A. Công tác xây dựng và thi hành pháp luật
+B. Phát triển y tế cơ sở
+C. Phát triển du lịch quốc gia
+D. Cải cách giáo dục đại học
+Câu 182. Nghị quyết số 71-NQ/TW ngày 22/8/2025 của Bộ Chính trị về đột phá phát triển lĩnh vực nào?
+A. Năng lượng quốc gia        B. Giáo dục và đào tạo
+C. Kinh tế biển        D. Giao thông đường sắt
+Câu 183. Theo Nghị quyết 71-NQ/TW (22/8/2025), đến 2030 phấn đấu ít nhất bao nhiêu % trường phổ thông đạt chuẩn quốc gia?
+A. Ít nhất 50%        B. Ít nhất 65%
+C. Ít nhất 80%        D. Ít nhất 95%
+Câu 184. Nghị quyết số 80-NQ/TW ngày 07/01/2026 của Bộ Chính trị ban hành về lĩnh vực trọng tâm nào?
+A. Phát triển kinh tế Nhà nước
+B. Phát triển giao thông đô thị
+C. Phát triển nông nghiệp công nghệ cao
+D. Phát triển văn hóa Việt Nam
+Câu 185. Luật Nhà giáo số 73/2025/QH15 được Quốc hội thông qua năm 2025 bắt đầu có hiệu lực từ ngày nào?
+A. Ngày 01/01/2026        B. Ngày 05/09/2025
+C. Ngày 20/11/2025        D. Ngày 01/07/2026
+Câu 186. Theo Nghị quyết 217/2025/QH15, chính sách miễn học phí học sinh phổ thông công lập áp dụng từ năm học nào?
+A. Năm học 2024 – 2025        B. Năm học 2025 – 2026
+C. Năm học 2026 – 2027        D. Năm học 2027 – 2028
+Câu 187. Theo Luật Nhà giáo 2025, lương nhà giáo trong cơ sở giáo dục công lập được xếp ở mức nào?
+A. Mức trung bình hành chính sự nghiệp
+B. Bằng lương công chức hành chính
+C. Xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp
+D. Áp dụng riêng cho bậc đại học
+Câu 188. Tuyến đường sắt đô thị Metro số 1 TP.HCM (Bến Thành – Suối Tiên) chính thức vận hành thương mại từ ngày nào?
+A. 02/09/2024        B. 30/04/2025
+C. 01/01/2025        D. 22/12/2024
+Câu 189. Tuyến Metro số 1 TP. Hồ Chí Minh (Bến Thành – Suối Tiên) có tổng cộng bao nhiêu nhà ga?
+A. 14 nhà ga (3 ngầm, 11 trên cao)        B. 10 nhà ga (2 ngầm, 8 trên cao)
+C. 12 nhà ga (4 ngầm, 8 trên cao)        D. 16 nhà ga (3 ngầm, 13 trên cao)
+Câu 190. Tháng 10/2025, Thủ đô Hà Nội là nơi tổ chức Lễ mở ký điều ước quốc tế quan trọng nào của Liên Hợp Quốc?
+A. Công ước về Biến đổi khí hậu
+B. Công ước Liên Hợp Quốc về chống tội phạm mạng
+C. Công ước về Luật Biển
+D. Công ước về Quyền trẻ em
+Câu 191. Phong trào phổ cập kỹ năng số cho toàn dân do tuổi trẻ cả nước xung kích triển khai từ năm 2025 mang tên gì?
+A. Bình dân học vụ mới        B. Tuổi trẻ học công nghệ
+C. Bình dân học vụ số        D. Mỗi công dân một tài khoản
+Câu 192. Năm 2025, quy mô nền kinh tế (GDP) của Việt Nam lần đầu tiên vượt qua cột mốc lịch sử nào?
+A. Vượt mốc 300 tỷ USD        B. Vượt mốc 400 tỷ USD
+C. Vượt mốc 450 tỷ USD        D. Vượt mốc 500 tỷ USD
+Câu 193. Tuyến cáp quang biển quốc tế đầu tiên do doanh nghiệp Việt làm chủ (khởi công 11/2026) nối 3 nước nào?
+A. Việt Nam – Thái Lan – Singapore        B. Việt Nam – Nhật Bản – Hàn Quốc
+C. Việt Nam – Lào – Campuchia        D. Việt Nam – Trung Quốc – Malaysia
+Câu 194. Doanh nghiệp viễn thông nào của Việt Nam chủ trì khởi xướng tuyến cáp quang biển quốc tế VTS (11/2026)?
+A. VNPT        B. Viettel
+C. FPT Telecom        D. MobiFone
+Câu 195. Năm 2026, UBND TP.HCM ban hành chương trình KHCN giai đoạn 2026 – 2030 tập trung cho hai mũi nhọn nào?
+A. Dệt may và da giày        B. Nông nghiệp và thủy sản
+C. Trí tuệ nhân tạo (AI) và bán dẫn        D. Khai khoáng và luyện kim
+Câu 196. Danh hiệu cao quý do Thành Đoàn TP.HCM tuyên dương vào đầu năm mới nhằm vinh danh thanh niên xuất sắc là gì?
+A. Gương mặt trẻ Việt Nam tiêu biểu
+B. Thanh niên tiên tiến làm theo lời Bác
+C. Sinh viên 5 tốt TP.HCM
+D. Công dân trẻ tiêu biểu TP.HCM
+Câu 197. Tại Giải vô địch bóng đá Đông Nam Á (ASEAN Cup) 2026, Đội tuyển Việt Nam thắng đội nào ở chung kết để vô địch?
+A. Thái Lan        B. Indonesia
+C. Malaysia        D. Singapore
+Câu 198. Tầm nhìn đến năm 2045 của Nghị quyết Đại hội Đảng bộ TP.HCM lần thứ I phấn đấu đưa TP.HCM vào nhóm nào?
+A. Nhóm 200 đô thị phát triển châu Á
+B. Nhóm 100 thành phố tốt nhất thế giới
+C. Nhóm 150 trung tâm thương mại toàn cầu
+D. Nhóm 50 thành phố công nghiệp nặng
+Câu 199. Năm 2026, Việt Nam triển khai Đề án thu hút, trọng dụng nhà khoa học trẻ Việt Nam xuất sắc toàn cầu giai đoạn nào?
+A. Giai đoạn 2025 – 2030        B. Giai đoạn 2026 – 2030
+C. Giai đoạn 2027 – 2035        D. Giai đoạn 2030 – 2045
+Câu 200. Cuộc thi sáng tạo công nghệ dành cho học sinh phổ thông toàn quốc do Trung ương Đoàn tổ chức hằng năm tên là gì?
+A. Đường lên đỉnh Olympia        B. Học sinh với ý tưởng khởi nghiệp
+C. Sáng tạo Robocon        D. Hội thi Tin học trẻ toàn quốc
