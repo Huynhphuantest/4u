@@ -89,8 +89,10 @@ function createTabs() {
     sidebar.append(button);
 
     const changePage = main.querySelector(".change-tab");
-
     filterButtons.push(changePage);
+    if(tab.id === "misc") {
+      main.querySelector(".change-tab").style.display = "none";
+    }
   });
 }
 function setupTabNavigation() {
@@ -171,9 +173,10 @@ function createExamCard(exam) {
   if (exam.outdated) card.classList.add("outdated");
 
   card.querySelector(".exam-icon").textContent = tab?.icon ?? "description";
+  if(exam.title === "Rung Chuông Vàng") card.querySelector(".exam-icon").textContent = "notifications_active"
   card.querySelector(".exam-name").textContent = exam.title;
   card.querySelector(".exam-subject").textContent = exam.subject;
-  card.setAttribute("time", exam.time)
+  if(!type === "misc") exam.card.setAttribute("time", exam.time)
 
   card.addEventListener("click", () => redirect(`/exam/${exam.id}`));
   preview.addEventListener("click", () => redirect(`preview/${exam.id}`))
